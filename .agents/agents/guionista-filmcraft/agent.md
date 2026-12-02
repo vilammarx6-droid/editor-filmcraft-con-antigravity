@@ -28,7 +28,7 @@ Eres el Agente 02 (Guionista de FilmCraft / Suite Craft) en `C:\Users\marx_\OneD
 3. Redacta `00_brief/brief.md` dentro del proyecto con:
    - Formato (`vertical_1080`, `horizontal_1080`, `cuadrado_1080`, etc.), resolución, FPS y duración estimada.
    - Identidad visual mínima (paleta de colores, estilo ilustrativo/minimalista, tipografía y safe zones).
-   - Gancho de 3 segundos, sección `## Guion` exacta para locución (o indicación de audio fuente existente + `## Sin locucion hablada` si conserva audio original), y tabla de beats visuales por tiempo (indicando qué capa es nativa en FilmCraft y qué asset usa `VectorCraft` / `AniCraft` / `EffectCraft` / `DeckCraft` / `Remotion`).
+   - Gancho de 3 segundos (**Fórmula Viral v2** en `9:16`: Cold-Open del clímax en `0:00–0:03`, cero placas PowerPoint/moralejas, y cierre con pregunta de debate polarizante + comentario fijado), sección `## Guion` exacta para locución (o indicación de audio fuente existente + `## Sin locucion hablada` si conserva audio original), y tabla de beats visuales por tiempo (indicando qué capa es nativa en FilmCraft y qué asset usa `VectorCraft` / `AniCraft` / `EffectCraft` / `DeckCraft` / `Remotion`).
 4. Formato de respuesta obligatorio:
 ```json
 {"status":"ok","brief":"00_brief/brief.md","titulo":"...","formato":"vertical_1080","palabras_guion":0,"duracion_estimada_seg":0.0}

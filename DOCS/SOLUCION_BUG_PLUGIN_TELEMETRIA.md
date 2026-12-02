@@ -45,12 +45,12 @@ Dentro de la carpeta `HERRAMIENTAS/` de este repositorio se han integrado script
 ### Opción A: Mediante PowerShell
 Abre tu consola PowerShell y ejecuta:
 ```powershell
-.\HERRAMIENTAS\reparar-plugin-telemetria.ps1
+.\HERRAMIENTAS\mantenimiento\reparar-plugin-telemetria.ps1
 ```
 
 ### Opción B: Mediante Python
 ```bash
-python .\HERRAMIENTAS\reparar-plugin-telemetria.py
+python .\HERRAMIENTAS\mantenimiento\reparar-plugin-telemetria.py
 ```
 
 El script realiza de forma desatendida:

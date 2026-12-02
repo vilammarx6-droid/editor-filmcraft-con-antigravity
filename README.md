@@ -1,4 +1,4 @@
-# 🎬 EditorVideo: Sistema de Producción de Video Automatizado con Suite Craft + Google Antigravity
+﻿# 🎬 EditorVideo: Sistema de Producción de Video Automatizado con Suite Craft + Google Antigravity
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Engine: FilmCraft 0.20.1](https://img.shields.io/badge/NLE-FilmCraft%200.20.1-6C5CE7.svg)](https://github.com/storytold/filmcraft)
@@ -117,28 +117,32 @@ editor-filmcraft-con-antigravity/
 ├── LICENSE                            # Licencia MIT
 ├── .gitignore                         # Exclusión de temporales y renders pesados (>100MB)
 ├── .gitattributes                     # Normalización de saltos de línea y binarios
-├── .agents/                           # Configuración de agentes y servidores MCP
-│   ├── 01_director.md                 # Prompt de orquestación
-│   ├── 02_guionista.md                # Prompt del guionista
-│   ├── 03_sonidista.md                # Prompt del sonidista
-│   ├── 04_disenador_visual.md         # Prompt del diseñador visual
-│   ├── 05_montajista.md               # Montador determinista: edit-plan.json -> .fcproj -> master
-│   ├── 06_auditor_qa.md               # Prompt del auditor visual
-│   ├── mcp_config.json                # Declaración del puente MCP de FilmCraft (:8765)
-│   └── agents/                        # Definiciones persistentes de subagentes
-├── HERRAMIENTAS/                      # Scripts de automatización local (PowerShell / Python)
+├── .agents/                           # Configuración de agentes, skills y servidores MCP (ver .agents/README.md)
+│   ├── README.md                      # Índice de roles, subagentes, skills y sincronización
+│   ├── mcp_config.template.json       # Plantilla portable de los 11 servidores MCP ArtCraft
+│   ├── roles/                         # Manuales cognitivos numerados (01_director..08_cirujano_revisiones)
+│   ├── agents/                        # Subagentes persistentes de Antigravity (~/.gemini/config/agents/)
+│   └── skills/                        # 6 skills deterministas sincronizados al plugin craft-video-studio
+├── HERRAMIENTAS/                      # Scripts y motores organizados (ver HERRAMIENTAS/README.md)
+│   ├── README.md                      # Mapa completo de utilidades y módulos
+│   ├── setup-entorno.ps1              # Detecta 11 apps ArtCraft + IA local y sincroniza entorno global
 │   ├── abrir-filmcraft.ps1            # Inicia FilmCraft con el puerto MCP :8765 habilitado
 │   ├── nuevo-proyecto.ps1             # Crea la estructura aislada de un proyecto nuevo
-│   ├── generar-voz.ps1                # Genera voz neural WAV 48kHz con subtítulos .srt
+│   ├── generar-voz.ps1                # Locución neural WAV 48kHz + .srt (OmniVoice IA Local o Edge-TTS)
 │   ├── recortar-silencios.ps1         # Limpieza de silencios con auto-editor
 │   ├── importar-recurso.ps1           # Copia selectiva con filtrado (-Filtro "nombre")
 │   ├── ejecutar-pipeline.ps1          # Pipeline: edit-plan -> FilmCraft -> Quality Gate -> run.json
 │   ├── montar-proyecto.py             # Montador genérico: valida plan, monta, exporta y normaliza
 │   ├── auditar-calidad.py             # Quality Gate EBU R128 + estéreo + duración
-│   ├── test-pipeline-suite.ps1        # Suite hermética de 11 pruebas
+│   ├── test-pipeline-suite.ps1        # Suite hermética de pruebas
 │   ├── esquema-edit-plan.schema.json  # Esquema de referencia del contrato de montaje
 │   ├── crear-collage-qa.py            # Ensambla cuadrícula 2x2 en 0.02s para el Auditor
-│   └── resumir-timeline.ps1           # Resume FilmCraft; -Fcproj y -ForzarDisco para auditoría
+│   ├── resumir-timeline.ps1           # Resume FilmCraft; -Fcproj y -ForzarDisco para auditoría
+│   ├── ia_local/                      # VoiceStudio/OmniVoice (ov_voice.py) + transcriptor_app (GUI + Web)
+│   ├── anicraft/ craft_cards/ effectcraft/ lightcraft/ pdfcraft/ photocraft/ remotion/ soundcraft/ vectorcraft/
+│   ├── generadores_recursos/          # Scripts generadores de música/SFX/gráficos base
+│   ├── mantenimiento/                 # Scripts de diagnóstico y reparación del entorno
+│   └── archivo_proyectos/             # Scripts históricos puntuales de proyectos ya cerrados
 ├── RECURSOS_COMPARTIDOS/              # Biblioteca libre preinstalada (98+ activos listos)
 │   ├── 01_musica/                     # Lofi, Documental, Acústica + memes_y_virales/
 │   ├── 02_efectos_sonido/             # SFX cine + cultural_cusco_chumbivilcas/ + memes_y_virales/

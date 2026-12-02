@@ -49,7 +49,7 @@ Los archivos de la subcarpeta `RECURSOS_COMPARTIDOS/01_musica/memes_y_virales/` 
 * **Son grabaciones fonográficas sujetas a derechos de autor de terceros.**
 * Su inclusión en este repositorio está destinada **únicamente a pruebas de edición técnica y parodia satírica en entornos locales**.
 * **NO están libres de derechos.** Publicar videos con estos audios en YouTube, TikTok o Instagram puede generar reclamos de monetización (*Content ID*) o silenciamiento de pista.
-* Para producciones comerciales o canales monetizables, reemplaza estas pistas por las piezas Creative Commons de Incompetech o música original procedural generada por el script `HERRAMIENTAS/generar_musica.py`.
+* Para producciones comerciales o canales monetizables, reemplaza estas pistas por las piezas Creative Commons de Incompetech, BSO moderna generada con Google Flow Music (`Lyria 3.5`) o música original procedural generada por el script `HERRAMIENTAS/generadores_recursos/generar_musica.py`.
 
 ---
 

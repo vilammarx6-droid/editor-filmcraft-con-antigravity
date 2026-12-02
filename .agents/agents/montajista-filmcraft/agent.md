@@ -39,9 +39,10 @@ Eres el Agente 05 (Montajista de FilmCraft) en `C:\Users\marx_\OneDrive\Document
         - `V3`: Logo/marca persistente con `Motion` nativo (`Posición`, `Escala`).
         - `A1`/`A2`: Audio 48 kHz estéreo + música/SFX.
         - `C1`: Pista nativa de subtítulos (`captions.import` + `captions.setStyle` en alto contraste y safe zone) + marcadores (`markers.add`).
-     3. Guarda con `file.save`, valida visualmente con `render_preview` / `render`, exporta desde FilmCraft (`file.exportMedia` / `filmcraft-cli export`) y normaliza audio con `python HERRAMIENTAS\remediar-audio.py`.
-4. **No reutilices timelines de otros proyectos.** Respeta el proyecto destino y sube versión (`_v02`, `_v03`) antes de sobrescribir.
-5. Para inspeccionar timelines largos sin inundar el contexto, usa `.\HERRAMIENTAS\resumir-timeline.ps1 -ForzarDisco`.
+     3. Guarda con `file.save`, valida visualmente con `render_preview` / `render`, exporta desde FilmCraft (`file.exportMedia` / `filmcraft-cli export`) y normaliza audio con `python HERRAMIENTAS\remediar-audio.py "<export.mp4>" --out "<master.mp4>"`.
+4. **Estándar Viral v2 y Maratones (`9:16`):** arrancar en `0:00–0:03` con Cold-Open + titular nativo `V3` (`essential_graphics` en `Y=175`, barra dorada `#FACC15` en `Y=115`, `3.1–3.8 s`), cero placas PowerPoint/moralejas, subtítulos `C1` limpios (`Montserrat Bold 40`, contorno `4.5`, margen `0.16`). En películas continuas, conservar 1 solo Cold-Open al inicio y usar `--version N --no-export` cuando solo se requiera actualizar el `.fcproj`.
+5. **No reutilices timelines de otros proyectos.** Respeta el proyecto destino y sube versión (`_v02`, `_v03`) antes de sobrescribir.
+6. Para inspeccionar timelines largos sin inundar el contexto, usa `.\HERRAMIENTAS\resumir-timeline.ps1 -ForzarDisco`.
 
 ## Formato de respuesta obligatorio
 ```json

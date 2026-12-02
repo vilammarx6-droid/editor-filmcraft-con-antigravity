@@ -53,22 +53,27 @@ Para evitar alucinaciones, reportes prematuros y pérdidas de tiempo, el sistema
      (Zero scope creep, parches a .fcproj)
 ```
 
-### Definiciones en `.agents/`
+### Definiciones en `.agents/` (ver `.agents/README.md`)
 
-#### A. Agentes Cognitivos Especializados
-1. `.agents/01_director.md` — Orquestación, supervisión de ciclo de vida, despacho de agentes y ejecución de skills.
-2. `.agents/02_guionista.md` — Narrativa audiovisual, hooks en los primeros 3 segundos y tabla de beats (*Visual Storyteller* y *TikTok Strategist*).
-3. `.agents/04_disenador_visual.md` — Identidad visual, tipografía Bebas/Anton, márgenes seguros y activos nativos con `VectorCraft`, `AniCraft`, `EffectCraft`, `DesignCraft`/`DeckCraft`, `LightCraft` y `Remotion` (*Brand Guardian*).
-4. `.agents/05_montajista.md` — Montaje real en FilmCraft mediante **Modo A** (`HERRAMIENTAS/montar-proyecto.py` + `edit-plan.json`) y/o **Modo B** (edición nativa en vivo vía Bridge `:8765`: `Color Matte`, `graphics.newShape`/`graphics.newText`, `captions.import`/`captions.setStyle` en `C1`, `markers.add`, `render_preview` y export directo).
-5. `.agents/06_cirujano_revisiones.md` — Modificaciones quirúrgicas no destructivas sobre proyectos existentes (*Minimal Change Engineer*, cero *scope creep*).
+#### A. Manuales de Roles Cognitivos (`.agents/roles/`)
+1. `.agents/roles/01_director.md` — Orquestación, supervisión de ciclo de vida, despacho de agentes y ejecución de skills.
+2. `.agents/roles/02_guionista.md` — Narrativa audiovisual, Fórmula Viral v2, hooks en los primeros 3 segundos y tabla de beats (*Visual Storyteller* y *TikTok Strategist*).
+3. `.agents/roles/03_sonidista.md` — Audio 48 kHz, IA Local `VoiceStudio / OmniVoice`, `Lyria 3.5` moderna y Sidechain gated (`agate`).
+4. `.agents/roles/04_disenador_visual.md` — Identidad visual, tipografía Bebas/Anton, márgenes seguros y activos nativos con `VectorCraft`, `AniCraft`, `EffectCraft`, `DesignCraft`/`DeckCraft`, `LightCraft` y `Remotion` (*Brand Guardian*).
+5. `.agents/roles/05_montajista.md` — Montaje real en FilmCraft mediante **Modo A** (`HERRAMIENTAS/montar-proyecto.py` + `edit-plan.json`) y/o **Modo B** (edición nativa en vivo vía Bridge `:8765`: `Color Matte`, `graphics.newShape`/`graphics.newText`, `captions.import`/`captions.setStyle` en `C1`, `markers.add`, `render_preview` y export directo).
+6. `.agents/roles/06_auditor_qa.md` — Auditoría visual 2x2 y verificación de Quality Gate.
+7. `.agents/roles/07_disenador_miniaturas.md` — Portadas y miniaturas de alto CTR en PhotoCraft CLI.
+8. `.agents/roles/08_cirujano_revisiones.md` — Modificaciones quirúrgicas no destructivas sobre proyectos existentes (*Minimal Change Engineer*, cero *scope creep*).
 
-#### B. Skills Deterministas y Guías Craft (`.agents/skills/`)
-1. `craft-video-workflow` — Orquestación punta a punta cross-workspace ("flujo Craft nativo" para videos ilustrativos, documentales o de redes sociales sin improvisar scripts PIL/FFmpeg).
-2. `craft-suite-design` — Matriz operativa de los 11 programas ArtCraft (`VectorCraft`, `AniCraft`, `EffectCraft`, `DesignCraft`, `DeckCraft`, `FigCraft`, `LightCraft`, `PdfCraft`, `PhotoCraft`, `SoundCraft`, `FilmCraft`).
-3. `craft-audio` — Generación de locución neural Edge-TTS (WAV 48kHz + SRT), procesamiento de stems con SoundCraft CLI e importación de SFX/música.
-4. `craft-remotion` — Generación de subtítulos cinéticos palabra por palabra, infografías animadas y rótulos web con Remotion 4.x CLI (`rem_render.py`) en ProRes 4444 RGBA con canal alfa.
-5. `craft-thumbnails` — Renderizado determinista de miniaturas y portadas de alto CTR con PhotoCraft CLI y manifiesto SHA-256.
-6. `craft-quality-gate` — Calificación estricta EBU R128 (`auditar-calidad.py`), collage 2x2 (`crear-collage-qa.py`) y verificación de márgenes seguros.
+#### B. Subagentes Persistentes (`.agents/agents/`) y Skills Deterministas (`.agents/skills/`)
+- `.agents/agents/*/agent.md` — Definiciones persistentes sincronizadas globalmente a `~/.gemini/config/agents/` mediante `HERRAMIENTAS/setup-entorno.ps1 -SincronizarGlobal`.
+- `.agents/skills/*/SKILL.md` — 6 skills on-demand sincronizados al plugin global `craft-video-studio`:
+  1. `craft-video-workflow` — Orquestación punta a punta cross-workspace ("flujo Craft nativo" para videos ilustrativos, documentales o de redes sociales sin improvisar scripts PIL/FFmpeg).
+  2. `craft-suite-design` — Matriz operativa de los 11 programas ArtCraft (`VectorCraft`, `AniCraft`, `EffectCraft`, `DesignCraft`, `DeckCraft`, `FigCraft`, `LightCraft`, `PdfCraft`, `PhotoCraft`, `SoundCraft`, `FilmCraft`).
+  3. `craft-audio` — Generación de locución IA Local (`OmniVoice` + `transcriptor_app` / `Faster-Whisper`) o `Edge-TTS`, BSO moderna (`Lyria 3.5` + Sidechain gated) y remasterización en `SoundCraft CLI` 48 kHz.
+  4. `craft-remotion` — Generación de subtítulos cinéticos palabra por palabra, infografías animadas y rótulos web con Remotion 4.x CLI (`rem_render.py`) en ProRes 4444 RGBA con canal alfa.
+  5. `craft-thumbnails` — Renderizado determinista de miniaturas y portadas de alto CTR con PhotoCraft CLI y manifiesto SHA-256.
+  6. `craft-quality-gate` — Calificación estricta EBU R128 (`auditar-calidad.py`), collage 2x2 (`crear-collage-qa.py`) y verificación de márgenes seguros.
 
 ---
 
