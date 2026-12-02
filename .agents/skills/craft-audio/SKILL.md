@@ -70,3 +70,25 @@ Cuando el proyecto exija música de fondo moderna que acompañe con presencia **
 4. **Sidechain Ducking real con compuerta de ruido (`agate`):**
    - Filtrar el detector vocal (`highpass=f=250,lowpass=f=3200,agate=threshold=0.06:range=0.01:attack=5:release=90`) antes de `sidechaincompress=threshold=0.08:ratio=2.3:attack=12:release=180` para que el viento ambiental **nunca** dispare el compresor.
    - Balance objetivo verificado: `A1 ~ -15.2 LUFS`, `A2` sin ducking `~ -17.8 LUFS`, `A2` con ducking `~ -20.4 LUFS`, master final EBU R128 `-14.0 LUFS` / `<= -1.0 dBTP`.
+
+---
+
+### 6. IA Local de Voz, Clonación y Transcripción Offline (`VoiceStudio / OmniVoice` + `Faster-Whisper`)
+Cuando el proyecto requiera **voz propia clonada**, voces diseñadas con control tonal, doblaje local o transcripción/SRT 100 % offline sin usar APIs externas:
+1. **Inspeccionar entorno local y perfiles guardados (ej. `"marx 1"`):**
+   ```powershell
+   python HERRAMIENTAS\ia_local\ov_voice.py status
+   ```
+2. **Locución local con OmniVoice + estandarización SoundCraft 48 kHz + SRT offline:**
+   ```powershell
+   # Usando perfil de voz clonada guardado en VoiceStudio (ej. "marx 1"):
+   powershell -ExecutionPolicy Bypass -File HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\mi-proyecto" -Motor OmniVoice -PerfilVoz "marx 1"
+
+   # O diseñando una voz nueva por instrucción:
+   powershell -ExecutionPolicy Bypass -File HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\mi-proyecto" -Motor OmniVoice -Instruct "male, warm Peruvian Spanish, dramatic narrator"
+   ```
+3. **Transcripción y subtítulos `.srt` offline (`Faster-Whisper` `large-v3-turbo` / `large-v3` / `small`):**
+   ```powershell
+   python HERRAMIENTAS\ia_local\ov_voice.py transcribe --input "01_fuentes\audio\audio_fuente.wav" --srt "01_fuentes\audio\subtitulos.srt" --language es
+   ```
+4. **Doblaje y traducción local:** `omnivoice-dub.exe`, `whisperx.exe` y el modelo `facebook/nllb-200-distilled-600M` (Español ↔ Quechua y 200 idiomas) están disponibles en el runtime local de VoiceStudio (`%APPDATA%\VoiceStudio\runtime\project` y `%LOCALAPPDATA%\OmniVoice\hf_cache`).

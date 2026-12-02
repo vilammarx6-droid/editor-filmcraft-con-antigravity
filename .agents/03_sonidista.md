@@ -9,8 +9,10 @@
 Producir de forma autónoma todos los activos sonoros del proyecto en `01_fuentes\audio` y `01_fuentes\musica` listos en estándar FilmCraft (**WAV 48 kHz Estéreo**).
 
 ## Reglas Estrictas
-1. **Voz nueva:** ejecutar `HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\..."` para crear `locucion.wav` y `locucion.srt` a partir del guion de `brief.md`.
-2. **Video o audio fuente existente:** extraer únicamente el audio a `01_fuentes\audio\` (sin usar la visual original cuando el brief pida video ilustrativo) y estandarizar con `sc_process.py`.
+1. **Voz nueva (dos motores oficiales):**
+   - **IA Local (`VoiceStudio / OmniVoice` — clonación de voz propia ej. `"marx 1"` o diseño de voz offline en GPU):** ejecutar `HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\..." -Motor OmniVoice -PerfilVoz "marx 1"` (o `-Instruct "..."`), o directamente `python HERRAMIENTAS\ia_local\ov_voice.py speak ...` (estandariza con `SoundCraft` a 48 kHz/24-bit y genera `.srt` offline con `Faster-Whisper`).
+   - **Rápido en CPU (`Edge-TTS`):** ejecutar `HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\..."` (crea `locucion.wav` y `locucion.srt`).
+2. **Video o audio fuente existente y transcripción offline:** extraer únicamente el audio a `01_fuentes\audio\` (sin usar la visual original cuando el brief pida video ilustrativo), estandarizar con `sc_process.py` y generar `.srt` offline con `python HERRAMIENTAS\ia_local\ov_voice.py transcribe --input ... --srt ...` (`Faster-Whisper` / `WhisperX`).
 3. **Remasterización 48 kHz estéreo con SoundCraft:**
    ```powershell
    python HERRAMIENTAS\soundcraft\sc_process.py "01_fuentes\audio\locucion.wav" --rate 48000 --bit-depth 24

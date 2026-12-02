@@ -236,3 +236,15 @@ Reglas operativas delimitadas y validadas en producción real (novelas verticale
 
 ### 6.4 Versión Película Continua / Maratón en FilmCraft
 - Al unir múltiples capítulos en partes largas (ej. `Parte 1: Caps 1–8` y `Parte 2: Caps 9–16`), conservar **1 solo Cold-Open** al segundo `0.0` de cada parte y **eliminar** todos los Cold-Opens internos para mantener continuidad cinematográfica ininterrumpida, con música unificada por arcos, crossfades suaves y tabla de marcas de tiempo por capítulo.
+
+### 6.5 IA Local de Voz, Clonación, Doblaje, Transcripción y Traducción (`VoiceStudio / OmniVoice`)
+El estudio cuenta con motor de **IA local en GPU** (`VoiceStudio` + `k2-fsa/OmniVoice`, `WhisperX`, `Faster-Whisper` y `NLLB-200`) listo para operar 100 % offline sin créditos externos:
+- **Wrapper determinista portable:** `HERRAMIENTAS\ia_local\ov_voice.py` (resuelve automáticamente `%APPDATA%\VoiceStudio\runtime\project` y `%LOCALAPPDATA%\OmniVoice\hf_cache`, y se registra en `HERRAMIENTAS\config.local.json` vía `setup-entorno.ps1`).
+- **Capacidades locales verificadas:**
+  - **Clonación y Síntesis Neural de Voz (`k2-fsa/OmniVoice`):** usar perfiles locales guardados en `omnivoice.db` (ej. voz propia del usuario `--profile "marx 1"`), clonación *zero-shot* (`--ref-audio` + `--ref-text`) o diseño de voz por instrucción (`--instruct`).
+  - **Integración directa en locución:** `HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\..." -Motor OmniVoice -PerfilVoz "marx 1"` (o `-Instruct "..."`), con estandarización automática a **WAV 48 kHz / 24-bit estéreo** vía `SoundCraft` (`sc_process.py`) + generación de subtítulos `.srt` offline y manifiesto `SHA-256`.
+  - **Doblaje y Lotes locales:** `omnivoice-dub.exe` y `omnivoice-infer-batch.exe` disponibles en el `.venv` de VoiceStudio.
+  - **Transcripción y Subtítulos Offline (`WhisperX` / `Faster-Whisper`):** modelos `large-v3-turbo-ct2`, `large-v3`, `sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8`, `small` y `base` disponibles en caché local mediante `python HERRAMIENTAS\ia_local\ov_voice.py transcribe --input <audio> --srt <out.srt>`.
+  - **Traducción Offline 200 idiomas (`facebook/nllb-200-distilled-600M`):** disponible en `hf_cache` de OmniVoice (incluye Español ↔ Quechua).
+  - **Servidor MCP nativo de VoiceStudio:** `backend/mcp_server.py` (`generate_speech`, `clone_voice`, `transcribe`, `list_voices`, `check_health`), configurable con `OMNIVOICE_MCP_OUTPUT_MODE=files`.
+- **Criterio de selección de motor de voz:** usar **`OmniVoice` local** cuando el proyecto pida la voz propia clonada del usuario, voces cinematográficas diseñadas, privacidad total offline o doblaje; usar **`Edge-TTS`** cuando se priorice velocidad instantánea en CPU o borradores rápidos. En GPU de 4 GB VRAM, descargar/cerrar otros modelos pesados antes de sintetizar lotes largos.

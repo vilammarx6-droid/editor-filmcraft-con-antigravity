@@ -1,4 +1,4 @@
-param(
+﻿param(
     [Parameter(Mandatory = $true)]
     [string]$Proyecto,
 
@@ -6,7 +6,29 @@ param(
     [string]$Texto,
 
     [Parameter(Mandatory = $false)]
+    [ValidateSet("EdgeTTS", "OmniVoice")]
+    [string]$Motor = "EdgeTTS",
+
+    [Parameter(Mandatory = $false)]
     [string]$Voz = "es-PE-AlexNeural",
+
+    [Parameter(Mandatory = $false)]
+    [string]$PerfilVoz = "",
+
+    [Parameter(Mandatory = $false)]
+    [string]$Instruct = "",
+
+    [Parameter(Mandatory = $false)]
+    [string]$RefAudio = "",
+
+    [Parameter(Mandatory = $false)]
+    [string]$RefText = "",
+
+    [Parameter(Mandatory = $false)]
+    [string]$Idioma = "Spanish",
+
+    [Parameter(Mandatory = $false)]
+    [double]$Velocidad = 1.0,
 
     [Parameter(Mandatory = $false)]
     [string]$NombreSalida = "locucion"
@@ -77,7 +99,7 @@ if (-not $Texto -or $Texto.Trim() -eq "") {
     throw "No se proporcionó texto y no se encontró una sección de guion en $briefPath."
 }
 
-Write-Host "=== Generando locución con Edge-TTS (Voz: $Voz) ===" -ForegroundColor Cyan
+Write-Host "=== Generando locución con $Motor (Voz/Perfil: $(if ($Motor -eq 'OmniVoice') { if ($PerfilVoz) { $PerfilVoz } elseif ($Instruct) { $Instruct } else { 'Auto' } } else { $Voz })) ===" -ForegroundColor Cyan
 Write-Host "Texto a locutar:`n$Texto`n" -ForegroundColor Gray
 
 $tempTxt = Join-Path $env:TEMP "$($NombreSalida)_$([Guid]::NewGuid().ToString().Substring(0,8)).txt"
@@ -91,24 +113,48 @@ try {
     # 1. Escribir texto a archivo temporal UTF-8 para evitar desbordamiento CLI en Windows (>8191 caracteres)
     [System.IO.File]::WriteAllText($tempTxt, $Texto, [System.Text.Encoding]::UTF8)
 
-    # 2. Generar audio y subtítulos con edge-tts mediante --file
-    & edge-tts --voice $Voz --file $tempTxt --write-media $tempMp3 --write-subtitles $tempVtt
-    if (-not (Test-Path -LiteralPath $tempMp3)) {
-        throw "Error: no se generó el archivo de audio con edge-tts."
-    }
+    if ($Motor -eq "OmniVoice") {
+        $ovScript = Join-Path $PSScriptRoot "ia_local\ov_voice.py"
+        if (-not (Test-Path -LiteralPath $ovScript)) {
+            throw "No se encontró el wrapper local de OmniVoice en: $ovScript"
+        }
+        $ovArgs = @(
+            $ovScript, "speak",
+            "--text-file", $tempTxt,
+            "--output", $finalWav,
+            "--srt", $finalSrt,
+            "--language", $Idioma,
+            "--speed", ([string]$Velocidad)
+        )
+        if ($PerfilVoz) { $ovArgs += @("--profile", $PerfilVoz) }
+        if ($RefAudio)  { $ovArgs += @("--ref-audio", $RefAudio) }
+        if ($RefText)   { $ovArgs += @("--ref-text", $RefText) }
+        if ($Instruct)  { $ovArgs += @("--instruct", $Instruct) }
 
-    # 3. Convertir a WAV 48 kHz Estéreo (estándar nativo de FilmCraft)
-    Write-Host "Convirtiendo a WAV 48kHz estéreo para FilmCraft..." -ForegroundColor Gray
-    $prevEA = $ErrorActionPreference
-    $ErrorActionPreference = "Continue"
-    & ffmpeg -y -loglevel error -i $tempMp3 -ar 48000 -ac 2 $finalWav
-    
-    # 4. Guardar subtítulos en VTT y SRT
-    if (Test-Path -LiteralPath $tempVtt) {
-        Copy-Item -LiteralPath $tempVtt -Destination $finalVtt -Force
-        & ffmpeg -y -loglevel error -i $tempVtt $finalSrt
+        & python @ovArgs
+        if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $finalWav)) {
+            throw "Error al sintetizar locución local con OmniVoice."
+        }
+    } else {
+        # 2. Generar audio y subtítulos con edge-tts mediante --file
+        & edge-tts --voice $Voz --file $tempTxt --write-media $tempMp3 --write-subtitles $tempVtt
+        if (-not (Test-Path -LiteralPath $tempMp3)) {
+            throw "Error: no se generó el archivo de audio con edge-tts."
+        }
+
+        # 3. Convertir a WAV 48 kHz Estéreo (estándar nativo de FilmCraft)
+        Write-Host "Convirtiendo a WAV 48kHz estéreo para FilmCraft..." -ForegroundColor Gray
+        $prevEA = $ErrorActionPreference
+        $ErrorActionPreference = "Continue"
+        & ffmpeg -y -loglevel error -i $tempMp3 -ar 48000 -ac 2 $finalWav
+        
+        # 4. Guardar subtítulos en VTT y SRT
+        if (Test-Path -LiteralPath $tempVtt) {
+            Copy-Item -LiteralPath $tempVtt -Destination $finalVtt -Force
+            & ffmpeg -y -loglevel error -i $tempVtt $finalSrt
+        }
+        $ErrorActionPreference = $prevEA
     }
-    $ErrorActionPreference = $prevEA
 
     if (-not (Test-Path -LiteralPath $finalWav)) {
         throw "Error al convertir audio a WAV."

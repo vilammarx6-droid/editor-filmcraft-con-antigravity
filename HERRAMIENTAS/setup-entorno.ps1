@@ -172,35 +172,61 @@ if ($ec.Cli) {
     }
 }
 
+# Deteccion opcional de IA Local (VoiceStudio / OmniVoice + WhisperX + cache offline)
+$vsProjectDir = Join-Path $env:APPDATA "VoiceStudio\runtime\project"
+$vsVenvScripts = Join-Path $vsProjectDir ".venv\Scripts"
+$vsGui = Join-Path $env:LOCALAPPDATA "Programs\VoiceStudio\VoiceStudio.exe"
+$ovHfCache = Join-Path $env:LOCALAPPDATA "OmniVoice\hf_cache"
+$vsPython = Join-Path $vsVenvScripts "python.exe"
+$ovInfer = Join-Path $vsVenvScripts "omnivoice-infer.exe"
+$ovBatch = Join-Path $vsVenvScripts "omnivoice-infer-batch.exe"
+$ovDub = Join-Path $vsVenvScripts "omnivoice-dub.exe"
+$wxCli = Join-Path $vsVenvScripts "whisperx.exe"
+
+if (Test-Path -LiteralPath $ovInfer) {
+    Write-Host ("-> {0,-13} CLI: {1}" -f "omnivoice", $ovInfer) -ForegroundColor Green
+    if (Test-Path -LiteralPath $vsGui) {
+        Write-Host ("   {0,-13} GUI: {1}" -f "", $vsGui) -ForegroundColor DarkGreen
+    }
+}
+
 # Generar / Actualizar HERRAMIENTAS/config.local.json
 $localConfig = [ordered]@{
-    repo_root          = $repoRoot
-    filmcraft_cli      = if ($fc.Cli) { $fc.Cli } else { "" }
-    filmcraft_gui      = if ($fc.Gui) { $fc.Gui } else { "" }
-    effectcraft_cli    = if ($ec.Cli) { $ec.Cli } else { "" }
-    effectcraft_gui    = if ($ec.Gui) { $ec.Gui } else { "" }
-    photocraft_cli     = if ($pc.Cli) { $pc.Cli } else { "" }
-    photocraft_gui     = if ($pc.Gui) { $pc.Gui } else { "" }
-    soundcraft_cli     = if ($sc.Cli) { $sc.Cli } else { "" }
-    soundcraft_gui     = if ($sc.Gui) { $sc.Gui } else { "" }
-    vectorcraft_cli    = if ($vc.Cli) { $vc.Cli } else { "" }
-    vectorcraft_gui    = if ($vc.Gui) { $vc.Gui } else { "" }
-    anicraft_cli       = if ($ac.Cli) { $ac.Cli } else { "" }
-    anicraft_gui       = if ($ac.Gui) { $ac.Gui } else { "" }
-    designcraft_cli    = if ($dc.Cli) { $dc.Cli } else { "" }
-    designcraft_gui    = if ($dc.Gui) { $dc.Gui } else { "" }
-    deckcraft_cli      = if ($dk.Cli) { $dk.Cli } else { "" }
-    deckcraft_gui      = if ($dk.Gui) { $dk.Gui } else { "" }
-    figcraft_cli       = if ($fg.Cli) { $fg.Cli } else { "" }
-    figcraft_gui       = if ($fg.Gui) { $fg.Gui } else { "" }
-    lightcraft_cli     = if ($lc.Cli) { $lc.Cli } else { "" }
-    lightcraft_gui     = if ($lc.Gui) { $lc.Gui } else { "" }
-    pdfcraft_cli       = if ($pf.Cli) { $pf.Cli } else { "" }
-    pdfcraft_gui       = if ($pf.Gui) { $pf.Gui } else { "" }
-    craft_launcher_gui = if ($cl.Gui) { $cl.Gui } else { "" }
-    ffmpeg_cmd         = "ffmpeg"
-    python_cmd         = "python"
-    port_bridge        = 8765
+    repo_root             = $repoRoot
+    filmcraft_cli         = if ($fc.Cli) { $fc.Cli } else { "" }
+    filmcraft_gui         = if ($fc.Gui) { $fc.Gui } else { "" }
+    effectcraft_cli       = if ($ec.Cli) { $ec.Cli } else { "" }
+    effectcraft_gui       = if ($ec.Gui) { $ec.Gui } else { "" }
+    photocraft_cli        = if ($pc.Cli) { $pc.Cli } else { "" }
+    photocraft_gui        = if ($pc.Gui) { $pc.Gui } else { "" }
+    soundcraft_cli        = if ($sc.Cli) { $sc.Cli } else { "" }
+    soundcraft_gui        = if ($sc.Gui) { $sc.Gui } else { "" }
+    vectorcraft_cli       = if ($vc.Cli) { $vc.Cli } else { "" }
+    vectorcraft_gui       = if ($vc.Gui) { $vc.Gui } else { "" }
+    anicraft_cli          = if ($ac.Cli) { $ac.Cli } else { "" }
+    anicraft_gui          = if ($ac.Gui) { $ac.Gui } else { "" }
+    designcraft_cli       = if ($dc.Cli) { $dc.Cli } else { "" }
+    designcraft_gui       = if ($dc.Gui) { $dc.Gui } else { "" }
+    deckcraft_cli         = if ($dk.Cli) { $dk.Cli } else { "" }
+    deckcraft_gui         = if ($dk.Gui) { $dk.Gui } else { "" }
+    figcraft_cli          = if ($fg.Cli) { $fg.Cli } else { "" }
+    figcraft_gui          = if ($fg.Gui) { $fg.Gui } else { "" }
+    lightcraft_cli        = if ($lc.Cli) { $lc.Cli } else { "" }
+    lightcraft_gui        = if ($lc.Gui) { $lc.Gui } else { "" }
+    pdfcraft_cli          = if ($pf.Cli) { $pf.Cli } else { "" }
+    pdfcraft_gui          = if ($pf.Gui) { $pf.Gui } else { "" }
+    craft_launcher_gui    = if ($cl.Gui) { $cl.Gui } else { "" }
+    voicestudio_gui       = if (Test-Path -LiteralPath $vsGui) { $vsGui } else { "" }
+    omnivoice_project_dir = if (Test-Path -LiteralPath $vsProjectDir) { $vsProjectDir } else { "" }
+    voicestudio_python    = if (Test-Path -LiteralPath $vsPython) { $vsPython } else { "" }
+    omnivoice_infer       = if (Test-Path -LiteralPath $ovInfer) { $ovInfer } else { "" }
+    omnivoice_infer_batch = if (Test-Path -LiteralPath $ovBatch) { $ovBatch } else { "" }
+    omnivoice_dub         = if (Test-Path -LiteralPath $ovDub) { $ovDub } else { "" }
+    whisperx_cli          = if (Test-Path -LiteralPath $wxCli) { $wxCli } else { "" }
+    omnivoice_hf_cache    = if (Test-Path -LiteralPath $ovHfCache) { $ovHfCache } else { "" }
+    ffmpeg_cmd            = "ffmpeg"
+    python_cmd            = "python"
+    port_bridge           = 8765
 }
 
 $configLocalPath = Join-Path $PSScriptRoot "config.local.json"
