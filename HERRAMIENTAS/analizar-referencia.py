@@ -41,7 +41,11 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_REF_DIR = REPO_ROOT / "ESTUDIO_3_CARPETAS" / "02_VIDEOS_REFERENCIA"
 OV_VOICE = REPO_ROOT / "HERRAMIENTAS" / "ia_local" / "ov_voice.py"
+PF_EXTRACT = REPO_ROOT / "HERRAMIENTAS" / "pdfcraft" / "pf_extract.py"
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".webm", ".avi", ".m4v"}
+TEXT_EXTS = {".txt", ".md", ".srt", ".vtt", ".json", ".csv"}
+PDF_EXTS = {".pdf"}
+IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 
 
 def _sha256(path: Path) -> str:
@@ -355,17 +359,151 @@ def analyze_single_video(
     }
 
 
-def build_style_guide_md(results: list[dict[str, Any]], out_dir: Path) -> str:
+def extract_image_palette(image_path: Path) -> list[str]:
+    ffmpeg = shutil.which("ffmpeg") or "ffmpeg"
+    palette_hex: list[str] = []
+    rgb_res = subprocess.run(
+        [
+            ffmpeg, "-hide_banner", "-loglevel", "error",
+            "-i", str(image_path),
+            "-vf", "scale=64:64", "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+        ],
+        capture_output=True,
+        timeout=30,
+    )
+    if rgb_res.returncode == 0 and rgb_res.stdout:
+        raw = rgb_res.stdout
+        bins: collections.Counter[tuple[int, int, int]] = collections.Counter()
+        for i in range(0, len(raw) - 2, 3):
+            r, g, b = raw[i], raw[i + 1], raw[i + 2]
+            qr, qg, qb = min((r // 24) * 24 + 12, 255), min((g // 24) * 24 + 12, 255), min((b // 24) * 24 + 12, 255)
+            bins[(qr, qg, qb)] += 1
+        for (r, g, b), _ in bins.most_common(12):
+            hx = f"#{r:02X}{g:02X}{b:02X}"
+            if hx not in palette_hex:
+                palette_hex.append(hx)
+            if len(palette_hex) >= 6:
+                break
+    return palette_hex
+
+
+def analyze_text_reference(text_path: Path) -> dict[str, Any]:
+    content = text_path.read_text(encoding="utf-8", errors="replace").strip()
+    words = len(content.split())
+    lines_cnt = len(content.splitlines())
+    return {
+        "kind": "text",
+        "file": str(text_path),
+        "filename": text_path.name,
+        "sha256": _sha256(text_path),
+        "word_count": words,
+        "line_count": lines_cnt,
+        "excerpt": content[:4000],
+        "truncated": len(content) > 4000,
+    }
+
+
+def analyze_pdf_reference(pdf_path: Path, out_dir: Path) -> dict[str, Any]:
+    slug = _safe_slug(pdf_path.stem)
+    extracted_text = ""
+    extractor = "none"
+
+    if PF_EXTRACT.exists():
+        pf_out = out_dir / f"pdf_ref_{slug}"
+        res = _run([sys.executable, str(PF_EXTRACT), str(pdf_path), "--out", str(pf_out)], timeout=120)
+        if res.returncode == 0:
+            for cand in (pf_out / "texto_extraido.txt", pf_out / f"{pdf_path.stem}.txt"):
+                if cand.exists():
+                    extracted_text = cand.read_text(encoding="utf-8", errors="replace").strip()
+                    extractor = "pdfcraft"
+                    break
+            if not extracted_text and pf_out.exists():
+                txts = sorted(pf_out.glob("*.txt"))
+                if txts:
+                    extracted_text = txts[0].read_text(encoding="utf-8", errors="replace").strip()
+                    extractor = "pdfcraft"
+
+    if not extracted_text:
+        try:
+            from pypdf import PdfReader  # type: ignore
+            reader = PdfReader(str(pdf_path))
+            extracted_text = "\n\n".join((p.extract_text() or "") for p in reader.pages).strip()
+            extractor = "pypdf"
+        except Exception:
+            pass
+
+    return {
+        "kind": "pdf",
+        "file": str(pdf_path),
+        "filename": pdf_path.name,
+        "sha256": _sha256(pdf_path),
+        "extractor": extractor,
+        "word_count": len(extracted_text.split()) if extracted_text else 0,
+        "excerpt": extracted_text[:4000],
+        "truncated": len(extracted_text) > 4000,
+    }
+
+
+def analyze_image_reference(image_path: Path) -> dict[str, Any]:
+    return {
+        "kind": "image",
+        "file": str(image_path),
+        "filename": image_path.name,
+        "sha256": _sha256(image_path),
+        "dominant_palette_hex": extract_image_palette(image_path),
+    }
+
+
+def build_style_guide_md(
+    video_results: list[dict[str, Any]],
+    text_results: list[dict[str, Any]],
+    pdf_results: list[dict[str, Any]],
+    image_results: list[dict[str, Any]],
+    out_dir: Path,
+) -> str:
+    total = len(video_results) + len(text_results) + len(pdf_results) + len(image_results)
     lines: list[str] = [
-        "# Guía de Estilo Aprendida de Videos de Referencia",
+        "# Guía de Estilo y Referencias Aprendidas",
         "",
         f"- **Generado:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-        f"- **Videos de referencia analizados:** {len(results)}",
-        "- **Regla de uso para agentes:** Replicar **ritmo, encuadre, estética, tipografía, posición de subtítulos y energía sonora** usando la Suite ArtCraft (`FilmCraft`, `SoundCraft`, `EffectCraft`, `VectorCraft`, `Remotion`, `PhotoCraft`). **Nunca** copiar contenido protegido ni reutilizar el video de referencia como material final.",
+        f"- **Referencias analizadas:** `{total}` total (`{len(video_results)}` video(s), `{len(text_results)}` texto(s), `{len(pdf_results)}` PDF(s), `{len(image_results)}` imagen(es))",
+        "- **Regla de uso para agentes:** Replicar **ritmo, encuadre, estética, tipografía, posición de subtítulos, tono narrativo y directrices** usando la Suite ArtCraft (`FilmCraft`, `SoundCraft`, `EffectCraft`, `VectorCraft`, `Remotion`, `PhotoCraft`), Google Flow / Flow Music e IA local (`OmniVoice`). **Nunca** copiar contenido protegido ajeno.",
         "",
     ]
 
-    for idx, item in enumerate(results, 1):
+    for idx, item in enumerate(text_results, 1):
+        lines += [
+            f"## Referencia de Texto {idx}: `{item['filename']}`",
+            f"- **Palabras:** `{item['word_count']}` | **Líneas:** `{item['line_count']}` | **Ruta:** `{item['file']}`",
+            "",
+            "```text",
+            item["excerpt"],
+            "```",
+            "",
+        ]
+        if item.get("truncated"):
+            lines.append(f"*(Extracto truncado a 4000 caracteres; leer archivo completo en `{item['file']}`)*\n")
+
+    for idx, item in enumerate(pdf_results, 1):
+        lines += [
+            f"## Referencia PDF {idx}: `{item['filename']}`",
+            f"- **Extractor:** `{item['extractor']}` | **Palabras:** `{item['word_count']}` | **Ruta:** `{item['file']}`",
+            "",
+        ]
+        if item["excerpt"]:
+            lines += ["```text", item["excerpt"], "```", ""]
+        else:
+            lines.append("*(No se pudo extraer texto plano; inspeccionar con `pdfcraft` MCP)*\n")
+
+    for idx, item in enumerate(image_results, 1):
+        lines += [
+            f"## Referencia Visual (Imagen) {idx}: `{item['filename']}`",
+            f"- **Ruta (inspeccionar con `read_file`):** `{item['file']}`",
+            f"- **Paleta HEX aproximada:** `{', '.join(item.get('dominant_palette_hex', []))}`",
+            "",
+        ]
+
+    for idx, item in enumerate(video_results, 1):
         t = item["technical"]
         r = item["editing_rhythm"]
         a = item["audio_profile"]
@@ -373,7 +511,7 @@ def build_style_guide_md(results: list[dict[str, Any]], out_dir: Path) -> str:
         tr = item.get("transcript")
 
         lines += [
-            f"## Referencia {idx}: `{item['filename']}`",
+            f"## Referencia de Video {idx}: `{item['filename']}`",
             "",
             "### 1. Formato y Especificaciones",
             f"- **Resolución / Aspecto:** `{t['width']}x{t['height']}` (`{t['aspect_ratio']}`) → Formato FilmCraft sugerido: **`{t['formato_sugerido']}`** a `{t['fps']} fps`",
@@ -420,13 +558,13 @@ def build_style_guide_md(results: list[dict[str, Any]], out_dir: Path) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Analiza videos de referencia y genera guia de estilo + hoja de contacto 3x3 para los agentes."
+        description="Analiza referencias (videos, textos .txt/.md, PDFs e imagenes) y genera guia de estilo para los agentes."
     )
     parser.add_argument(
         "--input",
         type=str,
         default=str(DEFAULT_REF_DIR),
-        help="Video o carpeta con videos de referencia (default: ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA).",
+        help="Archivo o carpeta con referencias (default: ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA).",
     )
     parser.add_argument(
         "--out-dir",
@@ -437,7 +575,7 @@ def main() -> int:
     parser.add_argument(
         "--transcribir",
         action="store_true",
-        help="Transcribir el audio de referencia offline con Faster-Whisper (ov_voice.py) para analizar el hook y WPM.",
+        help="Transcribir el audio de videos de referencia offline con Faster-Whisper (ov_voice.py).",
     )
     parser.add_argument("--language", type=str, default="es", help="Idioma para transcripcion opcional (default: es).")
     parser.add_argument("--scene-threshold", type=float, default=10.0, help="Umbral scdet para deteccion de cortes (default: 10.0).")
@@ -448,16 +586,21 @@ def main() -> int:
         raise FileNotFoundError(f"No existe la ruta de referencia: {inp}")
 
     if inp.is_file():
-        videos = [inp]
+        candidates = [inp]
         default_out = inp.parent / "_analisis_referencia"
     else:
-        videos = sorted([p for p in inp.iterdir() if p.is_file() and p.suffix.lower() in VIDEO_EXTS])
+        candidates = sorted([p for p in inp.iterdir() if p.is_file() and p.name != ".gitkeep" and p.name.lower() != "readme.md"])
         default_out = inp / "_analisis_referencia"
 
-    if not videos:
+    videos = [p for p in candidates if p.suffix.lower() in VIDEO_EXTS]
+    texts = [p for p in candidates if p.suffix.lower() in TEXT_EXTS]
+    pdfs = [p for p in candidates if p.suffix.lower() in PDF_EXTS]
+    images = [p for p in candidates if p.suffix.lower() in IMAGE_EXTS]
+
+    if not (videos or texts or pdfs or images):
         payload = {
             "status": "empty",
-            "message": f"No se encontraron videos de referencia en {inp}. Coloca al menos un .mp4/.mov/.mkv/.webm.",
+            "message": f"No se encontraron referencias (videos, textos .txt/.md, PDFs o imagenes) en {inp}.",
             "input": str(inp),
         }
         print(json.dumps(payload, indent=2, ensure_ascii=False))
@@ -466,7 +609,7 @@ def main() -> int:
     out_dir = Path(args.out_dir).resolve() if args.out_dir else default_out
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    results = [
+    video_results = [
         analyze_single_video(
             vp,
             out_dir=out_dir,
@@ -476,27 +619,44 @@ def main() -> int:
         )
         for vp in videos
     ]
+    text_results = [analyze_text_reference(tp) for tp in texts]
+    pdf_results = [analyze_pdf_reference(pp, out_dir=out_dir) for pp in pdfs]
+    image_results = [analyze_image_reference(ip) for ip in images]
 
+    total = len(video_results) + len(text_results) + len(pdf_results) + len(image_results)
     summary = {
         "status": "ok",
         "generated_at": datetime.now().isoformat(timespec="seconds"),
         "source": str(inp),
-        "count": len(results),
-        "references": results,
+        "count": total,
+        "counts_by_type": {
+            "videos": len(video_results),
+            "texts": len(text_results),
+            "pdfs": len(pdf_results),
+            "images": len(image_results),
+        },
+        "references": video_results,
+        "text_references": text_results,
+        "pdf_references": pdf_results,
+        "image_references": image_results,
     }
     json_path = out_dir / "perfil_referencia.json"
     md_path = out_dir / "guia_estilo_referencia.md"
     json_path.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
-    md_path.write_text(build_style_guide_md(results, out_dir), encoding="utf-8")
+    md_path.write_text(
+        build_style_guide_md(video_results, text_results, pdf_results, image_results, out_dir),
+        encoding="utf-8",
+    )
 
     print(
         json.dumps(
             {
                 "status": "ok",
-                "count": len(results),
+                "count": total,
+                "counts_by_type": summary["counts_by_type"],
                 "perfil_json": str(json_path),
                 "guia_md": str(md_path),
-                "collages": [r["visual_profile"]["collage_path"] for r in results],
+                "collages": [r["visual_profile"]["collage_path"] for r in video_results],
             },
             indent=2,
             ensure_ascii=False,

@@ -255,12 +255,12 @@ El estudio cuenta con motor de **IA local en GPU** (`VoiceStudio` + `k2-fsa/Omni
   - **Servidor MCP nativo de VoiceStudio:** `backend/mcp_server.py` (`generate_speech`, `clone_voice`, `transcribe`, `list_voices`, `check_health`), configurable con `OMNIVOICE_MCP_OUTPUT_MODE=files`.
 - **Criterio de selección de motor de voz:** usar **`OmniVoice` local** cuando el proyecto pida la voz propia clonada del usuario, voces cinematográficas diseñadas, privacidad total offline o doblaje; usar **`Edge-TTS`** cuando se priorice velocidad instantánea en CPU o borradores rápidos. En GPU de 4 GB VRAM, descargar/cerrar otros modelos pesados antes de sintetizar lotes largos.
 
-### 6.6 Estudio de 3 Carpetas y Aprendizaje por Videos de Referencia (`ESTUDIO_3_CARPETAS/`)
+### 6.6 Estudio de 3 Carpetas y Aprendizaje por Referencias (`ESTUDIO_3_CARPETAS/`)
 Flujo rápido opcional para que el usuario trabaje solo con **3 carpetas** sin navegar directorios técnicos:
-- `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Videos crudos o clips generados a editar (opcional si se crea desde cero).
-- `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — 1 o más videos de ejemplo de **cómo quiere que se edite y se vea el video final** (ritmo de cortes, encuadre, paleta de colores, estilo/posición de subtítulos, gancho `0–5 s`, música).
-- `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta de salida final donde el Director deposita copia lista para publicar (`.mp4` + `.fcproj` editable + portada `.jpg`) tras pasar Quality Gate, manteniendo el proyecto completo versionado en `PROYECTOS\AAAA-MM-DD_<slug>\`.
-- **Protocolo obligatorio al detectar videos de referencia:**
+- `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Videos crudos del usuario **y/o** carpeta donde el agente guarda copia de todos los fragmentos generados por IA (**Google Flow**, **Google Flow Music**, **OmniVoice**) dentro de `01_VIDEOS_ENTRADA\<slug>\` cuando se produce desde cero.
+- `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — Acepta **referencias mixtas**: videos de ejemplo (`.mp4`/`.mov`/`.mkv`/`.webm`), **textos/guiones/notas de estilo** (`.txt`/`.md`/`.srt`/`.json`), **documentos `.pdf`** (extraídos con `PdfCraft`) e **imágenes de estilo/personajes** (`.png`/`.jpg`/`.webp`).
+- `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta de salida final donde el Director deposita copia lista para publicar (`.mp4` + `.fcproj` editable + portada `.jpg` + copy) tras pasar Quality Gate, manteniendo el proyecto completo versionado en `PROYECTOS\AAAA-MM-DD_<slug>\`.
+- **Protocolo obligatorio al detectar referencias:**
   1. Ingestar vía `.\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato <fmt> -UsarBandeja` (o copiar a `01_fuentes\referencias\`).
-  2. Ejecutar `python HERRAMIENTAS\analizar-referencia.py --input "<carpeta_ref>" --out-dir "<proyecto>\00_brief\referencia"` (agregar `--transcribir` si se desea analizar también el gancho verbal y WPM offline).
-  3. Leer `00_brief\referencia\guia_estilo_referencia.md` e inspeccionar visualmente `collage_referencia_*.png` con `read_file` **antes** de redactar `brief.md` o `edit-plan.json`, replicando ese ritmo (ASL), encuadre, paleta, estilo de subtítulos y energía sonora en FilmCraft/ArtCraft (sin copiar contenido ajeno).
+  2. Ejecutar `python HERRAMIENTAS\analizar-referencia.py --input "<carpeta_ref>" --out-dir "<proyecto>\00_brief\referencia"` (agregar `--transcribir` para analizar también el gancho verbal y WPM offline de videos).
+  3. Leer `00_brief\referencia\guia_estilo_referencia.md` e inspeccionar visualmente `collage_referencia_*.png` y cualquier imagen de referencia con `read_file` **antes** de redactar `brief.md` o `edit-plan.json`, replicando ese ritmo (ASL), tono/historia, encuadre, paleta, estilo de subtítulos y energía sonora en FilmCraft/ArtCraft (sin copiar contenido protegido ajeno).

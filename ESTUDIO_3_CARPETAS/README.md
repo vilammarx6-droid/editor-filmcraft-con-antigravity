@@ -1,21 +1,23 @@
-# Estudio de 3 Carpetas — Flujo Rápido con Aprendizaje de Referencia
+# Estudio de 3 Carpetas — Flujo Rápido con IA y Referencias (Video, Texto, PDF o Imágenes)
 
-Este espacio simplifica la producción de cualquier video a **3 carpetas claras**:
+Este espacio simplifica la producción de cualquier video o novela IA a **3 carpetas claras**:
 
 ```text
 ESTUDIO_3_CARPETAS/
-├── 01_VIDEOS_ENTRADA/       # 1. Pon aquí los videos crudos o clips generados que quieres editar
-├── 02_VIDEOS_REFERENCIA/    # 2. Pon aquí 1 o más videos ejemplo de CÓMO quieres que se edite y se vea el final
-└── 03_VIDEOS_GENERADOS/     # 3. Aquí recibirás tus videos finales listos (.mp4 + .fcproj + portada)
+├── 01_VIDEOS_ENTRADA/       # 1. Clips crudos tuyos O fragmentos generados por IA (Google Flow, Flow Music, OmniVoice)
+├── 02_VIDEOS_REFERENCIA/    # 2. Referencias para que el equipo aprenda: videos (.mp4), textos/guiones (.txt/.md), PDFs (.pdf) o imágenes (.png/.jpg)
+└── 03_VIDEOS_GENERADOS/     # 3. Videos finales terminados listos para publicar (.mp4 + .fcproj editable + portada .jpg)
 ```
 
-## Cómo usarlo en 3 pasos
-1. **(Opcional) Deja tus clips crudos** en `01_VIDEOS_ENTRADA\` (grabaciones, clips de Google Flow, audios, etc.). Si quieres que el sistema genere todo desde cero, déjala vacía.
-2. **Deja 1 o varios videos de referencia** en `02_VIDEOS_REFERENCIA\` cuyo ritmo, subtítulos, encuadre, colores o estilo de edición quieras que el equipo aprenda.
-3. **Pídelo en Antigravity:**
-   > *"Usa `ESTUDIO_3_CARPETAS`: analiza la referencia de `02_VIDEOS_REFERENCIA`, edita los videos de `01_VIDEOS_ENTRADA` (o crea uno nuevo sobre [tema]) copiando ese estilo de edición y deja el resultado final en `03_VIDEOS_GENERADOS`."*
+## Cómo funciona según lo que pidas
 
-## Qué hace el equipo automáticamente
-1. Ejecuta `python HERRAMIENTAS\analizar-referencia.py` sobre `02_VIDEOS_REFERENCIA\` para medir **ritmo de cortes (segundos por plano)**, **formato (`9:16`/`16:9`)**, **sonoridad LUFS**, **paleta de colores HEX**, **gancho inicial (`0–5 s`)** y generar una **hoja de contacto visual 3x3** (`collage_referencia_*.png`) + `guia_estilo_referencia.md`.
-2. El Director, Guionista, Diseñador, Sonidista y Montajista aplican ese **estilo aprendido** usando los programas reales de la **Suite ArtCraft** (`FilmCraft`, `SoundCraft`, `PhotoCraft`, `EffectCraft`, `VectorCraft`, `Remotion`) y tu **IA local** (`OmniVoice` / `Faster-Whisper`).
-3. Al pasar el Quality Gate (`-16 a -13 LUFS`, `<= -1.0 dBTP`), el proyecto queda versionado en `PROYECTOS\AAAA-MM-DD_<slug>\` **y** se deposita copia lista para publicar (`.mp4`, `.fcproj` editable y portada `.jpg`) en `03_VIDEOS_GENERADOS\`.
+### A. Si ya tienes clips crudos
+1. Pon tus clips en `01_VIDEOS_ENTRADA\`.
+2. Pon tus referencias (video ejemplo, notas de estilo en `.txt`/`.md`, guion, PDF o paleta en imagen) en `02_VIDEOS_REFERENCIA\`.
+3. Pide en Antigravity: *"Usa `ESTUDIO_3_CARPETAS`, aprende las referencias de `02_VIDEOS_REFERENCIA`, edita `01_VIDEOS_ENTRADA` en FilmCraft y deja el final en `03_VIDEOS_GENERADOS`."*
+
+### B. Si pides generar una novela o video completo con IA desde cero (o desde un texto)
+1. *(Opcional)* Pon en `02_VIDEOS_REFERENCIA\` tu texto/historia/guion (`.txt`, `.md`, `.pdf`), imágenes de estilo/personajes (`.png`/`.jpg`) y/o un video ejemplo del ritmo de edición que quieres.
+2. El equipo analiza primero `02_VIDEOS_REFERENCIA\` con `python HERRAMIENTAS\analizar-referencia.py` (extrae texto, PDF vía `PdfCraft`, ritmo de cortes `scdet`, paleta HEX y hoja visual 3x3).
+3. Redacta guion y prompts, genera los fragmentos de video en **Google Flow (`Omni 1.2 Flash`)**, la música en **Google Flow Music (`Lyria 3.5`)** y/o voces locales en **OmniVoice**, y guarda copia de todos los fragmentos crudos en **`01_VIDEOS_ENTRADA\<nombre_proyecto>\`** (además de `PROYECTOS\...\01_fuentes\`).
+4. Monta y edita todo de forma nativa en **FilmCraft (`ArtCraft Suite`)**, valida el Quality Gate (`-16 a -13 LUFS`, `<= -1.0 dBTP`) y entrega el master final + `.fcproj` + portada + copy en **`03_VIDEOS_GENERADOS\`**.

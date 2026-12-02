@@ -97,15 +97,16 @@ if ($UsarBandeja) {
   }
 
   if (Test-Path -LiteralPath $bandejaRef) {
-    $refFiles = Get-ChildItem -LiteralPath $bandejaRef -File | Where-Object { $_.Extension.ToLower() -in @(".mp4",".mov",".mkv",".webm",".avi",".m4v") }
+    $refExts = @(".mp4",".mov",".mkv",".webm",".avi",".m4v",".txt",".md",".srt",".vtt",".json",".csv",".pdf",".png",".jpg",".jpeg",".webp")
+    $refFiles = Get-ChildItem -LiteralPath $bandejaRef -File | Where-Object { $_.Name -ne ".gitkeep" -and $_.Name.ToLower() -ne "readme.md" -and ($_.Extension.ToLower() -in $refExts) }
     foreach ($rf in $refFiles) {
       Copy-Item -LiteralPath $rf.FullName -Destination (Join-Path $Proyecto "01_fuentes\referencias") -Force
     }
     if ($refFiles.Count -gt 0) {
-      Write-Host "-> Ingestados $($refFiles.Count) video(s) de referencia desde ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" -ForegroundColor Cyan
+      Write-Host "-> Ingestados $($refFiles.Count) archivo(s) de referencia (videos/textos/PDF/imagenes) desde ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" -ForegroundColor Cyan
       $analizador = Join-Path $PSScriptRoot "analizar-referencia.py"
       if (Test-Path -LiteralPath $analizador) {
-        Write-Host "-> Analizando estilo de referencia automaticamente..." -ForegroundColor Yellow
+        Write-Host "-> Analizando referencias automaticamente..." -ForegroundColor Yellow
         & python $analizador --input (Join-Path $Proyecto "01_fuentes\referencias") --out-dir (Join-Path $Proyecto "00_brief\referencia")
       }
     }

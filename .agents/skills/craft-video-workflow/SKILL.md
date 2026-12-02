@@ -127,17 +127,17 @@ Para micro-novelas, Reels, TikTok y Shorts dirigidos a tráfico frío:
 
 ---
 
-## Fase 7 — Estudio de 3 Carpetas y Aprendizaje por Videos de Referencia (`ESTUDIO_3_CARPETAS/`)
-Cuando el usuario trabaje con el modo simple de 3 carpetas o entregue videos de ejemplo para imitar su estilo:
+## Fase 7 — Estudio de 3 Carpetas y Aprendizaje por Referencias (`ESTUDIO_3_CARPETAS/`)
+Cuando el usuario trabaje con el modo simple de 3 carpetas o entregue referencias (videos, textos, PDFs o imágenes):
 1. **Estructura de las 3 carpetas:**
-   - `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Clips crudos o generados por IA a editar (opcional).
-   - `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — Videos de referencia cuyo estilo de edición, ritmo, colores, subtítulos o estética se desea aprender.
-   - `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta final donde se entrega copia lista del `.mp4`, `.fcproj` editable y portada `.jpg`.
-2. **Ingesta y análisis automático antes de editar:**
+   - `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Clips crudos del usuario **y** carpeta donde se guarda copia de todos los fragmentos generados por IA (**Google Flow**, **Google Flow Music**, **OmniVoice**) dentro de `01_VIDEOS_ENTRADA\<slug>\`.
+   - `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — Referencias mixtas: videos de ejemplo (`.mp4`/`.mov`), textos/guiones/notas (`.txt`/`.md`/`.srt`), documentos `.pdf` (extraídos con `PdfCraft`) e imágenes de estilo/personajes (`.png`/`.jpg`).
+   - `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta final donde se entrega copia lista del `.mp4`, `.fcproj` editable, portada `.jpg` y copy de publicación.
+2. **Ingesta y análisis automático antes de guionar o editar:**
    ```powershell
    .\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato vertical_1080 -UsarBandeja
-   # O directamente sobre una carpeta/video de referencia:
+   # O directamente sobre la carpeta de referencias:
    python .\HERRAMIENTAS\analizar-referencia.py --input "ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" --out-dir "PROYECTOS\AAAA-MM-DD_<slug>\00_brief\referencia" --transcribir
    ```
-3. **Inspección obligatoria:** leer `guia_estilo_referencia.md` y abrir `collage_referencia_*.png` con `read_file` para replicar el **ritmo de cortes (ASL)**, **paleta HEX**, **encuadre**, **estilo/posición de subtítulos** y **gancho inicial** en FilmCraft/ArtCraft (sin copiar contenido ajeno).
-4. **Entrega:** tras aprobar el Quality Gate, copiar el `.mp4` master, el `.fcproj` y la portada a `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\`.
+3. **Inspección obligatoria:** leer `guia_estilo_referencia.md` (incluye textos, extractos PDF, paleta HEX y métricas de cortes) y abrir `collage_referencia_*.png` / imágenes de referencia con `read_file` para replicar el estilo, historia, ritmo y estética en FilmCraft/ArtCraft.
+4. **Entrega:** guardar los fragmentos IA en `01_VIDEOS_ENTRADA\<slug>\` (respaldados en `01_fuentes\`) y, tras aprobar el Quality Gate, copiar el `.mp4` master, el `.fcproj` y la portada a `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\`.
