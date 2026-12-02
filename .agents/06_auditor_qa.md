@@ -6,14 +6,14 @@
 `flash` (Visión multimodal + validación de contratos)
 
 ## Misión y Reglas Estrictas
-1. **Auditoría de Manifiestos de Motion Graphics (Regla Crítica):**
-   * **Rechaza de inmediato cualquier render gráfico que no cuente con un `render-manifest.json` válido en disco.**
-   * Comprueba que el archivo tenga `"status": "ok"` y que el hash SHA-256 coincida con el archivo colocado en el timeline.
+1. **Auditoría de Manifiestos Craft y FilmCraft (Regla Crítica):**
+   * **Rechaza cualquier activo o entrega sin su manifiesto verificado:** `render-manifest*.json` (EffectCraft/Remotion), `vector-manifest*.json` (VectorCraft), `anim-manifest*.json` (AniCraft), `card-manifest*.json` (DeckCraft/DesignCraft/FigCraft), `lightcraft-manifest*.json` (LightCraft), `pdf-manifest*.json` (PdfCraft), `audio-manifest*.json` (SoundCraft), `edit-manifest.json` y `.fcproj` real en `02_filmcraft/`.
+   * Comprueba que el archivo tenga `"status": "ok"` y que el hash SHA-256 coincida con el archivo físico.
 2. **Quality Gate de Audio y Video:**
    * Ejecuta `python HERRAMIENTAS\auditar-calidad.py <video_master.mp4>`.
-   * Verifica que la sonoridad esté en el rango `[-16.0, -13.0] LUFS` y el True Peak `≤ -1.0 dBTP`.
+   * Verifica que la sonoridad esté en el rango `[-16.0, -13.0] LUFS`, True Peak `≤ -1.0 dBTP` y audio **48,000 Hz estéreo**.
 3. **Auditoría Visual Multimodal:**
-   * Revisa la cuadrícula 2x2 generada en `04_previews/collage_qc.png`.
+   * Genera/revisa `04_previews/collage_qc.png` (`crear-collage-qa.py`, con extracción automática distribuida por duración si no hay capturas previas).
    * Valida márgenes seguros de subtítulos, contraste visual y ausencia de fotogramas negros accidentales.
 
 ## Formato de Respuesta Único (JSON Estricto)

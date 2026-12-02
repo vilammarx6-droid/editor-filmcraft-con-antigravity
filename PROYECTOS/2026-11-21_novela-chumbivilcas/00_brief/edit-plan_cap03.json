@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 3 — Café Amargo en la Plaza (Estilo limpio de novela/WhatsApp: cortes limpios sin SFX artificiales de transición, sin placas PowerPoint ni pausa de moraleja, música instrumental Mixkit continua y sutil, subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_03_Cafe_Amargo_en_la_Plaza",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 67.5,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip01_entrada_fonda.mp4",
+        "start": 0.0,
+        "in": 0.4,
+        "out": 9.5,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip02_explicacion.mp4",
+        "start": 9.1,
+        "in": 0.1,
+        "out": 11.4,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip03_rosaura.mp4",
+        "start": 20.4,
+        "in": 0.1,
+        "out": 7.8,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip04_sospecha_ramiro.mp4",
+        "start": 28.1,
+        "in": 0.45,
+        "out": 11.75,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip05_libreta.mp4",
+        "start": 39.4,
+        "in": 0.5,
+        "out": 9.3,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip06_entrada_valeria.mp4",
+        "start": 48.2,
+        "in": 0.25,
+        "out": 10.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip07_cliffhanger.mp4",
+        "start": 58.6,
+        "in": 0.65,
+        "out": 9.55,
+        "motion": { "scale": 104.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 67.5,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip01_entrada_fonda.mp4",
+        "start": 0.0,
+        "in": 0.4,
+        "out": 9.5,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip02_explicacion.mp4",
+        "start": 9.1,
+        "in": 0.1,
+        "out": 11.4,
+        "gain_db": 2.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip03_rosaura.mp4",
+        "start": 20.4,
+        "in": 0.1,
+        "out": 7.8,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip04_sospecha_ramiro.mp4",
+        "start": 28.1,
+        "in": 0.45,
+        "out": 11.75,
+        "gain_db": 3.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip05_libreta.mp4",
+        "start": 39.4,
+        "in": 0.5,
+        "out": 9.3,
+        "gain_db": 4.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip06_entrada_valeria.mp4",
+        "start": 48.2,
+        "in": 0.25,
+        "out": 10.65,
+        "gain_db": 3.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip07_cliffhanger.mp4",
+        "start": 58.6,
+        "in": 0.65,
+        "out": 9.55,
+        "gain_db": 5.8
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 60.2,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 48.2,
+        "in": 14.0,
+        "out": 33.3,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_03/cap03_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "EntradaFonda", "comment": "Mateo llega agitado con Doña Carmen", "color": "#22C55E" },
+    { "seconds": 9.1, "name": "Explicacion", "comment": "Mate caliente y heladas en Pampa Blanca", "color": "#38BDF8" },
+    { "seconds": 20.4, "name": "Rosaura", "comment": "Doña Rosaura mete la cuchara", "color": "#F59E0B" },
+    { "seconds": 28.1, "name": "SospechaRamiro", "comment": "Mateo y Carmen desconfían de Ramiro", "color": "#A855F7" },
+    { "seconds": 39.4, "name": "Libreta", "comment": "Revisión de cuentas pendientes", "color": "#38BDF8" },
+    { "seconds": 48.2, "name": "EntradaValeria", "comment": "Irrumpe Valeria Mendoza con recibo", "color": "#EF4444" },
+    { "seconds": 58.6, "name": "Cliffhanger", "comment": "Duelo de miradas Mateo vs Valeria (corte seco)", "color": "#EF4444" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap03",
+    "version": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "VectorCraft CLI 0.24.1",
+  "created_utc": "2026-11-18T00:24:59Z",
+  "input_file": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\svg\\escena_12.svg",
+  "commands_file": null,
+  "output_file": "escena_12.png",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\escena_12.png",
+  "size_bytes": 68997,
+  "sha256": "5CC3365F9AC848EE1595E4A265C6437DD684E8B11AEB814E852ADE97065F1D6B",
+  "width": 1080,
+  "height": 1080,
+  "has_alpha": false
+}

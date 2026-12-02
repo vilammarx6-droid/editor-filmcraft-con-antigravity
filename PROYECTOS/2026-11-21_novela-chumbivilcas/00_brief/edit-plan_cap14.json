@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 14 — Rumbo al Campo Ferial (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Acustica->Drama y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_14_Rumbo_al_Campo_Ferial",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 67.3,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 0.0,
+        "in": 0.8,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 9.2,
+        "in": 0.45,
+        "out": 10.75,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 19.5,
+        "in": 0.95,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 28.55,
+        "in": 0.65,
+        "out": 11.75,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 39.65,
+        "in": 0.8,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 48.7,
+        "in": 0.35,
+        "out": 10.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 59.0,
+        "in": 0.65,
+        "out": 8.95,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 67.3,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 0.0,
+        "in": 0.8,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 9.2,
+        "in": 0.45,
+        "out": 10.75,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 19.5,
+        "in": 0.95,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 28.55,
+        "in": 0.65,
+        "out": 11.75,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 39.65,
+        "in": 0.8,
+        "out": 9.85,
+        "gain_db": 2.9
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 48.7,
+        "in": 0.35,
+        "out": 10.65,
+        "gain_db": -1.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 59.0,
+        "in": 0.65,
+        "out": 8.95,
+        "gain_db": 0.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 51.65,
+        "gain_db": -6.3
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 39.65,
+        "in": 18.0,
+        "out": 45.65,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_14/cap14_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "RelampagoSano", "comment": "Relámpago recuperado y terneros comiendo", "color": "#22C55E" },
+    { "seconds": 9.2, "name": "PiedraPrueba", "comment": "Mateo guarda la piedra y se cala el sombrero", "color": "#38BDF8" },
+    { "seconds": 19.5, "name": "ApuestaRosaura", "comment": "Doña Rosaura apuesta tres quesos en el Campo Ferial", "color": "#F59E0B" },
+    { "seconds": 28.55, "name": "SorpresaAurelio", "comment": "Don Aurelio ve los terneros sanos en el corral", "color": "#A855F7" },
+    { "seconds": 39.65, "name": "RamiroMercado", "comment": "Ramiro anuncia malas ofertas + Drama Mixkit", "color": "#EF4444" },
+    { "seconds": 48.7, "name": "OfertaHumillante", "comment": "Menos de la mitad por cabeza", "color": "#F97316" },
+    { "seconds": 59.0, "name": "NadieQuiereOfertar", "comment": "Ramiro mira su reloj y Don Aurelio queda acorralado", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap14",
+    "version": 1
+  }
+}

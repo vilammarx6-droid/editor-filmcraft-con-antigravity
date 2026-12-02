@@ -75,13 +75,41 @@ def make_collage(project_arg, explicit_frames=None):
         exports_dir = os.path.join(project_path, "03_exports")
         if os.path.exists(exports_dir):
             mp4s = [os.path.join(exports_dir, f) for f in os.listdir(exports_dir) if f.lower().endswith(".mp4")]
+            mp4s.sort(key=lambda p: (0 if "_master" in os.path.basename(p).lower() else 1, -os.path.getmtime(p)))
             if mp4s:
                 import subprocess
                 master_vid = mp4s[0]
-                for i in range(1, 5):
+                duration = None
+                try:
+                    probe = subprocess.run(
+                        [
+                            "ffprobe", "-v", "error",
+                            "-show_entries", "format=duration",
+                            "-of", "default=noprint_wrappers=1:nokey=1",
+                            master_vid,
+                        ],
+                        capture_output=True,
+                        text=True,
+                        timeout=10,
+                    )
+                    if probe.returncode == 0 and probe.stdout.strip():
+                        duration = float(probe.stdout.strip())
+                except Exception:
+                    duration = None
+
+                if duration is not None and duration > 2.5:
+                    timestamps = [duration * frac for frac in (0.10, 0.35, 0.65, 0.85)]
+                else:
+                    fallback = [0.5, 1.0, 1.5, 2.0]
+                    if duration is not None and duration > 0.15:
+                        timestamps = [min(t, max(0.05, duration - 0.08)) for t in fallback]
+                    else:
+                        timestamps = fallback
+
+                for i, ts in enumerate(timestamps, start=1):
                     frame_out = os.path.join(previews_dir, f"qa_{i:02d}_auto.png")
                     subprocess.run(
-                        ["ffmpeg", "-y", "-ss", f"00:00:0{i*0.5:.1f}", "-i", master_vid, "-vframes", "1", "-q:v", "2", frame_out],
+                        ["ffmpeg", "-y", "-ss", f"{ts:.3f}", "-i", master_vid, "-vframes", "1", "-q:v", "2", frame_out],
                         stdout=subprocess.DEVNULL,
                         stderr=subprocess.DEVNULL,
                     )

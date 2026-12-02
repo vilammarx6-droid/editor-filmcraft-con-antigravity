@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 05 v02 — Fórmula Viral v2 (Cold-Open 2.9s + Titular Gancho Superior 3.25s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_05_La_Clausula_Oculta_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 73.1,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 0.0,
+        "in": 5.4,
+        "out": 8.3,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 2.9,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 12.0,
+        "in": 0.55,
+        "out": 11.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 23.1,
+        "in": 0.3,
+        "out": 9.9,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 32.7,
+        "in": 0.6,
+        "out": 11.4,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 43.5,
+        "in": 0.6,
+        "out": 9.7,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 52.6,
+        "in": 0.9,
+        "out": 11.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 63.3,
+        "in": 0.2,
+        "out": 10.0,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 73.1,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap05",
+        "start": 0.0,
+        "duration": 3.25,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "DESCUBRIERON LA LETRA CHICA",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "CON LA QUE QUERÍA QUITARLE LA HERENCIA",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 0.0,
+        "in": 5.4,
+        "out": 8.3,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 2.9,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": -1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 12.0,
+        "in": 0.55,
+        "out": 11.65,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 23.1,
+        "in": 0.3,
+        "out": 9.9,
+        "gain_db": 1.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 32.7,
+        "in": 0.6,
+        "out": 11.4,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 43.5,
+        "in": 0.6,
+        "out": 9.7,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 52.6,
+        "in": 0.9,
+        "out": 11.6,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 63.3,
+        "in": 0.2,
+        "out": 10.0,
+        "gain_db": -1.1
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 16.9,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 2.9,
+        "in": 6.0,
+        "out": 46.6,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 43.5,
+        "in": 12.0,
+        "out": 41.6,
+        "gain_db": -4.2
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_05/cap05_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (2.9s) + Titular Superior (3.25s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 2.9,
+      "name": "FotoEspia",
+      "comment": "Comedia del dedo gordo de Lucas en la banca",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 12.0,
+      "name": "Clausula3",
+      "comment": "Mateo descubre la cláusula de transferencia automática",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 23.1,
+      "name": "Plazo15Dias",
+      "comment": "Explicación de la trampa de 15 días",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 32.7,
+      "name": "Urgencia",
+      "comment": "Pánico cómico de Lucas y salida a Pampa Blanca",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 43.5,
+      "name": "Emboscada",
+      "comment": "Ramiro les cierra el paso bajo los portales",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 52.6,
+      "name": "CelularRojo",
+      "comment": "Ramiro arrebata el celular rojo de Lucas",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 63.3,
+      "name": "FirmaLasCinco",
+      "comment": "Cliffhanger: tu abuelo firma hoy a las cinco",
+      "color": "#EF4444"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap05",
+    "version": 2
+  }
+}

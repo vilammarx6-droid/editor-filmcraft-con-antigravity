@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 8 — El Toro que Nadie Quiere (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Acústica->Drama y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_08_El_Toro_que_Nadie_Quiere",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 67.4,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 0.0,
+        "in": 0.3,
+        "out": 8.8,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 8.5,
+        "in": 0.8,
+        "out": 11.6,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 19.3,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 28.3,
+        "in": 0.55,
+        "out": 11.75,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 39.5,
+        "in": 0.7,
+        "out": 9.9,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 48.7,
+        "in": 0.7,
+        "out": 11.2,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 59.2,
+        "in": 0.7,
+        "out": 8.9,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 67.4,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 0.0,
+        "in": 0.3,
+        "out": 8.8,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 8.5,
+        "in": 0.8,
+        "out": 11.6,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 19.3,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 28.3,
+        "in": 0.55,
+        "out": 11.75,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 39.5,
+        "in": 0.7,
+        "out": 9.9,
+        "gain_db": 1.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 48.7,
+        "in": 0.7,
+        "out": 11.2,
+        "gain_db": 4.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 59.2,
+        "in": 0.7,
+        "out": 8.9,
+        "gain_db": 5.2
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 18.0,
+        "out": 46.3,
+        "gain_db": -6.2
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 28.3,
+        "in": 18.0,
+        "out": 57.1,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_08/cap08_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Inspeccion", "comment": "Mateo detecta fiebre en los terneros", "color": "#F59E0B" },
+    { "seconds": 8.5, "name": "Forraje", "comment": "Forraje húmedo y malogrado por Ramiro", "color": "#EF4444" },
+    { "seconds": 19.3, "name": "ComediaVaca", "comment": "La vaca estornuda encima de Lucas", "color": "#22C55E" },
+    { "seconds": 28.3, "name": "Urgencia", "comment": "Peligra la venta del domingo + Drama Mixkit", "color": "#EF4444" },
+    { "seconds": 39.5, "name": "Buzon", "comment": "El veterinario municipal viajó a Cusco", "color": "#A855F7" },
+    { "seconds": 48.7, "name": "Dilema", "comment": "Solo una agrónoma puede curar el brote", "color": "#38BDF8" },
+    { "seconds": 59.2, "name": "ValeriaMendoza", "comment": "Mateo decide ir a la plaza a buscar a Valeria", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap08",
+    "version": 1
+  }
+}

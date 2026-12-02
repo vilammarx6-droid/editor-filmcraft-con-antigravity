@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="36" y="108" width="1008" height="614" rx="22" />
+    </clipPath>
+    <linearGradient id="skyDawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E0403" />
+      <stop offset="55%" stop-color="#6A0B04" />
+      <stop offset="100%" stop-color="#C96A12" />
+    </linearGradient>
+    <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140303" />
+      <stop offset="65%" stop-color="#420704" />
+      <stop offset="100%" stop-color="#7C0A02" />
+    </linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0305" />
+      <stop offset="100%" stop-color="#28090B" />
+    </linearGradient>
+    <linearGradient id="skyHope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F0708" />
+      <stop offset="55%" stop-color="#6B140C" />
+      <stop offset="100%" stop-color="#D99B16" />
+    </linearGradient>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1080" fill="#120303" />
+
+  <rect x="36" y="30" width="14" height="52" rx="4" fill="#F7E017" />
+  <rect x="60" y="30" width="690" height="52" rx="10" fill="#1E0B0A" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="82" y="65" font-family="Impact, 'Arial Narrow', sans-serif" font-size="27" letter-spacing="1.2" fill="#F7E017">03 / 12</text>
+  <line x1="172" y1="40" x2="172" y2="72" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="190" y="63" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.6" fill="#FFFDF5">SECCIÓN 1 · ACTA FISCAL DEL COLAPSO</text>
+
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="#120303" />
+  <g clip-path="url(#stageClip)">
+    
+    <rect x="36" y="108" width="1008" height="614" fill="url(#skyNight)"/>
+    
+    <path d="M 20,360 L 140,225 L 245,295 L 385,175 L 520,275 L 675,190 L 810,290 L 945,205 L 1060,360 Z" fill="#310705" />
+    <path d="M 20,370 L 110,285 L 220,340 L 340,255 L 470,330 L 610,245 L 760,325 L 910,265 L 1060,370 Z" fill="#1F0404" />
+    
+    <path d="M 520,260 L 970,260 L 1005,335 L 490,335 Z" fill="#3B2311" stroke="#F7E017" stroke-width="3.5"/>
+    <path d="M 535,274 L 952,274 L 976,316 L 512,316 Z" fill="#7C0A02"/>
+    <path d="M 695,318 C 675,420 715,515 805,595 C 885,660 950,685 1044,715 L 1044,722 L 600,722 C 565,640 570,515 620,322 Z" fill="#5E3D22" stroke="#7C0A02" stroke-width="5"/>
+    <text x="748" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="900" fill="#F7E017">POZA DE CIANURACIÓN COLAPSADA</text>
+
+    <rect x="64" y="138" width="388" height="534" rx="12" fill="#FFFDF5" stroke="#120303" stroke-width="5"/>
+    <rect x="64" y="138" width="388" height="64" rx="10" fill="#120303"/>
+    <text x="258" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#F7E017">SECCIÓN 1 · ACTA FISCAL</text>
+    <text x="92" y="242" font-family="Arial, sans-serif" font-size="16" font-weight="900" fill="#7C0A02">HECHO VERIFICADO EN CAMPO:</text>
+    <rect x="92" y="264" width="325" height="11" rx="4" fill="#120303"/>
+    <rect x="92" y="290" width="295" height="10" rx="4" fill="#475569"/>
+    <rect x="92" y="314" width="315" height="10" rx="4" fill="#475569"/>
+    <rect x="92" y="338" width="265" height="10" rx="4" fill="#475569"/>
+    <rect x="92" y="382" width="332" height="76" rx="8" fill="#FEE2E2" stroke="#7C0A02" stroke-width="3"/>
+    <text x="258" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="900" fill="#7C0A02">LODO TÓXICO SEPULTÓ</text>
+    <text x="258" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="900" fill="#120303">PASTOS Y AFLUENTES</text>
+    <g transform="translate(258,566) rotate(-10)">
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#7C0A02" stroke-width="6"/>
+      <circle cx="0" cy="0" r="57" fill="none" stroke="#7C0A02" stroke-width="2.5"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#7C0A02">VERIFICADO</text>
+    </g>
+
+    
+    <g transform="translate(570,682) scale(1.22)">
+      <rect x="-20" y="-56" width="15" height="56" rx="4" fill="#171717" stroke="#120303" stroke-width="3"/>
+      <rect x="5" y="-56" width="15" height="56" rx="4" fill="#171717" stroke="#120303" stroke-width="3"/>
+      <path d="M -34,-138 L 34,-138 L 40,-54 L -40,-54 Z" fill="#1F2937" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="-12,-138 12,-138 0,-102" fill="#FFFDF5"/>
+      <polygon points="-5,-132 5,-132 7,-84 0,-74 -7,-84" fill="#7C0A02"/>
+      <path d="M -34,-132 L -48,-76" fill="none" stroke="#1F2937" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 34,-132 L 48,-76" fill="none" stroke="#1F2937" stroke-width="14" stroke-linecap="round"/>
+      
+        <rect x="-76" y="-138" width="54" height="68" rx="4" fill="#FFFDF5" stroke="#120303" stroke-width="3.5" transform="rotate(-8 -49 -104)"/>
+        <rect x="-66" y="-122" width="34" height="6" fill="#120303" transform="rotate(-8 -49 -104)"/>
+        <rect x="-66" y="-108" width="26" height="5" fill="#7C0A02" transform="rotate(-8 -49 -104)"/>
+        <circle cx="-40" cy="-86" r="10" fill="#7C0A02" opacity="0.9"/>
+        
+      <circle cx="0" cy="-168" r="27" fill="#E6B89C" stroke="#120303" stroke-width="4"/>
+      <path d="M -27,-176 Q -24,-204 4,-204 Q 28,-202 26,-178 Q 8,-186 -27,-176 Z" fill="#120303"/>
+      <circle cx="-11" cy="-170" r="3.2" fill="#120303"/>
+      <circle cx="11" cy="-170" r="3.2" fill="#120303"/>
+      <path d="M -9,-150 Q 0,-154 9,-150" fill="none" stroke="#120303" stroke-width="3"/>
+      <rect x="-20" y="-175" width="16" height="10" rx="2" fill="none" stroke="#120303" stroke-width="2.5"/><rect x="4" y="-175" width="16" height="10" rx="2" fill="none" stroke="#120303" stroke-width="2.5"/><line x1="-4" y1="-170" x2="4" y2="-170" stroke="#120303" stroke-width="2.5"/>
+      
+    </g>
+    
+    
+  </g>
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="none" stroke="#7C0A02" stroke-width="4" />
+
+  <line x1="36" y1="734" x2="1044" y2="734" stroke="#7C0A02" stroke-width="3" />
+  <rect x="36" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+  <rect x="954" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+</svg>

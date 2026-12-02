@@ -1,0 +1,34 @@
+﻿{
+    "chapter":  14,
+    "title":  "Rumbo al Campo Ferial",
+    "timestamp":  "2026-11-25T22:30:13.9540511-05:00",
+    "flow_credits_spent":  77,
+    "flow_credits_remaining":  772,
+    "deliverables":  {
+                         "master_mp4":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap14_v01_master.mp4",
+                                            "bytes":  134454347,
+                                            "sha256":  "9115DD78C2E9AE891DD7281135C4487BBD04865DE5399C538CF0D3E6442A05F9"
+                                        },
+                         "fcproj":  {
+                                        "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap14_v01.fcproj",
+                                        "bytes":  31029,
+                                        "sha256":  "65B1BC685AF9EE185F3ADF922A8EA9BDC2EA119CAF6F4AC7AA835CBB07E99E81"
+                                    },
+                         "cover_jpg":  {
+                                           "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap14.jpg",
+                                           "bytes":  327798,
+                                           "sha256":  "694F11B32FD69A5BF0446A3FBDF94E571A441A00F41C426A06876BFE3D8F43E5"
+                                       },
+                         "collage_qc":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap14.png",
+                                            "bytes":  759514,
+                                            "sha256":  "8F643B043DC1B809A46B3ADB8FBAAA7A01E1E3CDBCB16024C0488669CDCF054F"
+                                        }
+                     },
+    "downloads_copies":  [
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP14_Rumbo_al_Campo_Ferial_v01_master.mp4",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP14_Rumbo_al_Campo_Ferial_v01.fcproj",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP14_Rumbo_al_Campo_Ferial_portada.jpg"
+                         ]
+}

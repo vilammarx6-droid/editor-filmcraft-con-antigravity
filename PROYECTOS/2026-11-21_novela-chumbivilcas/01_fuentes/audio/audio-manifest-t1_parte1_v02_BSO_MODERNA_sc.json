@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "t1_parte1_v02_mix.wav",
+  "output_file": "t1_parte1_v02_BSO_MODERNA_sc.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\01_fuentes\\audio\\t1_parte1_v02_BSO_MODERNA_sc.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 546.1,
+  "sample_format": "Int24",
+  "size_bytes": 157276904,
+  "sha256": "0641D20F17AF75F6829B2B3CC15B3B3F39C42B3DC64E73AE483D773B6BA2BC4F",
+  "peak_normalized": false
+}

@@ -1,0 +1,15 @@
+{
+  "template": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\HERRAMIENTAS\\effectcraft\\templates\\lower_third_clean.ectemplate",
+  "comp": "Lower Third",
+  "values": {
+    "Name": "YAWARMAYU",
+    "Title": "Caso Minera Crespo",
+    "Bar Color": [0.4863, 0.0392, 0.0078, 1.0]
+  },
+  "fps": 30,
+  "start": 0.0,
+  "end": 5.0,
+  "format": "prores",
+  "channels": "rgba",
+  "output": "lt_yawarmayu.mov"
+}

@@ -1,0 +1,35 @@
+﻿{
+    "chapter":  16,
+    "title":  "El Pacto Bajo el Poncho (Gran Final Temporada 1)",
+    "formula":  "Viral v2 (Cold-Open 0:00-0:02.85 + V3 Top Hook 3.1s)",
+    "timestamp":  "2026-11-26T13:29:50.9654361-05:00",
+    "flow_credits_spent":  82,
+    "flow_credits_remaining":  663,
+    "deliverables":  {
+                         "master_mp4":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap16_v01_master.mp4",
+                                            "bytes":  156321653,
+                                            "sha256":  "C1726A8F09B395144EE740355DFA98CDC7C6C7BF08C6CB2F97D534A8125F3156"
+                                        },
+                         "fcproj":  {
+                                        "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap16_v01.fcproj",
+                                        "bytes":  42552,
+                                        "sha256":  "2C04407C70C1DC05FF58B44B375EC8A2C9BA8238BB05090F558AAC208836501D"
+                                    },
+                         "cover_jpg":  {
+                                           "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap16.jpg",
+                                           "bytes":  342123,
+                                           "sha256":  "B76F82EDEE56404E8C111A5DBEDFFFFA83E1E9474E95EFD467050020C0EDAC78"
+                                       },
+                         "collage_qc":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap16.png",
+                                            "bytes":  743199,
+                                            "sha256":  "FFFED87E9A51F67C9490DE4109F026CC7FF29D2225C72F622FEDF84210564CAE"
+                                        }
+                     },
+    "downloads_copies":  [
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP16_El_Pacto_Bajo_el_Poncho_FINAL_T1_v01_master.mp4",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP16_El_Pacto_Bajo_el_Poncho_FINAL_T1_v01.fcproj",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP16_El_Pacto_Bajo_el_Poncho_FINAL_T1_portada.jpg"
+                         ]
+}

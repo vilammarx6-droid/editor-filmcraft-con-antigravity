@@ -12,8 +12,14 @@ import json
 import hashlib
 import subprocess
 import argparse
+import re
+from glob import glob
 from datetime import datetime, timezone
 from PIL import Image
+
+def _semver_key(path):
+    m = re.search(r"(\d+)\.(\d+)\.(\d+)", path)
+    return tuple(int(x) for x in m.groups()) if m else (0, 0, 0)
 
 def get_effectcraft_cli():
     if os.environ.get("EFFECTCRAFT_CLI") and os.path.exists(os.environ["EFFECTCRAFT_CLI"]):
@@ -27,9 +33,9 @@ def get_effectcraft_cli():
             if cfg.get("effectcraft_cli") and os.path.exists(cfg["effectcraft_cli"]):
                 return cfg["effectcraft_cli"]
 
-    cand = os.path.expanduser(r"~/.gemini/antigravity/scratch/craft_tools/effectcraft/effectcraft-0.11.1-windows-x64-portable/effectcraft-cli.exe")
-    if os.path.exists(cand):
-        return cand
+    cands = sorted(glob(os.path.expanduser(r"~/.gemini/antigravity/scratch/craft_tools/effectcraft/*/effectcraft-cli.exe")), key=_semver_key, reverse=True)
+    if cands:
+        return cands[0]
         
     raise FileNotFoundError("No se encontró effectcraft-cli.exe. Ejecuta setup-entorno.ps1")
 

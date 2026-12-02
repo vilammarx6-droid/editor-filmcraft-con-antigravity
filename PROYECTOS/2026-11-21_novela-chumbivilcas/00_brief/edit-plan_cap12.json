@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 12 — La Defensa de Doña Carmen (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Drama->Emotiva y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_12_La_Defensa_de_Dona_Carmen",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 67.1,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 0.0,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 9.0,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 20.6,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 29.6,
+        "in": 0.55,
+        "out": 11.95,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 41.0,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 50.1,
+        "in": 0.8,
+        "out": 9.5,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 58.8,
+        "in": 0.7,
+        "out": 9.0,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 67.1,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 0.0,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 3.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 9.0,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 20.6,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 29.6,
+        "in": 0.55,
+        "out": 11.95,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 41.0,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": 1.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 50.1,
+        "in": 0.8,
+        "out": 9.5,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 58.8,
+        "in": 0.7,
+        "out": 9.0,
+        "gain_db": 0.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 26.0,
+        "out": 55.6,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 29.6,
+        "in": 36.0,
+        "out": 73.5,
+        "gain_db": -9.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_12/cap12_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "TormentaFonda", "comment": "Don Aurelio reclama a Carmen en la fonda", "color": "#EF4444" },
+    { "seconds": 9.0, "name": "Prohibicion", "comment": "Aurelio prohíbe a Mateo ver a Valeria", "color": "#F59E0B" },
+    { "seconds": 20.6, "name": "Comensales", "comment": "Rosaura y Lucas congelados comiendo", "color": "#22C55E" },
+    { "seconds": 29.6, "name": "DefensaCarmen", "comment": "Doña Carmen le alza la voz a su papá + Emotiva Mixkit", "color": "#38BDF8" },
+    { "seconds": 41.0, "name": "FrenaRamiro", "comment": "Carmen corta en seco los cuentos de Ramiro", "color": "#A855F7" },
+    { "seconds": 50.1, "name": "OrgulloAurelio", "comment": "Don Aurelio se levanta herido", "color": "#EF4444" },
+    { "seconds": 58.8, "name": "SoloALaFeria", "comment": "Un qorilazo no mendiga favores (corte seco)", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap12",
+    "version": 1
+  }
+}

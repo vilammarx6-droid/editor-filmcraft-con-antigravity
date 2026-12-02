@@ -1,0 +1,18 @@
+﻿{
+    "proyecto":  "2026-11-21_novela-chumbivilcas",
+    "pieza":  "Trailer_Cinema_v04",
+    "version":  "v04",
+    "timestamp":  "2026-11-21T20:31:57.8791574-05:00",
+    "status":  "APPROVED",
+    "filmcraft_project":  "02_filmcraft/novela-chumbivilcas-trailer-60s_v04.fcproj",
+    "filmcraft_project_sha256":  "E4A80A37F46AEEED6F786AA7ED69EE60BEDFB969D2BB5556FDBD2598A54F78E9",
+    "edit_manifest":  "02_filmcraft/edit-manifest_v04.json",
+    "master_export":  "03_exports/novela-chumbivilcas-trailer-60s_v04_master.mp4",
+    "master_sha256":  "511829A52E64FBACBDCD80BA8B7EE8BAB274833A2E17482911A9711CB3028315",
+    "captions_burned":  true,
+    "music_bed_continuous":  true,
+    "sfx_count":  20,
+    "thumbnail":  "03_exports/thumbnail.jpg",
+    "thumbnail_sha256":  "7A2B741E9A24EA65A431638222511B5D09D4C58112AF049DE51596920EFECE71",
+    "qa_collage":  "04_previews/collage_qc.png"
+}

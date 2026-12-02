@@ -14,8 +14,12 @@
                                                         "--autosave",
                                                         "--automation-read-root",
                                                         "{{REPO_ROOT}}",
+                                                        "--automation-read-root",
+                                                        "{{USER_DOWNLOADS}}",
                                                         "--automation-write-root",
-                                                        "{{REPO_ROOT}}"
+                                                        "{{REPO_ROOT}}",
+                                                        "--automation-write-root",
+                                                        "{{USER_DOWNLOADS}}"
                                                     ],
                                            "command":  "{{EFFECTCRAFT_CLI}}"
                                        },
@@ -24,8 +28,10 @@
                                                        "mcp",
                                                        "--automation-read-root",
                                                        "{{REPO_ROOT}}",
+                                                       "--automation-read-root",
+                                                       "{{USER_DOWNLOADS}}",
                                                        "--automation-write-root",
-                                                       "{{REPO_ROOT}}"
+                                                       "{{USER_HOME}}"
                                                    ],
                                           "command":  "{{PHOTOCRAFT_CLI}}"
                                       },
@@ -34,10 +40,95 @@
                                                        "mcp",
                                                        "--automation-read-root",
                                                        "{{REPO_ROOT}}",
+                                                       "--automation-read-root",
+                                                       "{{USER_DOWNLOADS}}",
                                                        "--automation-write-root",
-                                                       "{{REPO_ROOT}}"
+                                                       "{{REPO_ROOT}}",
+                                                       "--automation-write-root",
+                                                       "{{USER_DOWNLOADS}}"
                                                    ],
                                           "command":  "{{SOUNDCRAFT_CLI}}"
-                                      }
+                                      },
+                       "vectorcraft":  {
+                                           "args":  [
+                                                        "mcp",
+                                                        "--headless",
+                                                        "--automation-read-root",
+                                                        "{{REPO_ROOT}}",
+                                                        "--automation-read-root",
+                                                        "{{USER_DOWNLOADS}}",
+                                                        "--automation-write-root",
+                                                        "{{REPO_ROOT}}",
+                                                        "--automation-write-root",
+                                                        "{{USER_DOWNLOADS}}"
+                                                    ],
+                                           "command":  "{{VECTORCRAFT_CLI}}"
+                                       },
+                       "anicraft":  {
+                                        "args":  [
+                                                     "mcp"
+                                                 ],
+                                        "command":  "{{ANICRAFT_CLI}}"
+                                    },
+                       "designcraft":  {
+                                           "args":  [
+                                                        "mcp",
+                                                        "--automation-read-root",
+                                                        "{{REPO_ROOT}}",
+                                                        "--automation-read-root",
+                                                        "{{USER_DOWNLOADS}}",
+                                                        "--automation-write-root",
+                                                        "{{REPO_ROOT}}",
+                                                        "--automation-write-root",
+                                                        "{{USER_DOWNLOADS}}"
+                                                    ],
+                                           "command":  "{{DESIGNCRAFT_CLI}}"
+                                       },
+                       "deckcraft":  {
+                                         "args":  [
+                                                      "mcp",
+                                                      "--automation-read-root",
+                                                      "{{REPO_ROOT}}",
+                                                      "--automation-read-root",
+                                                      "{{USER_DOWNLOADS}}",
+                                                      "--automation-write-root",
+                                                      "{{REPO_ROOT}}",
+                                                      "--automation-write-root",
+                                                      "{{USER_DOWNLOADS}}"
+                                                  ],
+                                         "command":  "{{DECKCRAFT_CLI}}"
+                                     },
+                       "figcraft":  {
+                                        "args":  [
+                                                     "mcp",
+                                                     "--automation-read-root",
+                                                     "{{REPO_ROOT}}",
+                                                     "--automation-read-root",
+                                                     "{{USER_DOWNLOADS}}",
+                                                     "--automation-write-root",
+                                                     "{{REPO_ROOT}}",
+                                                     "--automation-write-root",
+                                                     "{{USER_DOWNLOADS}}"
+                                                 ],
+                                        "command":  "{{FIGCRAFT_CLI}}"
+                                    },
+                       "lightcraft":  {
+                                          "args":  [
+                                                       "mcp",
+                                                       "--compact"
+                                                   ],
+                                          "command":  "{{LIGHTCRAFT_CLI}}"
+                                      },
+                       "pdfcraft":  {
+                                        "args":  [
+                                                     "mcp",
+                                                     "--compact",
+                                                     "--automation-read-root",
+                                                     "{{USER_HOME}}",
+                                                     "--automation-write-root",
+                                                     "{{USER_HOME}}"
+                                                 ],
+                                        "command":  "{{PDFCRAFT_CLI}}"
+                                    }
                    }
 }

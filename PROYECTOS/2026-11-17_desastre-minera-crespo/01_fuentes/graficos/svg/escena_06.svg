@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="36" y="108" width="1008" height="614" rx="22" />
+    </clipPath>
+    <linearGradient id="skyDawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E0403" />
+      <stop offset="55%" stop-color="#6A0B04" />
+      <stop offset="100%" stop-color="#C96A12" />
+    </linearGradient>
+    <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140303" />
+      <stop offset="65%" stop-color="#420704" />
+      <stop offset="100%" stop-color="#7C0A02" />
+    </linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0305" />
+      <stop offset="100%" stop-color="#28090B" />
+    </linearGradient>
+    <linearGradient id="skyHope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F0708" />
+      <stop offset="55%" stop-color="#6B140C" />
+      <stop offset="100%" stop-color="#D99B16" />
+    </linearGradient>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1080" fill="#120303" />
+
+  <rect x="36" y="30" width="14" height="52" rx="4" fill="#F7E017" />
+  <rect x="60" y="30" width="690" height="52" rx="10" fill="#1E0B0A" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="82" y="65" font-family="Impact, 'Arial Narrow', sans-serif" font-size="27" letter-spacing="1.2" fill="#F7E017">06 / 12</text>
+  <line x1="172" y1="40" x2="172" y2="72" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="190" y="63" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.6" fill="#FFFDF5">SECCIÓN 3 · GLACIARES ROCOSOS DESTRUIDOS</text>
+
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="#120303" />
+  <g clip-path="url(#stageClip)">
+    
+    <rect x="36" y="108" width="1008" height="292" fill="url(#skyDawn)"/>
+    
+    <path d="M 20,390 L 140,255 L 245,325 L 385,205 L 520,305 L 675,220 L 810,320 L 945,235 L 1060,390 Z" fill="#3E110E" />
+    <path d="M 20,400 L 110,315 L 220,370 L 340,285 L 470,360 L 610,275 L 760,355 L 910,295 L 1060,400 Z" fill="#240806" />
+    
+    <ellipse cx="230" cy="392" rx="145" ry="26" fill="#38BDF8" stroke="#FFFDF5" stroke-width="3"/>
+    <rect x="36" y="400" width="1008" height="322" fill="#23120D"/>
+    <path d="M 36,400 L 1044,400" stroke="#F7E017" stroke-width="5"/>
+    <polygon points="150,480 280,445 360,520 315,635 170,620 115,545" fill="#A5F3FC" stroke="#FFFDF5" stroke-width="4"/>
+    <polygon points="355,465 510,435 585,540 490,655 345,620" fill="#38BDF8" stroke="#A5F3FC" stroke-width="4"/>
+    <polygon points="605,475 770,445 845,565 730,660 570,625" fill="#A5F3FC" stroke="#FFFDF5" stroke-width="4"/>
+    <path d="M 480,430 L 440,515 L 475,555 L 420,640" fill="none" stroke="#7C0A02" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 675,440 L 635,530 L 690,575 L 645,650" fill="none" stroke="#7C0A02" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(765,365)">
+      <rect x="-85" y="0" width="185" height="38" rx="18" fill="#120303" stroke="#F7E017" stroke-width="3"/>
+      <circle cx="-58" cy="19" r="10" fill="#F7E017"/>
+      <circle cx="0" cy="19" r="10" fill="#F7E017"/>
+      <circle cx="72" cy="19" r="10" fill="#F7E017"/>
+      <rect x="-52" y="-76" width="122" height="76" rx="10" fill="#F7E017" stroke="#120303" stroke-width="4"/>
+      <rect x="-36" y="-62" width="52" height="40" rx="6" fill="#120303"/>
+      <!-- Contorno oscuro primero, relleno amarillo encima -->
+      <path d="M -45,-34 L -175,-98 L -255,58" fill="none" stroke="#120303" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -45,-34 L -175,-98 L -255,58" fill="none" stroke="#F7E017" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -275,52 L -230,52 L -245,98 L -290,82 Z" fill="#7C0A02" stroke="#120303" stroke-width="4"/>
+    </g>
+
+    <rect x="64" y="132" width="490" height="50" rx="10" fill="#120303" stroke="#F7E017" stroke-width="2.5"/>
+    <text x="309" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="900" fill="#F7E017">GLACIARES ROCOSOS · ZONA INAIGEM</text>
+    <rect x="64" y="654" width="475" height="44" rx="8" fill="#7C0A02" stroke="#FFFDF5" stroke-width="2.5"/>
+    <text x="301" y="683" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="#FFFDF5">SEGURO HÍDRICO MILENARIO DESTRUIDO</text>
+    
+  </g>
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="none" stroke="#7C0A02" stroke-width="4" />
+
+  <line x1="36" y1="734" x2="1044" y2="734" stroke="#7C0A02" stroke-width="3" />
+  <rect x="36" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+  <rect x="954" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+</svg>

@@ -1,0 +1,18 @@
+﻿{
+    "proyecto":  "2026-11-21_novela-chumbivilcas",
+    "pieza":  "CAP_01_El_Sombrero_en_la_Puerta",
+    "version":  "v01",
+    "timestamp":  "2026-11-22T00:02:36.4480069-05:00",
+    "status":  "APPROVED",
+    "filmcraft_project":  "02_filmcraft/novela-chumbivilcas-cap01_v01.fcproj",
+    "filmcraft_project_sha256":  "E644235D4E654848E97DF43EBFD419FB15DB4FE71E733840CD6A78155FE6A875",
+    "edit_manifest":  "02_filmcraft/edit-manifest_v01.json",
+    "master_export":  "03_exports/novela-chumbivilcas-cap01_v01_master.mp4",
+    "master_sha256":  "7F5D8162F0DB4A34A9EC7A44273B7E8E78AA5CC57330541C9CCEC5E2365984E3",
+    "captions_burned":  true,
+    "captions_style":  "short-drama_white_outlined_no_box",
+    "music_bed_continuous":  true,
+    "thumbnail":  "03_exports/thumbnail_cap01.jpg",
+    "thumbnail_sha256":  "3490DC3FF5A5B54C386B78C69D80F4FB32BEB9FDAE0400AF707999A050B82557",
+    "qa_collage":  "04_previews/collage_qc_cap01.png"
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-18_glaciares-chumbivilcas",
+  "description": "Debate 9:16 editorial sobre permiso minero sobre glaciares en Chumbivilcas (Yawarmayu).",
+  "sequence": {
+    "name": "Principal",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 1
+  },
+  "duration": 57.0,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "graficos/escena_01.png",
+        "start": 0.0,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 101.5
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_02.png",
+        "start": 5.7,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 102.2
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_03.png",
+        "start": 11.4,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 101.8
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_04.png",
+        "start": 17.1,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 102.5
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_05.png",
+        "start": 22.8,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 101.6
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_06.png",
+        "start": 28.5,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 102.4
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_07.png",
+        "start": 34.2,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 101.8
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_08.png",
+        "start": 39.9,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 102.2
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_09.png",
+        "start": 45.6,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 101.6
+        }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_10.png",
+        "start": 51.3,
+        "duration": 5.7,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 102.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source": "graficos/overlay_debate.mov",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 57.0,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 100.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "media",
+        "source": "graficos/logo_yawarmayu.png",
+        "start": 0.0,
+        "duration": 57.0,
+        "motion": {
+          "position": [
+            891.0,
+            272.0
+          ],
+          "scale": 22.5,
+          "opacity": 82.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "audio/debate_master_48k.wav",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 57.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "comment": "Turno 1: 0.0s - 11.42s",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 11.42,
+      "name": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "comment": "Turno 2: 11.42s - 22.6s",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 22.6,
+      "name": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "comment": "Turno 3: 22.6s - 27.22s",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 27.22,
+      "name": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "comment": "Turno 4: 27.22s - 41.8s",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 41.8,
+      "name": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "comment": "Turno 5: 41.8s - 46.2s",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 46.2,
+      "name": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "comment": "Turno 6: 46.2s - 53.3s",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 53.3,
+      "name": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "comment": "Turno 7: 53.3s - 57.0s",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 37.2,
+      "name": "Dato Clave - 6 GLACIARES ROCOSOS OFICIALES",
+      "comment": "Cifra clave puntual (max 1 cifra + 3 palabras)",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 53.3,
+      "name": "Cierre - ¿MINERÍA O GLACIARES EN CHUMBIVILCAS?",
+      "comment": "COMENTA TU POSTURA",
+      "color": "#F7E017"
+    }
+  ],
+  "output": {
+    "slug": "glaciares-chumbivilcas"
+  }
+}

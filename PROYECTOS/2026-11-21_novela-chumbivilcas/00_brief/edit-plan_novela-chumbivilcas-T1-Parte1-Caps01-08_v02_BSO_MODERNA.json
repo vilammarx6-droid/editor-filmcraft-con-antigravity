@@ -1,0 +1,1294 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Temporada 1 Parte 1 v02 — BSO Moderna Lyria 3.5 (105-120 BPM) + Cuernos Wakawaqra + Sidechain ProMix",
+  "sequence": {
+    "name": "T1_Parte1_Caps01_al_08",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 546.1,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 0.45,
+        "out": 4.15,
+        "motion": {
+          "scale": 105.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip01_llegada.mp4",
+        "start": 3.7,
+        "in": 0.9,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip02_choque_frio.mp4",
+        "start": 12.7,
+        "in": 0.05,
+        "out": 11.45,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip03_duelo_abuelo.mp4",
+        "start": 24.1,
+        "in": 0.5,
+        "out": 9.4,
+        "motion": {
+          "scale": 104.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip04_comedia_lucas.mp4",
+        "start": 33.0,
+        "in": 0.55,
+        "out": 11.45,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip05_sospecha.mp4",
+        "start": 43.9,
+        "in": 0.9,
+        "out": 9.1,
+        "motion": {
+          "scale": 105.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip06_estallido.mp4",
+        "start": 52.1,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": {
+          "scale": 104.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip07_cliffhanger.mp4",
+        "start": 63.7,
+        "in": 0.7,
+        "out": 7.8,
+        "motion": {
+          "scale": 105.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip01_carpeta.mp4",
+        "start": 70.8,
+        "in": 0.2,
+        "out": 7.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip02_dueno.mp4",
+        "start": 78.3,
+        "in": 0.6,
+        "out": 11.7,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip03_propuesta.mp4",
+        "start": 89.4,
+        "in": 0.6,
+        "out": 9.2,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip04_foto_lucas.mp4",
+        "start": 98.0,
+        "in": 0.25,
+        "out": 11.55,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip05_corazon.mp4",
+        "start": 109.3,
+        "in": 0.85,
+        "out": 9.95,
+        "motion": {
+          "scale": 104.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip06_silencio_ramiro.mp4",
+        "start": 118.4,
+        "in": 0.05,
+        "out": 11.35,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip07_compromiso.mp4",
+        "start": 129.7,
+        "in": 0.25,
+        "out": 9.95,
+        "motion": {
+          "scale": 104.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip01_entrada_fonda.mp4",
+        "start": 139.4,
+        "in": 0.4,
+        "out": 9.5,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip02_explicacion.mp4",
+        "start": 148.5,
+        "in": 0.1,
+        "out": 11.4,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip03_rosaura.mp4",
+        "start": 159.8,
+        "in": 0.1,
+        "out": 7.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip04_sospecha_ramiro.mp4",
+        "start": 167.5,
+        "in": 0.45,
+        "out": 11.75,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip05_libreta.mp4",
+        "start": 178.8,
+        "in": 0.5,
+        "out": 9.3,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip06_entrada_valeria.mp4",
+        "start": 187.6,
+        "in": 0.25,
+        "out": 10.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip07_cliffhanger.mp4",
+        "start": 198.0,
+        "in": 0.65,
+        "out": 9.55,
+        "motion": {
+          "scale": 104.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip01_recibo.mp4",
+        "start": 206.9,
+        "in": 1.0,
+        "out": 8.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip02_mate_hirviendo.mp4",
+        "start": 214.8,
+        "in": 0.6,
+        "out": 11.4,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip03_orgullo.mp4",
+        "start": 225.6,
+        "in": 0.6,
+        "out": 9.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip04_salida_fonda.mp4",
+        "start": 234.7,
+        "in": 0.8,
+        "out": 11.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip05_cruce_plaza.mp4",
+        "start": 245.8,
+        "in": 0.7,
+        "out": 9.2,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip06_advertencia.mp4",
+        "start": 254.3,
+        "in": 0.3,
+        "out": 9.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip07_cliffhanger.mp4",
+        "start": 263.7,
+        "in": 0.3,
+        "out": 10.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 273.4,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 282.5,
+        "in": 0.55,
+        "out": 11.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 293.6,
+        "in": 0.3,
+        "out": 9.9,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 303.2,
+        "in": 0.6,
+        "out": 11.4,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 314.0,
+        "in": 0.6,
+        "out": 9.7,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 323.1,
+        "in": 0.9,
+        "out": 11.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 333.8,
+        "in": 0.2,
+        "out": 10.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip01_recuperacion.mp4",
+        "start": 343.6,
+        "in": 0.25,
+        "out": 8.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip02_provocacion.mp4",
+        "start": 352.1,
+        "in": 0.25,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip03_rosaura.mp4",
+        "start": 363.8,
+        "in": 0.5,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip04_carmen.mp4",
+        "start": 373.2,
+        "in": 0.9,
+        "out": 11.5,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip05_reloj.mp4",
+        "start": 383.8,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip06_orden_materna.mp4",
+        "start": 392.8,
+        "in": 1.1,
+        "out": 11.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 403.5,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 412.5,
+        "in": 0.7,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 421.8,
+        "in": 0.65,
+        "out": 9.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 431.1,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 440.3,
+        "in": 0.7,
+        "out": 11.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 451.3,
+        "in": 0.8,
+        "out": 9.7,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 460.2,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 469.2,
+        "in": 0.3,
+        "out": 9.8,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 478.7,
+        "in": 0.3,
+        "out": 8.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 487.2,
+        "in": 0.8,
+        "out": 11.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 498.0,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 507.0,
+        "in": 0.55,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 518.2,
+        "in": 0.7,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 527.4,
+        "in": 0.7,
+        "out": 11.2,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 537.9,
+        "in": 0.7,
+        "out": 8.9,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 546.1,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Pelicula_T1_Parte1",
+        "start": 0.0,
+        "duration": 4.0,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              940,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              940,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "TEMPORADA 1 • PARTE 1 (CAPS 1 AL 8)",
+            "position": [
+              540,
+              165
+            ],
+            "size": 38,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "SU PRIMO QUISO QUITARLE LA ESTANCIA AL ABUELO",
+            "position": [
+              540,
+              212
+            ],
+            "size": 28,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 0.45,
+        "out": 4.15,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip01_llegada.mp4",
+        "start": 3.7,
+        "in": 0.9,
+        "out": 9.9,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip02_choque_frio.mp4",
+        "start": 12.7,
+        "in": 0.05,
+        "out": 11.45,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip03_duelo_abuelo.mp4",
+        "start": 24.1,
+        "in": 0.5,
+        "out": 9.4,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip04_comedia_lucas.mp4",
+        "start": 33.0,
+        "in": 0.55,
+        "out": 11.45,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip05_sospecha.mp4",
+        "start": 43.9,
+        "in": 0.9,
+        "out": 9.1,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip06_estallido.mp4",
+        "start": 52.1,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_01/cap01_clip07_cliffhanger.mp4",
+        "start": 63.7,
+        "in": 0.7,
+        "out": 7.8,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip01_carpeta.mp4",
+        "start": 70.8,
+        "in": 0.2,
+        "out": 7.7,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip02_dueno.mp4",
+        "start": 78.3,
+        "in": 0.6,
+        "out": 11.7,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip03_propuesta.mp4",
+        "start": 89.4,
+        "in": 0.6,
+        "out": 9.2,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip04_foto_lucas.mp4",
+        "start": 98.0,
+        "in": 0.25,
+        "out": 11.55,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip05_corazon.mp4",
+        "start": 109.3,
+        "in": 0.85,
+        "out": 9.95,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip06_silencio_ramiro.mp4",
+        "start": 118.4,
+        "in": 0.05,
+        "out": 11.35,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip07_compromiso.mp4",
+        "start": 129.7,
+        "in": 0.25,
+        "out": 9.95,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip01_entrada_fonda.mp4",
+        "start": 139.4,
+        "in": 0.4,
+        "out": 9.5,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip02_explicacion.mp4",
+        "start": 148.5,
+        "in": 0.1,
+        "out": 11.4,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip03_rosaura.mp4",
+        "start": 159.8,
+        "in": 0.1,
+        "out": 7.8,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip04_sospecha_ramiro.mp4",
+        "start": 167.5,
+        "in": 0.45,
+        "out": 11.75,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip05_libreta.mp4",
+        "start": 178.8,
+        "in": 0.5,
+        "out": 9.3,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip06_entrada_valeria.mp4",
+        "start": 187.6,
+        "in": 0.25,
+        "out": 10.65,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_03/cap03_clip07_cliffhanger.mp4",
+        "start": 198.0,
+        "in": 0.65,
+        "out": 9.55,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip01_recibo.mp4",
+        "start": 206.9,
+        "in": 1.0,
+        "out": 8.9,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip02_mate_hirviendo.mp4",
+        "start": 214.8,
+        "in": 0.6,
+        "out": 11.4,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip03_orgullo.mp4",
+        "start": 225.6,
+        "in": 0.6,
+        "out": 9.7,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip04_salida_fonda.mp4",
+        "start": 234.7,
+        "in": 0.8,
+        "out": 11.9,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip05_cruce_plaza.mp4",
+        "start": 245.8,
+        "in": 0.7,
+        "out": 9.2,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip06_advertencia.mp4",
+        "start": 254.3,
+        "in": 0.3,
+        "out": 9.7,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip07_cliffhanger.mp4",
+        "start": 263.7,
+        "in": 0.3,
+        "out": 10.0,
+        "gain_db": 0.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 273.4,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": -1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 282.5,
+        "in": 0.55,
+        "out": 11.65,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 293.6,
+        "in": 0.3,
+        "out": 9.9,
+        "gain_db": 1.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 303.2,
+        "in": 0.6,
+        "out": 11.4,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 314.0,
+        "in": 0.6,
+        "out": 9.7,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 323.1,
+        "in": 0.9,
+        "out": 11.6,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 333.8,
+        "in": 0.2,
+        "out": 10.0,
+        "gain_db": -1.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip01_recuperacion.mp4",
+        "start": 343.6,
+        "in": 0.25,
+        "out": 8.75,
+        "gain_db": 0.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip02_provocacion.mp4",
+        "start": 352.1,
+        "in": 0.25,
+        "out": 11.95,
+        "gain_db": -0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip03_rosaura.mp4",
+        "start": 363.8,
+        "in": 0.5,
+        "out": 9.9,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip04_carmen.mp4",
+        "start": 373.2,
+        "in": 0.9,
+        "out": 11.5,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip05_reloj.mp4",
+        "start": 383.8,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip06_orden_materna.mp4",
+        "start": 392.8,
+        "in": 1.1,
+        "out": 11.8,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 403.5,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 412.5,
+        "in": 0.7,
+        "out": 10.0,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 421.8,
+        "in": 0.65,
+        "out": 9.95,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 431.1,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 440.3,
+        "in": 0.7,
+        "out": 11.7,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 451.3,
+        "in": 0.8,
+        "out": 9.7,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 460.2,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 469.2,
+        "in": 0.3,
+        "out": 9.8,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 478.7,
+        "in": 0.3,
+        "out": 8.8,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 487.2,
+        "in": 0.8,
+        "out": 11.6,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 498.0,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 507.0,
+        "in": 0.55,
+        "out": 11.75,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 518.2,
+        "in": 0.7,
+        "out": 9.9,
+        "gain_db": 1.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 527.4,
+        "in": 0.7,
+        "out": 11.2,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 537.9,
+        "in": 0.7,
+        "out": 8.9,
+        "gain_db": 2.2
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 0.0,
+        "in": 22.0,
+        "out": 25.7,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 3.7,
+        "in": 18.0,
+        "out": 85.1,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 70.8,
+        "in": 16.0,
+        "out": 84.6,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_02_Urbano_Feria_NeoHuayno_120bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 139.4,
+        "in": 16.0,
+        "out": 83.5,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 206.9,
+        "in": 22.0,
+        "out": 88.5,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 273.4,
+        "in": 14.0,
+        "out": 153.1,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 412.5,
+        "in": 16.0,
+        "out": 82.2,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/bso_moderna_qorilazo/MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+        "license": "Google-Flow-Music-Lyria35-Original",
+        "start": 478.7,
+        "in": 36.0,
+        "out": 103.4,
+        "gain_db": -3.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/t1_parte1_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpen",
+      "comment": "TEMPORADA 1 • PARTE 1 (CAPS 1 AL 8) — SU PRIMO QUISO QUITARLE LA ESTANCIA AL ABUELO",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 3.7,
+      "name": "Cap01",
+      "comment": "Cap 01 — El Sombrero en la Puerta",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 70.8,
+      "name": "Cap02",
+      "comment": "Cap 02 — Papeles de Ciudad",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 139.4,
+      "name": "Cap03",
+      "comment": "Cap 03 — Café Amargo en la Plaza",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 206.9,
+      "name": "Cap04",
+      "comment": "Cap 04 — La Cuenta de los Mendoza",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 273.4,
+      "name": "Cap05",
+      "comment": "Cap 05 — La Cláusula Oculta",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 343.6,
+      "name": "Cap06",
+      "comment": "Cap 06 — Carrera Contra las Cinco",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 412.5,
+      "name": "Cap07",
+      "comment": "Cap 07 — Palabra de Nieto",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 478.7,
+      "name": "Cap08",
+      "comment": "Cap 08 — El Toro que Nadie Quiere",
+      "color": "#FACC15"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-T1-Parte1-Caps01-08",
+    "version": 2
+  }
+}

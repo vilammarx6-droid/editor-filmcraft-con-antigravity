@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "effectcraft_version": "effectcraft-cli 0.11.1",
+  "timestamp_utc": "2026-11-18T00:33:06.674024+00:00",
+  "design_file": "diseno_lt_yawarmayu.json",
+  "template_name": "Lower Third",
+  "comp_name": "Lower Third",
+  "output_file": "lt_yawarmayu.mov",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\lt_yawarmayu.mov",
+  "sha256": "FE628B3AA683B84927E3B6FF23D8E726CFE624DC199A7316F779483CBF09F59F",
+  "size_bytes": 17101718,
+  "format": "prores",
+  "channels": "rgba",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "duration_sec": 5.0,
+  "frames_count": 150,
+  "has_alpha": true,
+  "pix_fmt": "yuva444p12le",
+  "values_applied": {
+    "Name": "YAWARMAYU",
+    "Title": "Caso Minera Crespo",
+    "Bar Color": [
+      0.4863,
+      0.0392,
+      0.0078,
+      1.0
+    ]
+  }
+}

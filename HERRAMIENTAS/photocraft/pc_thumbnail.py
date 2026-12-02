@@ -35,13 +35,28 @@ def get_photocraft_cli():
         except Exception:
             pass
 
-    # 3. Rutas por defecto
+    # 3. Rutas por defecto (versión más reciente)
+    import re
+    from glob import glob
     user_home = os.environ.get("USERPROFILE", "")
-    cand = os.path.join(user_home, ".gemini", "antigravity", "scratch", "craft_tools", "photocraft", "photocraft-0.16.0-windows-x64-portable", "photocraft-cli.exe")
-    if os.path.exists(cand):
-        return cand
+    cands = sorted(
+        glob(os.path.join(user_home, ".gemini", "antigravity", "scratch", "craft_tools", "photocraft", "*", "photocraft-cli.exe")),
+        key=lambda p: tuple(int(x) for x in m.groups()) if (m := re.search(r"(\d+)\.(\d+)\.(\d+)", p)) else (0, 0, 0),
+        reverse=True,
+    )
+    if cands:
+        return cands[0]
     
     return "photocraft-cli.exe"
+
+def get_photocraft_version(pc_cli):
+    try:
+        r = subprocess.run([pc_cli, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=5)
+        if r.returncode == 0 and r.stdout.strip():
+            return f"PhotoCraft CLI {r.stdout.strip().split()[-1]}"
+    except Exception:
+        pass
+    return "PhotoCraft CLI"
 
 def sha256_file(filepath):
     h = hashlib.sha256()
@@ -150,26 +165,51 @@ def create_thumbnail(project_dir, title=None, subtitle=None, hero_image=None, as
             title = os.path.basename(project_dir).replace("_", " ").title()
 
     title_text = title.upper()
-    font_size = int(height * 0.11)
-    
+    margin_x = int(width * 0.07)
+    max_text_w = width - (2 * margin_x)
+
+    def fit_font(text_val, start_size, min_size=24):
+        sz = start_size
+        while sz >= min_size:
+            fnt = ImageFont.truetype(font_file, sz) if font_file else ImageFont.load_default()
+            bbox = draw.textbbox((0, 0), text_val, font=fnt)
+            if (bbox[2] - bbox[0]) <= max_text_w or not font_file:
+                return fnt, sz, bbox
+            sz -= 4
+        fnt = ImageFont.truetype(font_file, min_size) if font_file else ImageFont.load_default()
+        return fnt, min_size, draw.textbbox((0, 0), text_val, font=fnt)
+
+    base_size = int(min(width, height) * 0.14) if aspect == "9:16" else int(height * 0.11)
     try:
-        font = ImageFont.truetype(font_file, font_size) if font_file else ImageFont.load_default()
-        sub_font = ImageFont.truetype(font_file, int(font_size * 0.55)) if font_file else ImageFont.load_default()
+        font, font_size, title_bbox = fit_font(title_text, base_size, min_size=36)
+        sub_font, sub_size, sub_bbox = (
+            fit_font(subtitle.upper(), int(font_size * 0.52), min_size=24)
+            if subtitle
+            else (None, 0, None)
+        )
     except Exception:
         font = ImageFont.load_default()
-        sub_font = ImageFont.load_default()
+        font_size = 36
+        title_bbox = draw.textbbox((0, 0), title_text, font=font)
+        sub_font = ImageFont.load_default() if subtitle else None
+        sub_size = 24
+        sub_bbox = draw.textbbox((0, 0), subtitle.upper(), font=sub_font) if subtitle else None
 
-    # Dibujar texto con borde / sombra de impacto
-    margin_x = int(width * 0.08)
-    pos_y = int(height * 0.70)
-    
+    # Dibujar texto con borde / sombra de impacto (centrado en 9:16 y 1:1)
+    pos_y = int(height * (0.74 if aspect == "9:16" else 0.70))
+    title_w = title_bbox[2] - title_bbox[0]
+    title_x = (width - title_w) // 2 if aspect in ("9:16", "1:1") else margin_x
+
     # Borde negro grueso
     stroke_w = max(4, int(font_size * 0.06))
-    draw.text((margin_x, pos_y), title_text, font=font, fill=(255, 221, 51), stroke_width=stroke_w, stroke_fill=(0, 0, 0))
-    
-    if subtitle:
-        sub_y = pos_y + int(font_size * 1.1)
-        draw.text((margin_x, sub_y), subtitle.upper(), font=sub_font, fill=(255, 255, 255), stroke_width=stroke_w // 2, stroke_fill=(0, 0, 0))
+    draw.text((title_x, pos_y), title_text, font=font, fill=(255, 221, 51), stroke_width=stroke_w, stroke_fill=(0, 0, 0))
+
+    if subtitle and sub_font is not None:
+        sub_text = subtitle.upper()
+        sub_w = sub_bbox[2] - sub_bbox[0]
+        sub_x = (width - sub_w) // 2 if aspect in ("9:16", "1:1") else margin_x
+        sub_y = pos_y + int(font_size * 1.18)
+        draw.text((sub_x, sub_y), sub_text, font=sub_font, fill=(255, 255, 255), stroke_width=max(2, stroke_w // 2), stroke_fill=(0, 0, 0))
 
     # Guardar imagen temporal con ruta absoluta
     if not output_file:
@@ -202,7 +242,7 @@ def create_thumbnail(project_dir, title=None, subtitle=None, hero_image=None, as
         except Exception:
             pass
 
-    engine_used = "PhotoCraft CLI 0.16.0"
+    engine_used = get_photocraft_version(pc_cli)
     status_str = "ok"
     warning_msg = None
 

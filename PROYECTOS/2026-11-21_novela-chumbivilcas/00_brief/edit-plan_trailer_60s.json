@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Tráiler Oficial 60.0s — Orgullo Qorilazo: La Herencia de Pampa Blanca (48s Omni 1.2 en 6 clips + 12s FilmCraft + SFX Chumbivilcas + C1)",
+  "sequence": {
+    "name": "Trailer_Oficial_60s",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 3
+  },
+  "duration": 60.0,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 6.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "color_matte",
+        "name": "Fondo_Placa1_Titulo_Serie",
+        "color": "#1A0A08",
+        "start": 6.0,
+        "duration": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip02_duelo_familiar.mp4",
+        "start": 7.5,
+        "in": 0.0,
+        "out": 8.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "color_matte",
+        "name": "Fondo_Placa2_Rencor",
+        "color": "#1E3A5F",
+        "start": 15.5,
+        "duration": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip03_quimica_valeria.mp4",
+        "start": 17.0,
+        "in": 0.0,
+        "out": 8.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "color_matte",
+        "name": "Fondo_Placa3_Humor",
+        "color": "#24140E",
+        "start": 25.0,
+        "duration": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip04_comedia_fonda.mp4",
+        "start": 26.5,
+        "in": 0.0,
+        "out": 8.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "color_matte",
+        "name": "Fondo_Placa4_Trampa",
+        "color": "#1A0A08",
+        "start": 34.5,
+        "duration": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip05_desafio_plaza.mp4",
+        "start": 36.0,
+        "in": 0.0,
+        "out": 10.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip06_climax_ruedo.mp4",
+        "start": 46.0,
+        "in": 0.0,
+        "out": 8.0,
+        "motion": { "scale": 100.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/trailer_freeze_relampago.png",
+        "start": 54.0,
+        "duration": 1.5,
+        "motion": { "scale": 108.0 }
+      },
+      {
+        "type": "color_matte",
+        "name": "Fondo_Cierre_CTA_Trailer",
+        "color": "#160907",
+        "start": 55.5,
+        "duration": 4.5
+      }
+    ],
+    "V2": [
+      {
+        "type": "essential_graphics",
+        "name": "Placa1_Titulo_Serie",
+        "start": 6.1,
+        "duration": 1.3,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [860, 280],
+            "props": { "fill_color": "#9B1C24", "corner_radius": 24 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "ORGULLO QORILAZO",
+            "position": [540, 825],
+            "size": 64,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          },
+          {
+            "text": "La Herencia de Pampa Blanca",
+            "position": [540, 920],
+            "size": 40,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Placa2_Dos_Apellidos",
+        "start": 15.6,
+        "duration": 1.3,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [860, 250],
+            "props": { "fill_color": "#162A45", "corner_radius": 24 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "DOS APELLIDOS",
+            "position": [540, 835],
+            "size": 60,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          },
+          {
+            "text": "Treinta años de rencor",
+            "position": [540, 920],
+            "size": 38,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Placa3_Humor_Pueblo",
+        "start": 25.1,
+        "duration": 1.3,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [860, 250],
+            "props": { "fill_color": "#9B1C24", "corner_radius": 24 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "HUMOR DE PUEBLO",
+            "position": [540, 835],
+            "size": 60,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          },
+          {
+            "text": "Y secretos que no se callan",
+            "position": [540, 920],
+            "size": 36,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Placa4_Trampa_Oculta",
+        "start": 34.6,
+        "duration": 1.3,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [860, 250],
+            "props": { "fill_color": "#7F1D1D", "corner_radius": 24 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "UNA TRAMPA OCULTA",
+            "position": [540, 835],
+            "size": 60,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          },
+          {
+            "text": "Todo un pueblo mirando",
+            "position": [540, 920],
+            "size": 38,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Placa5_Pregunta_Gancho",
+        "start": 55.6,
+        "duration": 2.0,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [880, 320],
+            "props": { "fill_color": "#9B1C24", "corner_radius": 28 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "¿GANARÁ EL DINERO FÁCIL\nO LA PALABRA QORILAZA?",
+            "position": [540, 880],
+            "size": 52,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Placa6_CTA_Oficial_Serie",
+        "start": 57.7,
+        "duration": 2.2,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 880],
+            "size": [900, 420],
+            "props": { "fill_color": "#1E3A5F", "corner_radius": 28 }
+          }
+        ],
+        "texts": [
+          {
+            "text": "ORGULLO QORILAZO",
+            "position": [540, 745],
+            "size": 64,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          },
+          {
+            "text": "80 capítulos · 2 horas de orgullo,\nfamilia y verdad en Chumbivilcas",
+            "position": [540, 875],
+            "size": 36,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          },
+          {
+            "text": "ESTRENO CAPÍTULO 1 — ¡SÍGUENOS!",
+            "position": [540, 1005],
+            "size": 34,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#EAB308", "align": "center" }
+          }
+        ]
+      }
+    ],
+    "V3": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 55.5,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 35.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 6.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip02_duelo_familiar.mp4",
+        "start": 7.5,
+        "in": 0.0,
+        "out": 8.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip03_quimica_valeria.mp4",
+        "start": 17.0,
+        "in": 0.0,
+        "out": 8.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip04_comedia_fonda.mp4",
+        "start": 26.5,
+        "in": 0.0,
+        "out": 8.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip05_desafio_plaza.mp4",
+        "start": 36.0,
+        "in": 0.0,
+        "out": 10.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip06_climax_ruedo.mp4",
+        "start": 46.0,
+        "in": 0.0,
+        "out": 8.0,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/Acoustic_Warmth_Minimal.mp3",
+        "license": "Royalty-Free",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 26.5,
+        "gain_db": -18.0,
+        "essential_sound": "music"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/Cumbia_Cultural_Bailable.mp3",
+        "license": "Royalty-Free",
+        "start": 26.5,
+        "in": 12.0,
+        "out": 20.0,
+        "gain_db": -19.0,
+        "essential_sound": "music"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/Ambient_Documentary_Pad.mp3",
+        "license": "Royalty-Free",
+        "start": 34.5,
+        "in": 0.0,
+        "out": 25.5,
+        "gain_db": -16.0,
+        "essential_sound": "music"
+      }
+    ],
+    "A3": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_llamada_corta.wav",
+        "license": "CC0-1.0",
+        "start": 5.9,
+        "in": 0.0,
+        "out": 2.0,
+        "gain_db": -10.0,
+        "essential_sound": "sfx"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/cascabeles_espuelas_qorilazo.wav",
+        "license": "CC0-1.0",
+        "start": 15.5,
+        "in": 0.0,
+        "out": 1.6,
+        "gain_db": -11.0,
+        "essential_sound": "sfx"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "license": "CC0-1.0",
+        "start": 25.0,
+        "in": 0.0,
+        "out": 1.8,
+        "gain_db": -12.0,
+        "essential_sound": "sfx"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+        "license": "CC0-1.0",
+        "start": 34.5,
+        "in": 0.0,
+        "out": 2.0,
+        "gain_db": -9.0,
+        "essential_sound": "sfx"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/charango_rasgueo_cuerdas.wav",
+        "license": "CC0-1.0",
+        "start": 45.8,
+        "in": 0.0,
+        "out": 2.2,
+        "gain_db": -12.0,
+        "essential_sound": "sfx"
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_remate_takanakuy.wav",
+        "license": "CC0-1.0",
+        "start": 53.9,
+        "in": 0.0,
+        "out": 5.5,
+        "gain_db": -9.0,
+        "essential_sound": "sfx"
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/trailer/trailer_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 56,
+      "color": "#FFFDF5",
+      "background": true,
+      "backgroundColor": "#1A0A08E6",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.22
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Gancho", "comment": "Bomba venta Pampa Blanca (<3s) — 6 cr", "color": "#EF4444" },
+    { "seconds": 6.0, "name": "Titulo", "comment": "Placa Orgullo Qorilazo + Wakawaqra", "color": "#EAB308" },
+    { "seconds": 7.5, "name": "Familia", "comment": "Choque Mateo vs Don Aurelio vs Ramiro — 8 cr", "color": "#F59E0B" },
+    { "seconds": 17.0, "name": "Valeria", "comment": "Química y chispa en Plaza de Santo Tomás — 8 cr", "color": "#38BDF8" },
+    { "seconds": 26.5, "name": "Comedia", "comment": "Lucas, Doña Rosaura y Doña Carmen en la Fonda — 8 cr", "color": "#22C55E" },
+    { "seconds": 36.0, "name": "Escalada", "comment": "Alianza Mateo-Valeria frente a Ramiro — 10 cr", "color": "#A855F7" },
+    { "seconds": 46.0, "name": "Climax", "comment": "Ruedo Campo Ferial con Relámpago — 8 cr", "color": "#EF4444" },
+    { "seconds": 55.5, "name": "CTA", "comment": "Pregunta gancho + 80 capítulos · 2 horas", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-trailer-60s",
+    "version": 1
+  }
+}

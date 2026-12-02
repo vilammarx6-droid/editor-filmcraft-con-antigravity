@@ -1,0 +1,1484 @@
+{
+  "schema_version": "1.2.0",
+  "timestamp_utc": "2026-11-20T03:09:10Z",
+  "pipeline_status": "SUCCESS",
+  "exit_code": 0,
+  "project": "2026-11-18_glaciares-chumbivilcas",
+  "version": "v03",
+  "target_video": "glaciares-chumbivilcas_v03_master.mp4",
+  "target_video_rel": "03_exports/glaciares-chumbivilcas_v03_master.mp4",
+  "quality_gate": "PASSED",
+  "edit_plan": "00_brief/edit-plan.json",
+  "edit_manifest": "02_filmcraft/edit-manifest.json",
+  "timeline": "02_filmcraft/glaciares-chumbivilcas_v03.fcproj",
+  "sequence": {
+    "name": "Principal_v03",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 1217.796
+  },
+  "integrated_lufs": -14.1,
+  "true_peak_dbtp": -1.7,
+  "loudness_range_lu": 2.0,
+  "artifacts_count": 208,
+  "artifacts": [
+    {
+      "file": "beats.json",
+      "rel_path": "00_brief/beats.json",
+      "sha256": "E9D7CC811C42F322EDF23CFC2F897CF1E5B7D7FA54B3F9D283DF747845DC33BC",
+      "size_bytes": 24307,
+      "modified": "2026-11-19T00:44:11Z"
+    },
+    {
+      "file": "beats_full_20m.json",
+      "rel_path": "00_brief/beats_full_20m.json",
+      "sha256": "37F3FDF9AE876D732C7DEE9EE425B77D5134B54C90FE24E2F85EDAAF6C0FE0B0",
+      "size_bytes": 521461,
+      "modified": "2026-11-19T02:05:24Z"
+    },
+    {
+      "file": "beats_v03.json",
+      "rel_path": "00_brief/beats_v03.json",
+      "sha256": "A76F744EAA23A4D725E4CC9151135CDDD683CA6B1417CD2B8BD2ACD48CD80539",
+      "size_bytes": 521644,
+      "modified": "2026-11-20T01:09:55Z"
+    },
+    {
+      "file": "brief.md",
+      "rel_path": "00_brief/brief.md",
+      "sha256": "A673150D1C0246992139DA38A77126E8DCA4009C8D8EDA317F6FE6F95B0D2703",
+      "size_bytes": 9053,
+      "modified": "2026-11-19T00:41:45Z"
+    },
+    {
+      "file": "brief_full_20m.md",
+      "rel_path": "00_brief/brief_full_20m.md",
+      "sha256": "E358AFA6EBFFFE417B3D63CEB6CE1BA705DA3B30F1A252BB12BBB45112AE9B6E",
+      "size_bytes": 5236,
+      "modified": "2026-11-19T02:05:24Z"
+    },
+    {
+      "file": "brief_v03.md",
+      "rel_path": "00_brief/brief_v03.md",
+      "sha256": "0E75C6EF817217ED5EF50BF833969D101593C6848D68B84CCBE98F1AE19F72A6",
+      "size_bytes": 2162,
+      "modified": "2026-11-20T01:09:55Z"
+    },
+    {
+      "file": "edit-plan.json",
+      "rel_path": "00_brief/edit-plan.json",
+      "sha256": "03AA96C45015B7CA0733713FCA93400194BCC77753AE499E1F40EF8C8C9330A6",
+      "size_bytes": 54257,
+      "modified": "2026-11-20T02:39:32Z"
+    },
+    {
+      "file": "edit-plan_v01.json",
+      "rel_path": "00_brief/edit-plan_v01.json",
+      "sha256": "ABA98C07012B18C50147D15B70DA247470C5BBD7DB756ACD1E4D4172B1E33634",
+      "size_bytes": 5674,
+      "modified": "2026-11-19T00:49:57Z"
+    },
+    {
+      "file": "edit-plan_v02.json",
+      "rel_path": "00_brief/edit-plan_v02.json",
+      "sha256": "9680286BB3D8371D6A93209ACADF0AF3ABFBAFD85A5BC410CB4FA0B1EA3DC7CD",
+      "size_bytes": 44532,
+      "modified": "2026-11-19T03:00:31Z"
+    },
+    {
+      "file": "edit-plan_v03.json",
+      "rel_path": "00_brief/edit-plan_v03.json",
+      "sha256": "03AA96C45015B7CA0733713FCA93400194BCC77753AE499E1F40EF8C8C9330A6",
+      "size_bytes": 54257,
+      "modified": "2026-11-20T02:39:32Z"
+    },
+    {
+      "file": "audio-manifest-debate_full_48k.json",
+      "rel_path": "01_fuentes/audio/audio-manifest-debate_full_48k.json",
+      "sha256": "555A52CA9FD7E3B3F7B6F142516F476769FAC00316023F09F0AA31692ABAEEEA",
+      "size_bytes": 563,
+      "modified": "2026-11-19T02:03:45Z"
+    },
+    {
+      "file": "audio-manifest-debate_master_48k.json",
+      "rel_path": "01_fuentes/audio/audio-manifest-debate_master_48k.json",
+      "sha256": "23F3669AAD1C83998DDBF8B561B1D77B517FCC0FD6E1FE6D919944180478CECB",
+      "size_bytes": 559,
+      "modified": "2026-11-19T00:40:13Z"
+    },
+    {
+      "file": "audio-manifest-v02.json",
+      "rel_path": "01_fuentes/audio/audio-manifest-v02.json",
+      "sha256": "B1B6692966BAE520C88C95568E2FDE551F99EFE0B768D46E8EC07AA50185FE24",
+      "size_bytes": 471,
+      "modified": "2026-11-19T02:04:20Z"
+    },
+    {
+      "file": "audio-manifest.json",
+      "rel_path": "01_fuentes/audio/audio-manifest.json",
+      "sha256": "B1B6692966BAE520C88C95568E2FDE551F99EFE0B768D46E8EC07AA50185FE24",
+      "size_bytes": 471,
+      "modified": "2026-11-19T02:04:20Z"
+    },
+    {
+      "file": "debate_full_48k.wav",
+      "rel_path": "01_fuentes/audio/debate_full_48k.wav",
+      "sha256": "5CB4EA742FB60585D954EAD12B08774131CA649B48741389568BE8C28CFD7EC3",
+      "size_bytes": 351560622,
+      "modified": "2026-11-19T02:04:19Z"
+    },
+    {
+      "file": "debate_master_48k.wav",
+      "rel_path": "01_fuentes/audio/debate_master_48k.wav",
+      "sha256": "BF2387A8353514B53BDAF8DE82E32779C1AC06D87F67B7F5C9DB4F053B6B3570",
+      "size_bytes": 16416102,
+      "modified": "2026-11-19T00:40:15Z"
+    },
+    {
+      "file": "debate_original.m4a",
+      "rel_path": "01_fuentes/audio/debate_original.m4a",
+      "sha256": "F7BB5D62D438AEEAA778A1BC2E83246F0620F352F5F19AC6D0F4AB464A16B4AD",
+      "size_bytes": 14886042,
+      "modified": "2026-11-19T00:03:08Z"
+    },
+    {
+      "file": "debate_original.mp3",
+      "rel_path": "01_fuentes/audio/debate_original.mp3",
+      "sha256": "F7BB5D62D438AEEAA778A1BC2E83246F0620F352F5F19AC6D0F4AB464A16B4AD",
+      "size_bytes": 14886042,
+      "modified": "2026-11-19T00:03:08Z"
+    },
+    {
+      "file": "debate_v03_48k.wav",
+      "rel_path": "01_fuentes/audio/debate_v03_48k.wav",
+      "sha256": "1E69129EE53563AF8DF96A7CA3BAD6718A4107A50EDB3C7F15DAA2DA9D38FD60",
+      "size_bytes": 350725422,
+      "modified": "2026-11-20T01:08:42Z"
+    },
+    {
+      "file": "Constance.mp3",
+      "rel_path": "01_fuentes/audio/musica/Constance.mp3",
+      "sha256": "68E2514774EB5A8B61066E00E35A9FEC6684A6D1107CA30B2FAFCBEA31E6206C",
+      "size_bytes": 5614341,
+      "modified": "2026-11-20T01:02:34Z"
+    },
+    {
+      "file": "Controlled_Chaos.mp3",
+      "rel_path": "01_fuentes/audio/musica/Controlled_Chaos.mp3",
+      "sha256": "2272606ECA85243B723EEBA82BB2B2C078F0C753C931103F768C233BB34987F0",
+      "size_bytes": 14092660,
+      "modified": "2026-11-20T01:03:33Z"
+    },
+    {
+      "file": "Crypto.mp3",
+      "rel_path": "01_fuentes/audio/musica/Crypto.mp3",
+      "sha256": "F09BA8BFF00BACA85FCDCDE3B7F5D6B34A09C2C0B44B007A9123EE42F7D1BCF2",
+      "size_bytes": 6532455,
+      "modified": "2026-11-20T01:02:38Z"
+    },
+    {
+      "file": "Dark_Times.mp3",
+      "rel_path": "01_fuentes/audio/musica/Dark_Times.mp3",
+      "sha256": "8C05EFB338EE645A1F630C7D2AAFBB64AC04AD1FEE79C6325EAFE22F3AD7F15F",
+      "size_bytes": 7349969,
+      "modified": "2026-11-20T01:02:42Z"
+    },
+    {
+      "file": "Deep_Haze.mp3",
+      "rel_path": "01_fuentes/audio/musica/Deep_Haze.mp3",
+      "sha256": "3773F35D30769B56D83E5B86767E0A77CD721F2B35C564EBDDDE49D0BDAC81DC",
+      "size_bytes": 4885001,
+      "modified": "2026-11-20T01:03:28Z"
+    },
+    {
+      "file": "Disquiet.mp3",
+      "rel_path": "01_fuentes/audio/musica/Disquiet.mp3",
+      "sha256": "82B04E054F6AA4FB8CC346C1686F5D90C4A7B8A07185E7EB45D9EC1485987E40",
+      "size_bytes": 5924748,
+      "modified": "2026-11-20T01:03:18Z"
+    },
+    {
+      "file": "LICENCIAS_MUSICA_v03.json",
+      "rel_path": "01_fuentes/audio/musica/LICENCIAS_MUSICA_v03.json",
+      "sha256": "9DE7A2369461455330250EFB843DB4CE3604C7C9D272C5EF6F64ADA2A54F4585",
+      "size_bytes": 3226,
+      "modified": "2026-11-20T01:09:55Z"
+    },
+    {
+      "file": "Lightless_Dawn.mp3",
+      "rel_path": "01_fuentes/audio/musica/Lightless_Dawn.mp3",
+      "sha256": "59FD69E4432C95887D626E8055113DA8FB0DA9A8CCAC85C6B7DA6A6031C4F325",
+      "size_bytes": 15197957,
+      "modified": "2026-11-20T01:03:16Z"
+    },
+    {
+      "file": "Long_Note_Three.mp3",
+      "rel_path": "01_fuentes/audio/musica/Long_Note_Three.mp3",
+      "sha256": "E75ABA4B754228C059E1F442E5D7C74D89FCE876CE84CC0EA51DBFAB4F2A9E27",
+      "size_bytes": 7808160,
+      "modified": "2026-11-20T01:02:48Z"
+    },
+    {
+      "file": "Private_Reflection.mp3",
+      "rel_path": "01_fuentes/audio/musica/Private_Reflection.mp3",
+      "sha256": "FC8AA81F59749EE96EA096FADB104FF74FDC18B35E2790F543BFA82F0E0CEE02",
+      "size_bytes": 3726467,
+      "modified": "2026-11-20T01:03:20Z"
+    },
+    {
+      "file": "musica_debate_v03_48k.wav",
+      "rel_path": "01_fuentes/audio/musica_debate_v03_48k.wav",
+      "sha256": "D63D8398996BD660933333D10B83444F07E990717AEDAC1403C6C90E18D0D31C",
+      "size_bytes": 350724294,
+      "modified": "2026-11-20T01:09:55Z"
+    },
+    {
+      "file": "audio-manifest.json",
+      "rel_path": "01_fuentes/graficos/audio-manifest.json",
+      "sha256": "B1B6692966BAE520C88C95568E2FDE551F99EFE0B768D46E8EC07AA50185FE24",
+      "size_bytes": 471,
+      "modified": "2026-11-19T02:04:20Z"
+    },
+    {
+      "file": "escena_01.png",
+      "rel_path": "01_fuentes/graficos/escena_01.png",
+      "sha256": "25B691D59579A3F37C66EFF60E482A78DB8D6192CF2A829578C8DC5C78F8531D",
+      "size_bytes": 2978819,
+      "modified": "2026-11-19T00:39:47Z"
+    },
+    {
+      "file": "escena_02.png",
+      "rel_path": "01_fuentes/graficos/escena_02.png",
+      "sha256": "6D14451B146140B8C6294366B4194DAE462E82BE5DAB7A152B9A2AA9A99D5591",
+      "size_bytes": 3099606,
+      "modified": "2026-11-19T00:39:53Z"
+    },
+    {
+      "file": "escena_03.png",
+      "rel_path": "01_fuentes/graficos/escena_03.png",
+      "sha256": "695FDB7D502274F7E1878773B37DC0DC13A61A23739FFE267478C506EB876ADB",
+      "size_bytes": 2721057,
+      "modified": "2026-11-19T00:39:59Z"
+    },
+    {
+      "file": "escena_04.png",
+      "rel_path": "01_fuentes/graficos/escena_04.png",
+      "sha256": "A3CB3AF58E989EBFFC840EEA5B01650E6184374297CD369911E01428336B344F",
+      "size_bytes": 4114189,
+      "modified": "2026-11-19T00:40:05Z"
+    },
+    {
+      "file": "escena_05.png",
+      "rel_path": "01_fuentes/graficos/escena_05.png",
+      "sha256": "2C8FA86DC1B797CB35358D31F0D752889A9D8D27C601F2C258810DE272A4F1B5",
+      "size_bytes": 3420254,
+      "modified": "2026-11-19T00:40:10Z"
+    },
+    {
+      "file": "escena_06.png",
+      "rel_path": "01_fuentes/graficos/escena_06.png",
+      "sha256": "497B8FB653463DFDFB1984D969937178E42BCDD741BA08E13ADDD472E5AC6B10",
+      "size_bytes": 3181652,
+      "modified": "2026-11-19T00:40:16Z"
+    },
+    {
+      "file": "escena_06_chumbi.png",
+      "rel_path": "01_fuentes/graficos/escena_06_chumbi.png",
+      "sha256": "10D7C671ADA80914DBAC64C2BEAB51BD67DF927EF61A9DE05692E36963A986F2",
+      "size_bytes": 2947359,
+      "modified": "2026-11-20T02:38:25Z"
+    },
+    {
+      "file": "escena_07.png",
+      "rel_path": "01_fuentes/graficos/escena_07.png",
+      "sha256": "F9CBBEBB7EDEA5FA365700DD1B08250C13D324299523EBFFFF37FCEF149E6121",
+      "size_bytes": 2972311,
+      "modified": "2026-11-19T00:40:21Z"
+    },
+    {
+      "file": "escena_08.png",
+      "rel_path": "01_fuentes/graficos/escena_08.png",
+      "sha256": "0ADD12B66F0F579087A2D270213ACCF2208446CB77D7271719C58D73A66118CF",
+      "size_bytes": 2989256,
+      "modified": "2026-11-19T00:40:27Z"
+    },
+    {
+      "file": "escena_09.png",
+      "rel_path": "01_fuentes/graficos/escena_09.png",
+      "sha256": "4545F599C37F6775B3E555DE6101D606DC2E3276084987537FCFCA99017F0A84",
+      "size_bytes": 3469822,
+      "modified": "2026-11-19T00:40:31Z"
+    },
+    {
+      "file": "escena_10.png",
+      "rel_path": "01_fuentes/graficos/escena_10.png",
+      "sha256": "C414FB783E58BAB5DF5FEFCA7F227A1F43433017CEE6C2D8F43A0917AC43315B",
+      "size_bytes": 3201974,
+      "modified": "2026-11-19T00:40:36Z"
+    },
+    {
+      "file": "escena_11.png",
+      "rel_path": "01_fuentes/graficos/escena_11.png",
+      "sha256": "8061B696B571FAABF43ECD01A09D2B008324EF11E6888B1BD54691875C4A650C",
+      "size_bytes": 2580208,
+      "modified": "2026-11-20T02:38:03Z"
+    },
+    {
+      "file": "escena_12.png",
+      "rel_path": "01_fuentes/graficos/escena_12.png",
+      "sha256": "6406D8223472DF93D353977085B3831BBB11D9D57220E093CD4193AF5709BD18",
+      "size_bytes": 2767381,
+      "modified": "2026-11-20T02:38:04Z"
+    },
+    {
+      "file": "escena_13.png",
+      "rel_path": "01_fuentes/graficos/escena_13.png",
+      "sha256": "26494EDDF96BE497BB20A55E02E07CB02890B41EFE721B9380F324E6FFBEC92A",
+      "size_bytes": 3012450,
+      "modified": "2026-11-20T02:38:05Z"
+    },
+    {
+      "file": "escena_14.png",
+      "rel_path": "01_fuentes/graficos/escena_14.png",
+      "sha256": "98E0B2BDB34CF99A468AFE01DDAAD1966A06AB04D35086FF536AA064C27A86D0",
+      "size_bytes": 2008248,
+      "modified": "2026-11-20T02:38:07Z"
+    },
+    {
+      "file": "escena_15.png",
+      "rel_path": "01_fuentes/graficos/escena_15.png",
+      "sha256": "56291EDCE1BBC89302803669469845937E2A29C68BCDCDF2A7B0430980EEF50B",
+      "size_bytes": 2884913,
+      "modified": "2026-11-20T02:38:08Z"
+    },
+    {
+      "file": "escena_16.png",
+      "rel_path": "01_fuentes/graficos/escena_16.png",
+      "sha256": "3A65C3FE45FAC63BEEBFC6C78DE5435C8AF2425C4D2A73B0B14E0894067E7BA6",
+      "size_bytes": 2684836,
+      "modified": "2026-11-20T02:38:09Z"
+    },
+    {
+      "file": "escena_17.png",
+      "rel_path": "01_fuentes/graficos/escena_17.png",
+      "sha256": "39BA8A22ABDCBF207E2A127C0CDE973FAA6347F8C7F2FB2100F62F22B2EB01AE",
+      "size_bytes": 2651691,
+      "modified": "2026-11-20T02:38:10Z"
+    },
+    {
+      "file": "escena_17_chumbi.png",
+      "rel_path": "01_fuentes/graficos/escena_17_chumbi.png",
+      "sha256": "04FD9D9E9674217AD2D035F51728076BBD5CEDFEB4067CFFBBD9BFA8D1E9DB87",
+      "size_bytes": 2669174,
+      "modified": "2026-11-20T02:38:26Z"
+    },
+    {
+      "file": "escena_18.png",
+      "rel_path": "01_fuentes/graficos/escena_18.png",
+      "sha256": "1A09FA9F6E367F74C062F087CD94DC4C28505D93B157CA217AB7ABFF7B8B619C",
+      "size_bytes": 2878277,
+      "modified": "2026-11-20T02:38:11Z"
+    },
+    {
+      "file": "escena_19.png",
+      "rel_path": "01_fuentes/graficos/escena_19.png",
+      "sha256": "2692CE460E08F068109DDCC577E14026AF6416D0D6B080B0201964C76EC8CC2D",
+      "size_bytes": 2300860,
+      "modified": "2026-11-20T02:38:12Z"
+    },
+    {
+      "file": "escena_20.png",
+      "rel_path": "01_fuentes/graficos/escena_20.png",
+      "sha256": "08D3D6E3410A1A3DA099A28DAE402369FEFB0D2FEF611E61500865164410FAEC",
+      "size_bytes": 2759058,
+      "modified": "2026-11-20T02:38:13Z"
+    },
+    {
+      "file": "escena_21.png",
+      "rel_path": "01_fuentes/graficos/escena_21.png",
+      "sha256": "8799439838F1512BFA9C96EC6717942DBA7A4F98777736A8A3932A953E0FC1F4",
+      "size_bytes": 3131665,
+      "modified": "2026-11-20T02:38:14Z"
+    },
+    {
+      "file": "escena_22.png",
+      "rel_path": "01_fuentes/graficos/escena_22.png",
+      "sha256": "28A32EEC98636E8CEE55A08340B1ADBA33580CDFDA3228E783653A28D110EF0B",
+      "size_bytes": 2881543,
+      "modified": "2026-11-20T02:38:15Z"
+    },
+    {
+      "file": "escena_23.png",
+      "rel_path": "01_fuentes/graficos/escena_23.png",
+      "sha256": "BF504AC7A275AC6C9C3B7D34341FE18AAB9281E1786D52A020BFD0231B2FA918",
+      "size_bytes": 2778426,
+      "modified": "2026-11-20T02:38:16Z"
+    },
+    {
+      "file": "escena_24.png",
+      "rel_path": "01_fuentes/graficos/escena_24.png",
+      "sha256": "3E6A8F00F43FAEE85C1A54E684ACD3883DC734DDF64FE7E9002EC9B4EB7567CD",
+      "size_bytes": 2944893,
+      "modified": "2026-11-20T02:38:17Z"
+    },
+    {
+      "file": "escena_25.png",
+      "rel_path": "01_fuentes/graficos/escena_25.png",
+      "sha256": "01A9C009D4B989E43D662675B2DD22163528D752F917C35BF87199C252736813",
+      "size_bytes": 3233517,
+      "modified": "2026-11-20T02:38:18Z"
+    },
+    {
+      "file": "escena_26.png",
+      "rel_path": "01_fuentes/graficos/escena_26.png",
+      "sha256": "C505D77C6940F29CA3E44EEB90DF55F4135ED0E06CB67B2189D4949099D9BC60",
+      "size_bytes": 2237952,
+      "modified": "2026-11-20T02:38:19Z"
+    },
+    {
+      "file": "escena_27.png",
+      "rel_path": "01_fuentes/graficos/escena_27.png",
+      "sha256": "C3D7E5E9C267ECD500C848C0E562B6775CB0C1A0D97A3D06FDA099C5C1959FDB",
+      "size_bytes": 3106115,
+      "modified": "2026-11-20T02:38:20Z"
+    },
+    {
+      "file": "escena_28.png",
+      "rel_path": "01_fuentes/graficos/escena_28.png",
+      "sha256": "5D91197A2A94CF3065599652DBEC2A329E19DF6D69718090BCC95BB99EF52E3E",
+      "size_bytes": 2722900,
+      "modified": "2026-11-20T02:38:21Z"
+    },
+    {
+      "file": "escena_29.png",
+      "rel_path": "01_fuentes/graficos/escena_29.png",
+      "sha256": "C4D56C18F50B330B6F28B1CB6327EC669E616754D2A71E13AEFBEFC50E4DDBA7",
+      "size_bytes": 3188665,
+      "modified": "2026-11-20T02:38:22Z"
+    },
+    {
+      "file": "escena_30.png",
+      "rel_path": "01_fuentes/graficos/escena_30.png",
+      "sha256": "66CBF32E060D2D06EB169583E3FFE230FAA799581A41E1B4C6C34F4B1421FE6B",
+      "size_bytes": 2091952,
+      "modified": "2026-11-20T02:38:23Z"
+    },
+    {
+      "file": "escena_31.png",
+      "rel_path": "01_fuentes/graficos/escena_31.png",
+      "sha256": "F4F81E2275AC9468F868CF642057664D44DB1B5B46D93169CD84718D25983EFB",
+      "size_bytes": 2438280,
+      "modified": "2026-11-20T02:06:43Z"
+    },
+    {
+      "file": "escena_32.png",
+      "rel_path": "01_fuentes/graficos/escena_32.png",
+      "sha256": "D4F4C091588F1717B6939086E4590A2CC6634BD88E4BEEB8DFCEDC47CBFB4464",
+      "size_bytes": 2698154,
+      "modified": "2026-11-20T02:06:44Z"
+    },
+    {
+      "file": "escena_33.png",
+      "rel_path": "01_fuentes/graficos/escena_33.png",
+      "sha256": "CE6873F8A2B130B7A8DE35FD72AEB504A0E504A0507BAEED0F4820CA7D6F96C6",
+      "size_bytes": 2438444,
+      "modified": "2026-11-20T02:06:45Z"
+    },
+    {
+      "file": "escena_34.png",
+      "rel_path": "01_fuentes/graficos/escena_34.png",
+      "sha256": "1D84476982A39771AE449A1F57587C5426C2FE237EB314B4A5A192E1F05BED87",
+      "size_bytes": 2452913,
+      "modified": "2026-11-20T02:06:47Z"
+    },
+    {
+      "file": "escena_35.png",
+      "rel_path": "01_fuentes/graficos/escena_35.png",
+      "sha256": "3319EF76B04AA9F326FB4B4E391FACFC7DD6D0ACF572477763B22C614BC91D4E",
+      "size_bytes": 2734234,
+      "modified": "2026-11-20T02:06:49Z"
+    },
+    {
+      "file": "escena_36.png",
+      "rel_path": "01_fuentes/graficos/escena_36.png",
+      "sha256": "9C4BCC61E14C2EF26AEE7897B97C38AD9E35E975C3CCB93966589F76530900BE",
+      "size_bytes": 2304565,
+      "modified": "2026-11-20T02:06:50Z"
+    },
+    {
+      "file": "escena_37.png",
+      "rel_path": "01_fuentes/graficos/escena_37.png",
+      "sha256": "242F43BF3642D9F18C83B39BBEAD786EDD86B8A31702560C032B9E7EB0CDB986",
+      "size_bytes": 2843454,
+      "modified": "2026-11-20T02:06:52Z"
+    },
+    {
+      "file": "escena_38.png",
+      "rel_path": "01_fuentes/graficos/escena_38.png",
+      "sha256": "299471AC9905C6E2F3225D15673F0CD609D89C95D26F06888F15ED3C64BE8FF8",
+      "size_bytes": 2323018,
+      "modified": "2026-11-20T02:06:54Z"
+    },
+    {
+      "file": "escena_39.png",
+      "rel_path": "01_fuentes/graficos/escena_39.png",
+      "sha256": "D75D5B88DDFF74C692096F1B5A818AFF5DBB427AF062FB4AA3AEBF1FBA053D14",
+      "size_bytes": 2945963,
+      "modified": "2026-11-20T02:06:55Z"
+    },
+    {
+      "file": "escena_40.png",
+      "rel_path": "01_fuentes/graficos/escena_40.png",
+      "sha256": "1061B2E908902630AB37B27C04A9A0C4C3A8A1A1A1357A691340094D055AF021",
+      "size_bytes": 2805001,
+      "modified": "2026-11-20T02:06:56Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_01.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_01.json",
+      "sha256": "C473FE865202E5CA7D536DB11FADB3DD9F8ADDAF8268897C55295B389FB93CE2",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:39:47Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_02.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_02.json",
+      "sha256": "3232F204F16F1B43667830C8DA2048F22870909D1E924ACD4147AB7EC28307C9",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:39:53Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_03.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_03.json",
+      "sha256": "A571856F7DA63C2C1C7F3CBBA5D39927FB8B24D8B3818951CD772AF763B287DD",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:00Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_04.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_04.json",
+      "sha256": "5E6DD6A96E179767D7C787576A3BD0B736A5E847523929DB70B07D995DDC3968",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:05Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_05.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_05.json",
+      "sha256": "8BF9A37CF974DC361D7E8E25DAAC49E4CAB423E6B4A9F3F541D04F3AC5A0D60E",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:10Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_06.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_06.json",
+      "sha256": "1B22EE22C7E6EB95EF20A7A2BB2532BC2A5BECBDC356494E95971560C9CCD989",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:16Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_07.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_07.json",
+      "sha256": "AA0B4DDBC04015FEC51103B4B73DD93A00506B652470355A93FEB69E6726F141",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:22Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_08.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_08.json",
+      "sha256": "DCEDF971982C3A05D611F6747E0A9D63C97AB1631D5F34389BEF07DC6802E4C8",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:27Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_09.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_09.json",
+      "sha256": "BDC2277F3DC115FFB3F495BBE40F0FB824A1AC0553147CCCEDB050C753EC409F",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:31Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_10.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_10.json",
+      "sha256": "78094211FDA3CF42060AE539329893AE5315A2E6418CDD011FCC4F0D60361D5D",
+      "size_bytes": 812,
+      "modified": "2026-11-19T00:40:36Z"
+    },
+    {
+      "file": "lightcraft-manifest-escena_16.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest-escena_16.json",
+      "sha256": "E0D251506EB10DAA3752D6DD342CEF5AEA50B15BA2A2E46380B7BEBEA1E46D33",
+      "size_bytes": 812,
+      "modified": "2026-11-19T02:51:29Z"
+    },
+    {
+      "file": "lightcraft-manifest.json",
+      "rel_path": "01_fuentes/graficos/lightcraft-manifest.json",
+      "sha256": "93CB894672638FD9CA652206BC33D6A028FB7115EDDBAFF06672E2466D1C74A7",
+      "size_bytes": 11187,
+      "modified": "2026-11-20T02:38:26Z"
+    },
+    {
+      "file": "logo_yawarmayu.png",
+      "rel_path": "01_fuentes/graficos/logo_yawarmayu.png",
+      "sha256": "6DDCEE0E05A5881BEA3A15244EB236CEF9A783A2F97D1DE0C231619B08EBC538",
+      "size_bytes": 12360,
+      "modified": "2026-11-19T00:39:38Z"
+    },
+    {
+      "file": "logo_yawarmayu_orig.jpg",
+      "rel_path": "01_fuentes/graficos/logo_yawarmayu_orig.jpg",
+      "sha256": "4F0AB926D5C411666BA084FB478CBA9DD4D1EDE093AF01CE165385C31EDE8361",
+      "size_bytes": 27513,
+      "modified": "2026-11-17T23:55:25Z"
+    },
+    {
+      "file": "logo_yawarmayu_orig.png",
+      "rel_path": "01_fuentes/graficos/logo_yawarmayu_orig.png",
+      "sha256": "B81C97E8611D7BC53404D2A9F9AB93C99980DE4E1688FA08A5D7F07A8CD54BE6",
+      "size_bytes": 145562,
+      "modified": "2026-11-19T00:40:11Z"
+    },
+    {
+      "file": "overlay_debate.mov",
+      "rel_path": "01_fuentes/graficos/overlay_debate.mov",
+      "sha256": "E1DBEFC95F3520B2019676B5E7D538762AB0A06F4DE5422CBC2514786DA10AD1",
+      "size_bytes": 270183468,
+      "modified": "2026-11-19T00:45:52Z"
+    },
+    {
+      "file": "overlay_debate_full_20m.mov",
+      "rel_path": "01_fuentes/graficos/overlay_debate_full_20m.mov",
+      "sha256": "44C949E58E5F94F7ECCC468B017F912FA6DA33A25B64C802E9D1995ED3698DF4",
+      "size_bytes": 3461390332,
+      "modified": "2026-11-19T02:59:12Z"
+    },
+    {
+      "file": "overlay_debate_v03.mov",
+      "rel_path": "01_fuentes/graficos/overlay_debate_v03.mov",
+      "sha256": "057E59E33CAB54BDB9FE0B3E963BC83A92CF55F126713772F0875A4F764898A2",
+      "size_bytes": 3540532180,
+      "modified": "2026-11-20T01:26:41Z"
+    },
+    {
+      "file": "PENDIENTE_fotos_nuevas.txt",
+      "rel_path": "01_fuentes/graficos/PENDIENTE_fotos_nuevas.txt",
+      "sha256": "0054DCB57703A9EB17642B9FA8DC2B6E5D2FD9165A380695EDD69F89B4272BE7",
+      "size_bytes": 1704,
+      "modified": "2026-11-19T02:53:13Z"
+    },
+    {
+      "file": "char_voz1_ref.png",
+      "rel_path": "01_fuentes/graficos/personajes/char_voz1_ref.png",
+      "sha256": "758A1E9FD4A5B09B81ED316D39FCF494826A0927A1997846151B547722381EAC",
+      "size_bytes": 1266323,
+      "modified": "2026-11-20T01:07:37Z"
+    },
+    {
+      "file": "char_voz2_ref.png",
+      "rel_path": "01_fuentes/graficos/personajes/char_voz2_ref.png",
+      "sha256": "25127B7DCE521FD039C198A5F7D36BAB63D12A9BA14D9C9DBEFE7D5792203FFB",
+      "size_bytes": 1272928,
+      "modified": "2026-11-20T01:07:37Z"
+    },
+    {
+      "file": "raw_06_chumbi.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_06_chumbi.jpg",
+      "sha256": "CC78C1193797754D5B376683B26BCE64CF0FB23441816A6FCB05248564C4165C",
+      "size_bytes": 931103,
+      "modified": "2026-11-20T02:25:45Z"
+    },
+    {
+      "file": "raw_11.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_11.jpg",
+      "sha256": "A949852F619F4CEDF647CF09321D9B94122B6D0DFB9EA1E77D2E40DBA9E58C5F",
+      "size_bytes": 836055,
+      "modified": "2026-11-20T01:05:20Z"
+    },
+    {
+      "file": "raw_12.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_12.jpg",
+      "sha256": "74C96FD57F418A1FAF7344F3255D8E2B352C16434617B9AEBE86582B6DBF9DDD",
+      "size_bytes": 1076162,
+      "modified": "2026-11-20T01:05:30Z"
+    },
+    {
+      "file": "raw_13.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_13.jpg",
+      "sha256": "27631244B5078DC9B0D55B47A988FAB806EF32DEF0D80B6CAFBCEC3934BF7B2D",
+      "size_bytes": 1122564,
+      "modified": "2026-11-20T01:05:44Z"
+    },
+    {
+      "file": "raw_14.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_14.jpg",
+      "sha256": "C589AB02031B18FAD3E1E605D0D280DF362B17085C427F90B27960E3C3304276",
+      "size_bytes": 761735,
+      "modified": "2026-11-20T01:05:53Z"
+    },
+    {
+      "file": "raw_15.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_15.jpg",
+      "sha256": "3F72508CB4088B5AF896BE5D0C1CC066E2B82B06DB6D7731D2E8457A4780A7E2",
+      "size_bytes": 989032,
+      "modified": "2026-11-20T01:06:05Z"
+    },
+    {
+      "file": "raw_17.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_17.jpg",
+      "sha256": "7450EF6398524DEAFC3E7E0E0D08BECC31477CE2367F23FECD4B5BA48218F138",
+      "size_bytes": 958552,
+      "modified": "2026-11-20T01:08:03Z"
+    },
+    {
+      "file": "raw_17_chumbi.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_17_chumbi.jpg",
+      "sha256": "C01D83425B4E71821776E4A09394F501288A33C53D165D1F35BFBD8F9A3E387E",
+      "size_bytes": 1029089,
+      "modified": "2026-11-20T02:25:42Z"
+    },
+    {
+      "file": "raw_18.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_18.jpg",
+      "sha256": "FBBA07C1F9E0CB2528FD770DB0B457F5CCFEC360DA1AA9820FAE8CBE6829D796",
+      "size_bytes": 976622,
+      "modified": "2026-11-20T01:08:14Z"
+    },
+    {
+      "file": "raw_19.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_19.jpg",
+      "sha256": "275FFA8C61AA0FB52B249997ADA7C9DB4A84EC6EC3A237B5CD4FAED91F599B15",
+      "size_bytes": 867226,
+      "modified": "2026-11-20T02:10:13Z"
+    },
+    {
+      "file": "raw_20.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_20.jpg",
+      "sha256": "02F4959F19C47CAE3377708A5AC9E14A39DB3DC2BFD2914224FC4966A5AD2217",
+      "size_bytes": 1057430,
+      "modified": "2026-11-20T02:10:08Z"
+    },
+    {
+      "file": "raw_21.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_21.jpg",
+      "sha256": "61481F733C108C91919309CA0D8FE2F54199848E623C73045900862AF4FC7BCA",
+      "size_bytes": 1066471,
+      "modified": "2026-11-20T02:09:45Z"
+    },
+    {
+      "file": "raw_22.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_22.jpg",
+      "sha256": "D29A59C14096D826A4792D7155D75E155B3BEB287C374705F4D0D5D370211C72",
+      "size_bytes": 1029483,
+      "modified": "2026-11-20T02:25:39Z"
+    },
+    {
+      "file": "raw_23.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_23.jpg",
+      "sha256": "92AA82D37F37953B62F9401C54741F36A7C5C76D946822B6376EF274656BC8FA",
+      "size_bytes": 867111,
+      "modified": "2026-11-20T01:08:01Z"
+    },
+    {
+      "file": "raw_24.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_24.jpg",
+      "sha256": "A9721C147117D3BF8C93A726182656E758C02BA365B907ADBFDE0D6B594A7A05",
+      "size_bytes": 1106587,
+      "modified": "2026-11-20T01:08:12Z"
+    },
+    {
+      "file": "raw_25.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_25.jpg",
+      "sha256": "2D90ED69D30091FD1E979DBE2B7C506E4828039F43FF391091D29CF9C07B1DD9",
+      "size_bytes": 1166590,
+      "modified": "2026-11-20T02:15:09Z"
+    },
+    {
+      "file": "raw_26.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_26.jpg",
+      "sha256": "90560A62E662F52BD96C1CF97E9C7BF515CA9234D0D211EBEE6C0F09E754C9AB",
+      "size_bytes": 869388,
+      "modified": "2026-11-20T02:15:04Z"
+    },
+    {
+      "file": "raw_27.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_27.jpg",
+      "sha256": "CC2400C3F534F740A1100106C725163F3BB044EAF1D04E0E3C6FE379367B5D37",
+      "size_bytes": 1035419,
+      "modified": "2026-11-20T02:14:59Z"
+    },
+    {
+      "file": "raw_28.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_28.jpg",
+      "sha256": "81FA94C0A64FDA7B96D6FA6B0E7FB803A016FC746F4434745DB8EC89CA945941",
+      "size_bytes": 965492,
+      "modified": "2026-11-20T02:14:14Z"
+    },
+    {
+      "file": "raw_29.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_29.jpg",
+      "sha256": "D88A4D31F114B22F1CAADB34146F114528F5964AE5F6D049CE536AD580BE44B7",
+      "size_bytes": 1008781,
+      "modified": "2026-11-20T02:14:10Z"
+    },
+    {
+      "file": "raw_30.jpg",
+      "rel_path": "01_fuentes/graficos/raw_v03/raw_30.jpg",
+      "sha256": "D2096042D8D9A64A8097DBCDA636BB1A4527F6001220B331C1DA3D92837A7439",
+      "size_bytes": 838919,
+      "modified": "2026-11-20T02:14:05Z"
+    },
+    {
+      "file": "render-manifest-full-20m.json",
+      "rel_path": "01_fuentes/graficos/render-manifest-full-20m.json",
+      "sha256": "5884304009ED4527C29CCB008A3C9595F39DBE1DCB2C51FED1FB2D0C47C03283",
+      "size_bytes": 448,
+      "modified": "2026-11-19T03:00:18Z"
+    },
+    {
+      "file": "render-manifest.json",
+      "rel_path": "01_fuentes/graficos/render-manifest.json",
+      "sha256": "12D2EDA6E7F3D128FC93C8AB80B23D550A09CA481BE3F50863021904B16642B3",
+      "size_bytes": 503,
+      "modified": "2026-11-19T00:45:53Z"
+    },
+    {
+      "file": "render-manifest_full_20m.json",
+      "rel_path": "01_fuentes/graficos/render-manifest_full_20m.json",
+      "sha256": "5884304009ED4527C29CCB008A3C9595F39DBE1DCB2C51FED1FB2D0C47C03283",
+      "size_bytes": 448,
+      "modified": "2026-11-19T03:00:18Z"
+    },
+    {
+      "file": "render-manifest_v03.json",
+      "rel_path": "01_fuentes/graficos/render-manifest_v03.json",
+      "sha256": "D099B6C285A94C3174C7A0C5C5AC908ED9468EB9537DC1997B261D77FDEFE773",
+      "size_bytes": 600,
+      "modified": "2026-11-20T01:30:16Z"
+    },
+    {
+      "file": "subtitulos_debate.srt",
+      "rel_path": "01_fuentes/graficos/subtitulos_debate.srt",
+      "sha256": "00DC1167F16F6A324AB5446D85A433ACE0BEBBA2FA0634E98B9BFE402FEEF194",
+      "size_bytes": 2152,
+      "modified": "2026-11-19T00:44:20Z"
+    },
+    {
+      "file": "subtitulos_debate_full_20m.srt",
+      "rel_path": "01_fuentes/graficos/subtitulos_debate_full_20m.srt",
+      "sha256": "6F4D00312C6C4FC89904C7C434980C2BDCFED542F79C0B29E46ACB254D54EAE3",
+      "size_bytes": 55239,
+      "modified": "2026-11-19T02:05:24Z"
+    },
+    {
+      "file": "subtitulos_debate_v03.srt",
+      "rel_path": "01_fuentes/graficos/subtitulos_debate_v03.srt",
+      "sha256": "A86A9B12AF61A1144E40D40F5EDBF7600622FB97FB1D1FCFCDB86580E80CBAB8",
+      "size_bytes": 55048,
+      "modified": "2026-11-20T01:09:55Z"
+    },
+    {
+      "file": "vector-manifest-logo_yawarmayu.json",
+      "rel_path": "01_fuentes/graficos/vector-manifest-logo_yawarmayu.json",
+      "sha256": "CB6759E8F944A8C840263DABA52B4A718ADCF0E34CBB50ABE2A9629CEC5B6E57",
+      "size_bytes": 693,
+      "modified": "2026-11-19T00:39:38Z"
+    },
+    {
+      "file": "vector-manifest.json",
+      "rel_path": "01_fuentes/graficos/vector-manifest.json",
+      "sha256": "CB6759E8F944A8C840263DABA52B4A718ADCF0E34CBB50ABE2A9629CEC5B6E57",
+      "size_bytes": 693,
+      "modified": "2026-11-19T00:39:38Z"
+    },
+    {
+      "file": "flow-manifest.json",
+      "rel_path": "01_fuentes/video_flow/flow-manifest.json",
+      "sha256": "25AD5179C00511EC27081DC6C60B01EA8DE52CD5563744FAF218BF418BACB7E4",
+      "size_bytes": 11445,
+      "modified": "2026-11-20T02:38:02Z"
+    },
+    {
+      "file": "flow_01_hook_glaciar.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_01_hook_glaciar.mp4",
+      "sha256": "45D298BE8AA71F96E2F63A1E47DFA7C1C05BC36532F1E75DF63501C462201DBF",
+      "size_bytes": 11563540,
+      "modified": "2026-11-20T01:52:45Z"
+    },
+    {
+      "file": "flow_02_hook_excavadora.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_02_hook_excavadora.mp4",
+      "sha256": "569B2EC3BA76F7878E46840882E03BBD8A8974B5F65193DEF8A75B5D39851653",
+      "size_bytes": 7127575,
+      "modified": "2026-11-20T02:04:51Z"
+    },
+    {
+      "file": "flow_03_voz1_analisis.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_03_voz1_analisis.mp4",
+      "sha256": "11AA8AD05522FDD7D13606053D2CEFD352F1C3D1C25DF28551CF001E2D6031FD",
+      "size_bytes": 3053903,
+      "modified": "2026-11-20T02:04:54Z"
+    },
+    {
+      "file": "flow_04_voz2_reaccion.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_04_voz2_reaccion.mp4",
+      "sha256": "3A245185C594856867238AFE722065276DBA1799F3546CF92FB76064B6291F81",
+      "size_bytes": 4824986,
+      "modified": "2026-11-20T02:04:57Z"
+    },
+    {
+      "file": "flow_05_laguna_viva.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_05_laguna_viva.mp4",
+      "sha256": "95BEC849ED2FA7F9CD5F011A41E34BF23143F4F8DE81B9BCD25AD61BE37DC319",
+      "size_bytes": 10234698,
+      "modified": "2026-11-20T02:05:01Z"
+    },
+    {
+      "file": "flow_06_camiones_puna.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_06_camiones_puna.mp4",
+      "sha256": "850D4F76636530A2FEA112835378E4BD8AD5DB225D218E028819E38F45F9F19F",
+      "size_bytes": 9457452,
+      "modified": "2026-11-20T02:05:05Z"
+    },
+    {
+      "file": "flow_07_voz1_documento.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_07_voz1_documento.mp4",
+      "sha256": "2DE766991DAE7C586835D9E95127E2B29CE9C17A8FF0A66CD85C591956F74465",
+      "size_bytes": 4098256,
+      "modified": "2026-11-20T02:05:08Z"
+    },
+    {
+      "file": "flow_08_voz2_cuestiona.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_08_voz2_cuestiona.mp4",
+      "sha256": "EE20D2B85AC00D8E0E8B4771F1CC3CA2BF12DDAED5F4349932AADCDCF95897A9",
+      "size_bytes": 5107064,
+      "modified": "2026-11-20T02:05:11Z"
+    },
+    {
+      "file": "flow_09_comunero_asamblea.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_09_comunero_asamblea.mp4",
+      "sha256": "E2CCD2FB8D8994BAD9C69DC0270E3788C68317505E481197C09A9B8E8E27F1C9",
+      "size_bytes": 11537121,
+      "modified": "2026-11-20T02:37:57Z"
+    },
+    {
+      "file": "flow_10_glaciologo_inaigem.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_10_glaciologo_inaigem.mp4",
+      "sha256": "D3B12A6FA4C6E8F7B3657C08CF3051CAF8DCC63F7643607821711296D8747719",
+      "size_bytes": 7680191,
+      "modified": "2026-11-20T02:05:20Z"
+    },
+    {
+      "file": "flow_11_manantial_rocas.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_11_manantial_rocas.mp4",
+      "sha256": "89A6E397B0FC8CE556ED692854DEFB14E35D49E9D2A18057C4377CA6D9CA5EA9",
+      "size_bytes": 19185135,
+      "modified": "2026-11-20T02:05:25Z"
+    },
+    {
+      "file": "flow_12_perforadora_mina.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_12_perforadora_mina.mp4",
+      "sha256": "853E46CF95DC965C298BBA01FFBA72E693826E07CC2E57C1081BCC4E9C4465C7",
+      "size_bytes": 10801689,
+      "modified": "2026-11-20T02:05:30Z"
+    },
+    {
+      "file": "flow_13_voz1_escucha.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_13_voz1_escucha.mp4",
+      "sha256": "9847976E01BC3EF7CB5B51205BF890AE931FB01E51C9A6E235E1B2DB5199B741",
+      "size_bytes": 3441990,
+      "modified": "2026-11-20T02:05:33Z"
+    },
+    {
+      "file": "flow_14_voz2_enfasis.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_14_voz2_enfasis.mp4",
+      "sha256": "16C49C545522CEFD05E2A628420FED0516E9B1B0EB0CC18E659D7A18AB6618F0",
+      "size_bytes": 4893976,
+      "modified": "2026-11-20T02:05:37Z"
+    },
+    {
+      "file": "flow_15_asamblea_plaza.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_15_asamblea_plaza.mp4",
+      "sha256": "451279147EDFECC4B431841DEBDADFEE9337ED075ACD60C04E9044E2C3BBDD5A",
+      "size_bytes": 11351323,
+      "modified": "2026-11-20T02:38:00Z"
+    },
+    {
+      "file": "flow_16_rio_canon.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_16_rio_canon.mp4",
+      "sha256": "93C0057F19B0A5FFCE70282D67FA39083477C695B94E38B9120078E51A47D232",
+      "size_bytes": 18619366,
+      "modified": "2026-11-20T02:05:50Z"
+    },
+    {
+      "file": "flow_17_voz1_grave.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_17_voz1_grave.mp4",
+      "sha256": "D5CCFDA0E4E45637242D1BC021E218B704EB35421074F09F084F220186662F91",
+      "size_bytes": 3016931,
+      "modified": "2026-11-20T02:05:53Z"
+    },
+    {
+      "file": "flow_18_voz2_apuntes.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_18_voz2_apuntes.mp4",
+      "sha256": "C41CC684B433887DB41A16BA04582C1D076CCA3C7C8F55238F1E0293C35502E6",
+      "size_bytes": 4855577,
+      "modified": "2026-11-20T02:05:56Z"
+    },
+    {
+      "file": "flow_19_tajo_minero.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_19_tajo_minero.mp4",
+      "sha256": "196022474A5BAC26F099540931BB4977B5B65802540CB11185011CD7D4082FB2",
+      "size_bytes": 8991357,
+      "modified": "2026-11-20T02:06:00Z"
+    },
+    {
+      "file": "flow_20_alpacas_corriendo.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_20_alpacas_corriendo.mp4",
+      "sha256": "E21E49D001E2306A76BCD1071AE8EF6956D3BAB18086DCB1732BA304F72BCAC2",
+      "size_bytes": 24585482,
+      "modified": "2026-11-20T02:06:08Z"
+    },
+    {
+      "file": "flow_21_voz1_conclusiones.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_21_voz1_conclusiones.mp4",
+      "sha256": "D7DD380C9FB999E5E90C483DE115F5650A4C83FA4AA36DAFDD1CFCFED2333CA6",
+      "size_bytes": 5638028,
+      "modified": "2026-11-20T02:06:13Z"
+    },
+    {
+      "file": "flow_22_voz2_cierre.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_22_voz2_cierre.mp4",
+      "sha256": "77FA66E4FE9F57BB899ED398E21F80F4FBBF23D453CDDEEEC5C0331200B6139C",
+      "size_bytes": 4614730,
+      "modified": "2026-11-20T02:06:17Z"
+    },
+    {
+      "file": "flow_23_apu_qorasma.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_23_apu_qorasma.mp4",
+      "sha256": "5ED0068EC8ED6A594C9287F2F993B66842851B67F84F45C345B1A56D5B211EC3",
+      "size_bytes": 9362773,
+      "modified": "2026-11-20T02:06:21Z"
+    },
+    {
+      "file": "flow_24_cierre_amanecer.mp4",
+      "rel_path": "01_fuentes/video_flow/flow_24_cierre_amanecer.mp4",
+      "sha256": "7D10D5AF5F17EE0958253BE24AFE399BA4F55E937DD953B1EC21E1E85D0266C6",
+      "size_bytes": 4310673,
+      "modified": "2026-11-20T02:06:25Z"
+    },
+    {
+      "file": "flow_01_hook_glaciar.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_01_hook_glaciar.mp4",
+      "sha256": "BCF2FEF01E9897D828687B073A402E6AC916E1C10151FCD291E098AE51D75274",
+      "size_bytes": 5647874,
+      "modified": "2026-11-20T01:34:47Z"
+    },
+    {
+      "file": "flow_02_hook_excavadora.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_02_hook_excavadora.mp4",
+      "sha256": "DD6C4CF43E9FFC1388B2689A2146C42DB136B651559DE7ECA4368693545EF673",
+      "size_bytes": 3692823,
+      "modified": "2026-11-20T01:33:55Z"
+    },
+    {
+      "file": "flow_03_voz1_analisis.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_03_voz1_analisis.mp4",
+      "sha256": "9889484B2D6379167493655367282BDB420C79134EA4DDD73AB670C87ABF1D42",
+      "size_bytes": 1769326,
+      "modified": "2026-11-20T01:36:49Z"
+    },
+    {
+      "file": "flow_04_voz2_reaccion.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_04_voz2_reaccion.mp4",
+      "sha256": "D5096B2BC9614D2F2205CFBF7704C9DC251F39498AB3B3A9099DBBDB62A0C48A",
+      "size_bytes": 2895725,
+      "modified": "2026-11-20T01:35:52Z"
+    },
+    {
+      "file": "flow_05_laguna_viva.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_05_laguna_viva.mp4",
+      "sha256": "3A91B0640C37CF1393E8BEBFB1127F8BAF63FDF784A8F18AD1A4EA8359177608",
+      "size_bytes": 5169445,
+      "modified": "2026-11-20T01:33:46Z"
+    },
+    {
+      "file": "flow_06_camiones_puna.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_06_camiones_puna.mp4",
+      "sha256": "DE721D299B14C8210ECF2618766FC6561BDDEA98A8F537DACD515949C63C3557",
+      "size_bytes": 4868905,
+      "modified": "2026-11-20T01:32:57Z"
+    },
+    {
+      "file": "flow_07_voz1_documento.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_07_voz1_documento.mp4",
+      "sha256": "5E1B324FC227863BDC59A74EBD77987B738C8E0742D38054C7BBB282A4B68AF3",
+      "size_bytes": 2139611,
+      "modified": "2026-11-20T01:48:11Z"
+    },
+    {
+      "file": "flow_08_voz2_cuestiona.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_08_voz2_cuestiona.mp4",
+      "sha256": "06E67C2AF99D00A06B4F4D828F63511B04739B0B68C8F1B11D4F40670229BDA2",
+      "size_bytes": 2859190,
+      "modified": "2026-11-20T01:47:35Z"
+    },
+    {
+      "file": "flow_09_comunero_asamblea.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_09_comunero_asamblea.mp4",
+      "sha256": "0B32143B32D0461067A9BF3AC877CA00A59E6B41DD36B311A55FD2BAAC3F3DC4",
+      "size_bytes": 5978747,
+      "modified": "2026-11-20T02:35:39Z"
+    },
+    {
+      "file": "flow_10_glaciologo_inaigem.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_10_glaciologo_inaigem.mp4",
+      "sha256": "D6360A771BCCDC8F8C4FCD8FA34037B78DF76BDF252B7E9EF32369791D168477",
+      "size_bytes": 3422141,
+      "modified": "2026-11-20T01:46:08Z"
+    },
+    {
+      "file": "flow_11_manantial_rocas.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_11_manantial_rocas.mp4",
+      "sha256": "1F51566CF583ADA6A9E888D74827F118F9834B7200FEE009E54DACF49CDC35F9",
+      "size_bytes": 10809403,
+      "modified": "2026-11-20T01:45:48Z"
+    },
+    {
+      "file": "flow_12_perforadora_mina.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_12_perforadora_mina.mp4",
+      "sha256": "245356860759470BD802CE05485CDCBF787B984E4980F24B82FAB16C5CAB9346",
+      "size_bytes": 5077807,
+      "modified": "2026-11-20T01:45:35Z"
+    },
+    {
+      "file": "flow_13_voz1_escucha.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_13_voz1_escucha.mp4",
+      "sha256": "358707C2E4D1F684CE85E8B9669BF1218BCFF382672DFB613AB9945D3B11CC7C",
+      "size_bytes": 1855532,
+      "modified": "2026-11-20T01:47:25Z"
+    },
+    {
+      "file": "flow_14_voz2_enfasis.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_14_voz2_enfasis.mp4",
+      "sha256": "6BB0E83508D0D2AC1E5418D0A9CE7E8AF8600F6FE691CD5D5C59D5235007A5A8",
+      "size_bytes": 2828818,
+      "modified": "2026-11-20T01:46:55Z"
+    },
+    {
+      "file": "flow_15_asamblea_plaza.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_15_asamblea_plaza.mp4",
+      "sha256": "C170CB2A2468AAE478C53BADD937E01288459EB983DE3CD1CC71A56EF3ED25EA",
+      "size_bytes": 5748743,
+      "modified": "2026-11-20T02:34:59Z"
+    },
+    {
+      "file": "flow_16_rio_canon.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_16_rio_canon.mp4",
+      "sha256": "4A3D31E50BB714357F5BD827B58340EBE5E50ABCE1A716EE098DE822272024BB",
+      "size_bytes": 9827023,
+      "modified": "2026-11-20T01:59:05Z"
+    },
+    {
+      "file": "flow_17_voz1_grave.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_17_voz1_grave.mp4",
+      "sha256": "8F899428DEDEF13D51BC774D0423F9B98A22051D7B719ACEB44B1149A92E3E68",
+      "size_bytes": 1750887,
+      "modified": "2026-11-20T02:02:23Z"
+    },
+    {
+      "file": "flow_18_voz2_apuntes.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_18_voz2_apuntes.mp4",
+      "sha256": "A87BAEA2155E395D450578AD186DCE33F07C44B1FC12BACAF07F7F3A92D55BE3",
+      "size_bytes": 2774586,
+      "modified": "2026-11-20T02:02:14Z"
+    },
+    {
+      "file": "flow_19_tajo_minero.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_19_tajo_minero.mp4",
+      "sha256": "980ACA9DED2D6854ED26ECCA24544F385E550CDAB71342C0D6448A092DCBBAD3",
+      "size_bytes": 4011754,
+      "modified": "2026-11-20T01:57:46Z"
+    },
+    {
+      "file": "flow_20_alpacas_corriendo.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_20_alpacas_corriendo.mp4",
+      "sha256": "0CC4659194B3E084400EE49AD5918D7B618EE4B33FEE1E41389AF5EBA24E8EBF",
+      "size_bytes": 13129674,
+      "modified": "2026-11-20T01:57:34Z"
+    },
+    {
+      "file": "flow_21_voz1_conclusiones.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_21_voz1_conclusiones.mp4",
+      "sha256": "A2D193E9C19772286727866CC8135BA7AD2D25F7DF392BFF912D2B164571F13C",
+      "size_bytes": 2964955,
+      "modified": "2026-11-20T02:00:48Z"
+    },
+    {
+      "file": "flow_22_voz2_cierre.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_22_voz2_cierre.mp4",
+      "sha256": "D2CE07E8EDA06F3A4F5ABC66C405A4209288DA3C55C12AF6B59BD33DA8EB6C61",
+      "size_bytes": 2667238,
+      "modified": "2026-11-20T02:00:36Z"
+    },
+    {
+      "file": "flow_23_apu_qorasma.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_23_apu_qorasma.mp4",
+      "sha256": "44007D5F438C9A9B99F5DF964C00BC7F3A90C8407D93FD987843F57439198ED1",
+      "size_bytes": 4062969,
+      "modified": "2026-11-20T01:56:22Z"
+    },
+    {
+      "file": "flow_24_cierre_amanecer.mp4",
+      "rel_path": "01_fuentes/video_flow/raw/flow_24_cierre_amanecer.mp4",
+      "sha256": "008EBE48BB3594D3EF08B937B4BE62977B91C3BBAAD1E14C5961403EE42A2676",
+      "size_bytes": 1976014,
+      "modified": "2026-11-20T01:56:13Z"
+    },
+    {
+      "file": ".glaciares-chumbivilcas_v01.fcproj.lock",
+      "rel_path": "02_filmcraft/.glaciares-chumbivilcas_v01.fcproj.lock",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "modified": "2026-11-19T00:49:57Z"
+    },
+    {
+      "file": ".glaciares-chumbivilcas_v02.fcproj.lock",
+      "rel_path": "02_filmcraft/.glaciares-chumbivilcas_v02.fcproj.lock",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "modified": "2026-11-19T03:00:34Z"
+    },
+    {
+      "file": ".glaciares-chumbivilcas_v03.fcproj.lock",
+      "rel_path": "02_filmcraft/.glaciares-chumbivilcas_v03.fcproj.lock",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "size_bytes": 0,
+      "modified": "2026-11-20T02:39:41Z"
+    },
+    {
+      "file": "edit-manifest.json",
+      "rel_path": "02_filmcraft/edit-manifest.json",
+      "sha256": "838215217825CFAFA520ECAC1C134F8875956018B353A791AA0680961090FC92",
+      "size_bytes": 55868,
+      "modified": "2026-11-20T03:07:47Z"
+    },
+    {
+      "file": "edit-manifest_v01.json",
+      "rel_path": "02_filmcraft/edit-manifest_v01.json",
+      "sha256": "39552F54A27910FC08DF1DEE92081E79E9BDC7A8A854090D6299CFC1AE16C74A",
+      "size_bytes": 6590,
+      "modified": "2026-11-19T00:51:09Z"
+    },
+    {
+      "file": "edit-manifest_v02.json",
+      "rel_path": "02_filmcraft/edit-manifest_v02.json",
+      "sha256": "2FE93FAD7AF398A8B4601B9F53A897B71BE8E345BB2377D381B828B4C88AAFB8",
+      "size_bytes": 45528,
+      "modified": "2026-11-19T03:42:37Z"
+    },
+    {
+      "file": "edit-manifest_v03.json",
+      "rel_path": "02_filmcraft/edit-manifest_v03.json",
+      "sha256": "838215217825CFAFA520ECAC1C134F8875956018B353A791AA0680961090FC92",
+      "size_bytes": 55868,
+      "modified": "2026-11-20T03:07:47Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v01.fcproj",
+      "rel_path": "02_filmcraft/glaciares-chumbivilcas_v01.fcproj",
+      "sha256": "834438962BF17438FB7E778CDB54F7D56A916179D22AB41F68707A39F3120D07",
+      "size_bytes": 27368,
+      "modified": "2026-11-19T00:50:02Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v02.fcproj",
+      "rel_path": "02_filmcraft/glaciares-chumbivilcas_v02.fcproj",
+      "sha256": "F2FDC848E34A16B94BC3843F2B4EC167EBBFA301663D361F882A55809493D50A",
+      "size_bytes": 197548,
+      "modified": "2026-11-19T03:01:20Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v03.fcproj",
+      "rel_path": "02_filmcraft/glaciares-chumbivilcas_v03.fcproj",
+      "sha256": "D2EEC7C635AF247650E867E8D0A4439B79D8746A1BDC160D6B7531A620E14F67",
+      "size_bytes": 245928,
+      "modified": "2026-11-20T02:40:23Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v01_master.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v01_master.mp4",
+      "sha256": "2AA0BF827CA22B93E0A33B3E4F864850A7BB59A24A1CF1A1469043BDD078CC22",
+      "size_bytes": 42277983,
+      "modified": "2026-11-19T00:51:02Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v01_timeline.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v01_timeline.mp4",
+      "sha256": "C3EE5937C4AC444E836237E59A30DCED0E3D39A5347B8421C92904331FF52424",
+      "size_bytes": 43155837,
+      "modified": "2026-11-19T00:50:57Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v02_master.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v02_master.mp4",
+      "sha256": "77654644E067C93E70D8ABEAEC65686B3A512619BAA1EBB1DD7E788B63D51BD5",
+      "size_bytes": 1001441529,
+      "modified": "2026-11-19T03:38:41Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v02_timeline.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v02_timeline.mp4",
+      "sha256": "968804B3D1E6EE79C40D64F64D340E3D93541BE863A29D054E81217234A7DCE6",
+      "size_bytes": 1020205131,
+      "modified": "2026-11-19T03:35:30Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v03_master.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v03_master.mp4",
+      "sha256": "10CC2A1FD6C59AC39EEBC9247045654D336F0199234651111A38437F7FB4FC1B",
+      "size_bytes": 3008461457,
+      "modified": "2026-11-20T03:05:22Z"
+    },
+    {
+      "file": "glaciares-chumbivilcas_v03_timeline.mp4",
+      "rel_path": "03_exports/glaciares-chumbivilcas_v03_timeline.mp4",
+      "sha256": "D4C88A91B185384EA29F808A606A84239C36FFB22834DC64F93A2AAB301902B5",
+      "size_bytes": 3025699680,
+      "modified": "2026-11-20T03:03:03Z"
+    },
+    {
+      "file": "thumbnail-manifest.json",
+      "rel_path": "03_exports/thumbnail-manifest.json",
+      "sha256": "61B940CFA32177939936ACA0C11473DA4E941B6D8F0E6FE60A10A9EEE8F9E2F4",
+      "size_bytes": 562,
+      "modified": "2026-11-19T00:56:05Z"
+    },
+    {
+      "file": "thumbnail.jpg",
+      "rel_path": "03_exports/thumbnail.jpg",
+      "sha256": "DB56DEFBB32CB48B56E341C56353C59435D385BC08F67B08720B2E43523E31B4",
+      "size_bytes": 410100,
+      "modified": "2026-11-19T00:56:05Z"
+    },
+    {
+      "file": "collage_qc.png",
+      "rel_path": "04_previews/collage_qc.png",
+      "sha256": "B8FD0886F73926BC5A935C330BE17FC4DE01511BE30FA6F2C221824EA9A981EC",
+      "size_bytes": 543612,
+      "modified": "2026-11-20T03:08:53Z"
+    },
+    {
+      "file": "collage_qc_v01.png",
+      "rel_path": "04_previews/collage_qc_v01.png",
+      "sha256": "90682F69EC1761D78E7232532229C40CCB83C29D8BED5535755CA09E5771CF84",
+      "size_bytes": 770765,
+      "modified": "2026-11-19T00:51:14Z"
+    },
+    {
+      "file": "collage_qc_v02.png",
+      "rel_path": "04_previews/collage_qc_v02.png",
+      "sha256": "3F26739DCEEB7C82CB048CC959F56C2D171F5819467AE2D31DF28D4085D4C3F6",
+      "size_bytes": 796561,
+      "modified": "2026-11-19T03:44:21Z"
+    },
+    {
+      "file": "collage_qc_v03.png",
+      "rel_path": "04_previews/collage_qc_v03.png",
+      "sha256": "B8FD0886F73926BC5A935C330BE17FC4DE01511BE30FA6F2C221824EA9A981EC",
+      "size_bytes": 543612,
+      "modified": "2026-11-20T03:08:53Z"
+    },
+    {
+      "file": "qa_01_inicio.png",
+      "rel_path": "04_previews/qa_01_inicio.png",
+      "sha256": "18A4F5803A248DB739923D0AB8B62F0F570C5A5A62A125E42EE0E43AA45D0355",
+      "size_bytes": 2012184,
+      "modified": "2026-11-19T00:51:13Z"
+    },
+    {
+      "file": "qa_02_cambio_hablante.png",
+      "rel_path": "04_previews/qa_02_cambio_hablante.png",
+      "sha256": "71AB25B426CF11B48D5E105108CC6B6963063140BF9E22EBC3CCF3BB1EC5F7B5",
+      "size_bytes": 1981717,
+      "modified": "2026-11-19T00:51:13Z"
+    },
+    {
+      "file": "qa_03_punto_clave.png",
+      "rel_path": "04_previews/qa_03_punto_clave.png",
+      "sha256": "E666A7C6CCD400E7E6371DAC17552CE7D73CB3BD8AABF34AEFB1B5FDBDBD4798",
+      "size_bytes": 2000845,
+      "modified": "2026-11-19T00:51:13Z"
+    },
+    {
+      "file": "qa_04_cierre.png",
+      "rel_path": "04_previews/qa_04_cierre.png",
+      "sha256": "A632B6A7F081A0B8E08F8B6B6AF0C305E4F8AF6AFB1707154919CA2FC4322CC3",
+      "size_bytes": 2310992,
+      "modified": "2026-11-19T00:51:14Z"
+    },
+    {
+      "file": "qa_v02_01_inicio.png",
+      "rel_path": "04_previews/qa_v02_01_inicio.png",
+      "sha256": "503270AAAD39AA3FB0C68905B764114E38B47E95DA01161D21A70E6BCF68B550",
+      "size_bytes": 2022873,
+      "modified": "2026-11-19T03:44:18Z"
+    },
+    {
+      "file": "qa_v02_02_cambio_hablante.png",
+      "rel_path": "04_previews/qa_v02_02_cambio_hablante.png",
+      "sha256": "CAED437CB49A25776589B7E018BDFD6FCE0A3F8DB292EFD1B0462DA2C10A2D40",
+      "size_bytes": 2341535,
+      "modified": "2026-11-19T03:44:19Z"
+    },
+    {
+      "file": "qa_v02_03_punto_clave.png",
+      "rel_path": "04_previews/qa_v02_03_punto_clave.png",
+      "sha256": "3777C7922F3C78998A814DB87082BF06FB6A36091C9AE72B545584B60A2626CF",
+      "size_bytes": 2008616,
+      "modified": "2026-11-19T03:44:19Z"
+    },
+    {
+      "file": "qa_v02_04_cierre.png",
+      "rel_path": "04_previews/qa_v02_04_cierre.png",
+      "sha256": "FFD5743448C7D63DAB513800785C995BF9891806BB054110E84CFF961C068DFF",
+      "size_bytes": 2327835,
+      "modified": "2026-11-19T03:44:20Z"
+    },
+    {
+      "file": "qa_v03_01_gancho_t0.png",
+      "rel_path": "04_previews/qa_v03_01_gancho_t0.png",
+      "sha256": "A93FB16AD8FABE3792A9A6EDFC197D7769C96F624E1C5BFFA8E500705EF9C041",
+      "size_bytes": 2394287,
+      "modified": "2026-11-20T03:08:52Z"
+    },
+    {
+      "file": "qa_v03_02_personaje_voz1.png",
+      "rel_path": "04_previews/qa_v03_02_personaje_voz1.png",
+      "sha256": "A333DC59BC8982D1A1289FFF21D0E20CBD4A4EA4A17C6B50B9078DDB0170FE1B",
+      "size_bytes": 701654,
+      "modified": "2026-11-20T03:08:52Z"
+    },
+    {
+      "file": "qa_v03_03_personaje_voz2.png",
+      "rel_path": "04_previews/qa_v03_03_personaje_voz2.png",
+      "sha256": "6E7E97CF30667592BE957339A7C6EDA9C8DC1FED7157668ECBB4D1ED6B75E6AB",
+      "size_bytes": 779609,
+      "modified": "2026-11-20T03:08:52Z"
+    },
+    {
+      "file": "qa_v03_04_dato_clave.png",
+      "rel_path": "04_previews/qa_v03_04_dato_clave.png",
+      "sha256": "228BD56C1445F71F9AFF2A0C5F516EE88F13D67C23866511F1CD585F53D54F8A",
+      "size_bytes": 2145107,
+      "modified": "2026-11-20T03:08:52Z"
+    },
+    {
+      "file": "qa_v03_05_cierre.png",
+      "rel_path": "04_previews/qa_v03_05_cierre.png",
+      "sha256": "C796F7A17AD941C6A3488FA6F125C822B3A0A14B35BC6577F9DD5E553BA4C744",
+      "size_bytes": 1485994,
+      "modified": "2026-11-20T03:08:53Z"
+    }
+  ]
+}

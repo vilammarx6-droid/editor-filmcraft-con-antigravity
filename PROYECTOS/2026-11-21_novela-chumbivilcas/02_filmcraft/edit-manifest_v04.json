@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-11-22T01:30:21Z",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "version": 4,
+  "plan_file": "00_brief/edit-plan_trailer_v04.json",
+  "plan_sha256": "BF23C79E134BBB4A00E5CFE489C7E1001BFF0CAC932A2CB908865EAC1D784E39",
+  "timeline_file": "02_filmcraft/novela-chumbivilcas-trailer-60s_v04.fcproj",
+  "timeline_sha256": "E4A80A37F46AEEED6F786AA7ED69EE60BEDFB969D2BB5556FDBD2598A54F78E9",
+  "exported": true,
+  "raw_export": "03_exports/novela-chumbivilcas-trailer-60s_v04_timeline.mp4",
+  "raw_export_sha256": "41E4EE2163722C7B82104625970A3DDF2C3E490F36A1ED7BC0B723C1E3E7ED28",
+  "master_file": "03_exports/novela-chumbivilcas-trailer-60s_v04_master.mp4",
+  "master_sha256": "511829A52E64FBACBDCD80BA8B7EE8BAB274833A2E17482911A9711CB3028315",
+  "duration_seconds": 47.0,
+  "sequence": {
+    "name": "Trailer_Cinema_v04",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 47.0
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "duration": 5.3,
+        "source_in": 0.55,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip02_duelo_familiar.mp4",
+        "start": 5.3,
+        "duration": 6.8,
+        "source_in": 0.65,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip03_quimica_valeria.mp4",
+        "start": 12.1,
+        "duration": 6.9,
+        "source_in": 0.55,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip04_comedia_fonda.mp4",
+        "start": 19.0,
+        "duration": 6.9,
+        "source_in": 0.5,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip05_desafio_plaza.mp4",
+        "start": 25.9,
+        "duration": 9.5,
+        "source_in": 0.45,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip01_gancho_venta.mp4",
+        "start": 35.4,
+        "duration": 0.8,
+        "source_in": 1.4,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip05_desafio_plaza.mp4",
+        "start": 36.2,
+        "duration": 0.8,
+        "source_in": 4.5,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip02_duelo_familiar.mp4",
+        "start": 37.0,
+        "duration": 0.8,
+        "source_in": 1.5,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip06_climax_ruedo.mp4",
+        "start": 37.8,
+        "duration": 7.2,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_freeze_relampago.png",
+        "start": 45.0,
+        "duration": 2.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "Titulo_Cierre_Transparente_Sobre_Ruedo",
+        "start": 45.0,
+        "duration": 2.0,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      }
+    ],
+    "V3": [
+      {
+        "name": "vineta_cinematica_vertical_720.png",
+        "start": 0.0,
+        "duration": 45.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "vineta_cinematica_vertical_720.png",
+        "start": 45.0,
+        "duration": 2.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A1": [
+      {
+        "name": "trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "duration": 5.3,
+        "source_in": 0.55,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip02_duelo_familiar.mp4",
+        "start": 5.3,
+        "duration": 6.8,
+        "source_in": 0.65,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip03_quimica_valeria.mp4",
+        "start": 12.1,
+        "duration": 6.9,
+        "source_in": 0.55,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip04_comedia_fonda.mp4",
+        "start": 19.0,
+        "duration": 6.9,
+        "source_in": 0.5,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip05_desafio_plaza.mp4",
+        "start": 25.9,
+        "duration": 9.5,
+        "source_in": 0.45,
+        "clip_type": "media"
+      },
+      {
+        "name": "trailer_clip06_climax_ruedo.mp4",
+        "start": 37.8,
+        "duration": 7.2,
+        "source_in": 0.8,
+        "clip_type": "media"
+      }
+    ],
+    "A2": [
+      {
+        "name": "chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "start": 0.0,
+        "duration": 7.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "start": 7.5,
+        "duration": 7.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "start": 15.0,
+        "duration": 4.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Cumbia_Cultural_Bailable.mp3",
+        "start": 19.0,
+        "duration": 6.9,
+        "source_in": 12.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Ambient_Documentary_Pad.mp3",
+        "start": 25.9,
+        "duration": 9.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "fiesta_comparsa_carnavalesca.wav",
+        "start": 35.4,
+        "duration": 9.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "fiesta_comparsa_carnavalesca.wav",
+        "start": 45.0,
+        "duration": 2.0,
+        "source_in": 9.6,
+        "clip_type": "media"
+      }
+    ],
+    "A3": [
+      {
+        "name": "impact_punch.wav",
+        "start": 0.0,
+        "duration": 0.5333333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "impact_bass_hit.wav",
+        "start": 2.433333333333333,
+        "duration": 1.4,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "whoosh_heavy.wav",
+        "start": 5.033333333333333,
+        "duration": 0.6666666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "whoosh_cinematic.wav",
+        "start": 11.733333333333333,
+        "duration": 0.8666666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "record_scratch_freeze_frame.wav",
+        "start": 18.633333333333333,
+        "duration": 0.6666666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "camera_shutter.wav",
+        "start": 19.4,
+        "duration": 0.3333333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "pop_bubble.wav",
+        "start": 21.6,
+        "duration": 0.13333333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "impact_punch.wav",
+        "start": 24.1,
+        "duration": 0.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "impact_bass_hit.wav",
+        "start": 25.8,
+        "duration": 1.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "riser_tension_3s.wav",
+        "start": 32.4,
+        "duration": 3.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "whoosh_fast.wav",
+        "start": 35.4,
+        "duration": 0.4,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "whoosh_fast.wav",
+        "start": 36.2,
+        "duration": 0.4,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "whoosh_heavy.wav",
+        "start": 37.0,
+        "duration": 0.6333333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "impact_bass_hit.wav",
+        "start": 37.8,
+        "duration": 1.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "impact_bass_hit.wav",
+        "start": 45.0,
+        "duration": 1.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A4": [
+      {
+        "name": "wakawaqra_llamada_corta.wav",
+        "start": 5.3,
+        "duration": 2.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "cascabeles_espuelas_qorilazo.wav",
+        "start": 12.1,
+        "duration": 1.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "tinya_bombo_andino_tradicional.wav",
+        "start": 25.833333333333332,
+        "duration": 6.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "tinya_bombo_andino_tradicional.wav",
+        "start": 31.833333333333332,
+        "duration": 3.566666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "wakawaqra_remate_takanakuy.wav",
+        "start": 42.2,
+        "duration": 4.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": true,
+  "markers_count": 8,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/trailer/trailer_subs_v03.srt",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 1272,
+      "sha256": "1F1F788C14DB9CDFB75557C52463FC3A88F5104095D9AF5CBDF03396DCE24246"
+    },
+    {
+      "path": "01_fuentes/graficos/trailer_freeze_relampago.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2182547,
+      "sha256": "BDFC79094589678466261ECBFBBC2907A7BFFA2DDCAA36338A155772D599BEF6"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip01_gancho_venta.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 8940379,
+      "sha256": "3B8F693784E862B40B75E8139DC70FB711347A8423F04EE88B511977274E9409"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip02_duelo_familiar.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11791542,
+      "sha256": "3303DF7014431FFF84B21EFB4EE1998098668E02E628A3E70EBE15DB2050225F"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip03_quimica_valeria.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11583776,
+      "sha256": "627E5F8F2CFAD55B9BF9A6DF260B79EB774D7691547B1DD3841639DA003B6D7F"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip04_comedia_fonda.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11825045,
+      "sha256": "D1C254CEDDAC2B35F31EC62CF39D9AFFC5AC507BEB7AF1A51777532940BABA2D"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip05_desafio_plaza.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 15454252,
+      "sha256": "80395976176727ABB62049AC67B50DC222C82E11079A634AAFE982222CE4DEAE"
+    },
+    {
+      "path": "01_fuentes/video/trailer/trailer_clip06_climax_ruedo.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 13058390,
+      "sha256": "82C3AE5360F65F03B8350CDC3C580945140CBBB36F95678567A7CA55A9E0A3A8"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/01_musica/Ambient_Documentary_Pad.mp3",
+      "origin": "shared",
+      "license": "Royalty-Free",
+      "size_bytes": 1441196,
+      "sha256": "A5312E57A9FE7C88A19B0815AEB5AEB3B4E80E1647CA32085314BC27C3A487F9"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/01_musica/Cumbia_Cultural_Bailable.mp3",
+      "origin": "shared",
+      "license": "Royalty-Free",
+      "size_bytes": 6610944,
+      "sha256": "766054C5C606A90FB01976D4A049CC75EBE62036DAFC3775D0EB952EE9CA0EC2"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/camera_shutter.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 61484,
+      "sha256": "E7460D556F945F93A812DE524EC5F5123A6ABCA66110460178D952E0ABB2B3B1"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/cascabeles_espuelas_qorilazo.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 768044,
+      "sha256": "FF0AA26D26CD7175939A9991C6102FCF75B726E76A4F3C14252E5D8B75FCC45C"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/chillador_rasgueo_huaylia_chumbivilcana.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 1536044,
+      "sha256": "44CA717839BEA3A06495B006211EFAC241F5402D0862E270E2F0EAAF766C8EE9"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/fiesta_comparsa_carnavalesca.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 3709330,
+      "sha256": "E527FC91313DAF9B359ACC853E7FDD9FA2848D7D3D187C52D4E7C9960C1B3713"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 1152044,
+      "sha256": "FE6FDED983F8A7465DC33DC7AEC31CFEBEE76E63ECE646DEF36B9FEE92112AB8"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_llamada_corta.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 806478,
+      "sha256": "34A6F7C8089B50E9424C71953DA840E6C9FB9D44980CFBC706AC2B6E9024F978"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_remate_takanakuy.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 1248078,
+      "sha256": "F7B542A01E9AD3244621DBA69C7BCCE69E9361F26898585CB0181BEC4CC8A273"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/impact_bass_hit.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 288044,
+      "sha256": "7D5A80EF20155A79278DC7362A11B30AB6264B1BD75896ABCDD12EB701BF3EB7"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/impact_punch.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 115244,
+      "sha256": "B1BF8807A87A33C88262B2991BFAF785A8E2E68F1F5D5C1CE781F793DB2FE48A"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/memes_y_virales/record_scratch_freeze_frame.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 153644,
+      "sha256": "496111BE545F06A815A9F656811DA8565EB40DD2E117EA32DB75B3AB589E61DB"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/pop_bubble.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 26924,
+      "sha256": "87BD720AE4F67C2E5FA4E1096B232F4F6E8B8C97C21DF5CE63329A4C4163B3C2"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/riser_tension_3s.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 576044,
+      "sha256": "5AF7F81865386A98A283A7CCEAFC1610D96C8D85797BFD7D70CDAC36EEDDDA33"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/whoosh_cinematic.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 163244,
+      "sha256": "EF4D75C4C72AF33D50140D009DB884D805596F030CE54DEC40FD1A443567805D"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/whoosh_fast.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 76844,
+      "sha256": "71F05B50122E0ED26C8EB528B0F3AA835AC9E65371CD1ED43ED26171AAF0883C"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/02_efectos_sonido/whoosh_heavy.wav",
+      "origin": "shared",
+      "license": "CC0-1.0",
+      "size_bytes": 124844,
+      "sha256": "B64692E107295BA3CD31562ABEC08E107F21887154E8210030695B8AD9301B45"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+      "origin": "shared",
+      "license": "MIT",
+      "size_bytes": 26675,
+      "sha256": "93F15C42A8A092F59631459CDF57D6B7368B2E4A5FCE54BF37A5C4E20A1083AC"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

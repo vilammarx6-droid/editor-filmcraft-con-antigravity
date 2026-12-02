@@ -1,15 +1,15 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://editorvideo.local/esquema-edit-plan.schema.json",
-  "title": "edit-plan.json - Contrato de montaje determinista",
-  "description": "Contrato que consume HERRAMIENTAS/montar-proyecto.py. Las rutas de fuentes son relativas a 01_fuentes/ (source_root=project) o a RECURSOS_COMPARTIDOS/ (source_root=shared). El montador además valida existencia, duración, solapamientos, huecos y pistas.",
+  "title": "edit-plan.json - Contrato de montaje determinista v1.2.0",
+  "description": "Contrato que consume HERRAMIENTAS/montar-proyecto.py. Soporta clips multimedia/imagen con motion/audio (v1.0/1.1) además de Color Matte nativo, Gráficos Esenciales (shapes/texts), subtítulos C1 y marcadores (v1.2.0).",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "project", "sequence", "duration", "tracks"],
   "properties": {
     "schema_version": {
       "type": "string",
-      "enum": ["1.0.0", "1.1.0"]
+      "enum": ["1.0.0", "1.1.0", "1.2.0"]
     },
     "project": {
       "type": "string",
@@ -52,13 +52,18 @@
         "items": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["source", "start"],
+          "required": ["start"],
           "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["media", "color_matte", "essential_graphics"],
+              "default": "media"
+            },
             "source": {
               "type": "string",
               "minLength": 1,
               "pattern": "^(?![A-Za-z]:).+",
-              "description": "Ruta relativa; nunca absoluta."
+              "description": "Ruta relativa a 01_fuentes/ o RECURSOS_COMPARTIDOS/; nunca absoluta."
             },
             "source_root": {
               "type": "string",
@@ -69,17 +74,90 @@
               "type": "string",
               "description": "Obligatoria cuando source_root=shared."
             },
+            "name": { "type": "string" },
+            "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
             "start": { "type": "number", "minimum": 0 },
             "in": { "type": "number", "minimum": 0, "default": 0 },
             "out": { "type": "number", "exclusiveMinimum": 0 },
-            "label": { "type": "string" }
+            "duration": { "type": "number", "exclusiveMinimum": 0 },
+            "label": { "type": "string" },
+            "motion": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "position": {
+                  "type": "array",
+                  "items": { "type": "number" },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "scale": { "type": "number", "exclusiveMinimum": 0 },
+                "rotation": { "type": "number" },
+                "opacity": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            },
+            "gain_db": { "type": "number" },
+            "essential_sound": {
+              "type": "string",
+              "enum": ["dialogue", "music", "sfx", "ambience"]
+            },
+            "shapes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "texts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            }
           },
           "allOf": [
             {
-              "if": { "properties": { "source_root": { "const": "shared" } } },
+              "if": { "properties": { "source_root": { "const": "shared" } }, "required": ["source_root"] },
               "then": { "required": ["license"] }
+            },
+            {
+              "if": { "properties": { "type": { "const": "color_matte" } }, "required": ["type"] },
+              "then": { "required": ["color"] }
             }
           ]
+        }
+      }
+    },
+    "captions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?![A-Za-z]:).+"
+        },
+        "name": { "type": "string", "default": "C1" },
+        "language": { "type": "string", "default": "es" },
+        "style": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "markers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["seconds", "name"],
+        "properties": {
+          "seconds": { "type": "number", "minimum": 0 },
+          "name": { "type": "string", "minLength": 1 },
+          "comment": { "type": "string" },
+          "color": { "type": "string" }
         }
       }
     },

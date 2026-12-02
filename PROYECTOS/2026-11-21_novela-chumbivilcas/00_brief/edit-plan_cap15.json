@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 15 — Puja de Honor (Fórmula Viral v2: Cold-Open explosivo 0:00-0:02.75 + Título Gancho Superior nativo FilmCraft solo 3.1s para quienes ven en silencio + 0 SFX artificiales + 0 moraleja + Mixkit continuo + subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_15_Puja_de_Honor",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 70.25,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 0.0,
+        "in": 6.15,
+        "out": 8.9,
+        "motion": { "scale": 106.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip01_presion_mayoristas.mp4",
+        "start": 2.75,
+        "in": 0.45,
+        "out": 9.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip02_entrada_valeria.mp4",
+        "start": 11.95,
+        "in": 0.25,
+        "out": 11.35,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip03_autoriza_puja.mp4",
+        "start": 23.05,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip04_comedia_subasta.mp4",
+        "start": 32.25,
+        "in": 0.1,
+        "out": 11.95,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip05_triunfo_cuota.mp4",
+        "start": 44.1,
+        "in": 0.45,
+        "out": 9.55,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip06_contraataque_ramiro.mp4",
+        "start": 53.2,
+        "in": 0.8,
+        "out": 9.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 62.05,
+        "in": 0.75,
+        "out": 8.95,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 70.25,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_3s",
+        "start": 0.0,
+        "duration": 3.1,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 235],
+            "size": [920, 128],
+            "props": { "fill_color": "#100A0AE0" }
+          },
+          {
+            "shape": "rectangle",
+            "position": [540, 171],
+            "size": [920, 6],
+            "props": { "fill_color": "#FACC15" }
+          }
+        ],
+        "texts": [
+          {
+            "text": "SALVARON EL GANADO...",
+            "position": [540, 224],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FACC15", "align": "center" }
+          },
+          {
+            "text": "PERO SU PRIMO SACÓ UNA TRAMPA PEOR",
+            "position": [540, 274],
+            "size": 32,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 0.0,
+        "in": 6.15,
+        "out": 8.9,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip01_presion_mayoristas.mp4",
+        "start": 2.75,
+        "in": 0.45,
+        "out": 9.65,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip02_entrada_valeria.mp4",
+        "start": 11.95,
+        "in": 0.25,
+        "out": 11.35,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip03_autoriza_puja.mp4",
+        "start": 23.05,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip04_comedia_subasta.mp4",
+        "start": 32.25,
+        "in": 0.1,
+        "out": 11.95,
+        "gain_db": -1.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip05_triunfo_cuota.mp4",
+        "start": 44.1,
+        "in": 0.45,
+        "out": 9.55,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip06_contraataque_ramiro.mp4",
+        "start": 53.2,
+        "in": 0.8,
+        "out": 9.65,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 62.05,
+        "in": 0.75,
+        "out": 8.95,
+        "gain_db": 2.0
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 16.75,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 2.75,
+        "in": 16.0,
+        "out": 66.45,
+        "gain_db": -6.3
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 53.2,
+        "in": 20.0,
+        "out": 37.05,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_15/cap15_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "ColdOpenHook", "comment": "Gancho explosivo 0:00-0:02.75 + título superior 3.1s", "color": "#EF4444" },
+    { "seconds": 2.75, "name": "PresionRamiro", "comment": "Ramiro presiona con su reloj en el Campo Ferial", "color": "#F59E0B" },
+    { "seconds": 11.95, "name": "LlegaValeria", "comment": "Valeria entra con el comprador de Cusco", "color": "#22C55E" },
+    { "seconds": 23.05, "name": "AutorizaPuja", "comment": "Don Aurelio autoriza la puja directa", "color": "#38BDF8" },
+    { "seconds": 32.25, "name": "SubastaLucas", "comment": "Lucas dobla el precio con su celular rojo y vende el lote", "color": "#A855F7" },
+    { "seconds": 44.1, "name": "PrimerPlazo", "comment": "Mateo muestra el certificado y Don Aurelio agradece a Valeria", "color": "#10B981" },
+    { "seconds": 53.2, "name": "CartaNotarial", "comment": "Ramiro aplaude con cinismo y saca la carta notarial + Drama Mixkit", "color": "#F97316" },
+    { "seconds": 62.05, "name": "TrampaDoble", "comment": "En 30 días todo se duplica (corte seco cliffhanger)", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap15",
+    "version": 1
+  }
+}

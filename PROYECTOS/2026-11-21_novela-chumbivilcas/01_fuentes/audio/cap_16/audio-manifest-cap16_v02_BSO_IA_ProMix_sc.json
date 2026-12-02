@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "cap16_promix_raw.wav",
+  "output_file": "cap16_v02_BSO_IA_ProMix_sc.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\01_fuentes\\audio\\cap_16\\cap16_v02_BSO_IA_ProMix_sc.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 74.6,
+  "sample_format": "Int24",
+  "size_bytes": 21484904,
+  "sha256": "D8864D94785B9BBA1B9C9CA5A3A767B0CFCAC016441FF0D03816B302BB5218E2",
+  "peak_normalized": false
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "DeckCraft CLI 0.18.1",
+  "created_utc": "2026-11-18T00:31:40Z",
+  "input_file": null,
+  "output_file": "card_metales_cat3.png",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\card_metales_cat3.png",
+  "size_bytes": 48015,
+  "sha256": "602010F18F08D3DD61BDBC849C2D2A106E5C49EB9C403F80EDEECC30839B886A",
+  "width": 880,
+  "height": 240,
+  "has_alpha": true,
+  "transparent_requested": true
+}

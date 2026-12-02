@@ -1,0 +1,2031 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-11-20T03:07:41Z",
+  "project": "2026-11-18_glaciares-chumbivilcas",
+  "version": 3,
+  "plan_file": "00_brief/edit-plan.json",
+  "plan_sha256": "03AA96C45015B7CA0733713FCA93400194BCC77753AE499E1F40EF8C8C9330A6",
+  "timeline_file": "02_filmcraft/glaciares-chumbivilcas_v03.fcproj",
+  "timeline_sha256": "D2EEC7C635AF247650E867E8D0A4439B79D8746A1BDC160D6B7531A620E14F67",
+  "exported": true,
+  "raw_export": "03_exports/glaciares-chumbivilcas_v03_timeline.mp4",
+  "raw_export_sha256": "D4C88A91B185384EA29F808A606A84239C36FFB22834DC64F93A2AAB301902B5",
+  "master_file": "03_exports/glaciares-chumbivilcas_v03_master.mp4",
+  "master_sha256": "10CC2A1FD6C59AC39EEBC9247045654D336F0199234651111A38437F7FB4FC1B",
+  "duration_seconds": 1217.796,
+  "sequence": {
+    "name": "Principal_v03",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 1217.8
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 0.0,
+        "duration": 5.1,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 5.1,
+        "duration": 7.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_03_voz1_analisis.mp4",
+        "start": 12.7,
+        "duration": 7.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 19.933333333333334,
+        "duration": 5.3,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 25.233333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 30.733333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 36.233333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 41.733333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 47.233333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_08_voz2_cuestiona.mp4",
+        "start": 52.733333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 58.233333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 63.733333333333334,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 69.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_03_voz1_analisis.mp4",
+        "start": 74.73333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06_chumbi.png",
+        "start": 80.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_05_laguna_viva.mp4",
+        "start": 85.73333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 91.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_06_camiones_puna.mp4",
+        "start": 96.73333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 102.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_09_comunero_asamblea.mp4",
+        "start": 107.73333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 113.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_14_voz2_enfasis.mp4",
+        "start": 118.73333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 124.23333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_10_glaciologo_inaigem.mp4",
+        "start": 129.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 135.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_07_voz1_documento.mp4",
+        "start": 140.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 146.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_11_manantial_rocas.mp4",
+        "start": 151.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 157.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_13_voz1_escucha.mp4",
+        "start": 162.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 168.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_12_perforadora_mina.mp4",
+        "start": 173.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 179.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_17_voz1_grave.mp4",
+        "start": 184.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 190.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_15_asamblea_plaza.mp4",
+        "start": 195.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17_chumbi.png",
+        "start": 201.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_18_voz2_apuntes.mp4",
+        "start": 206.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 212.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_16_rio_canon.mp4",
+        "start": 217.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 223.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_19_tajo_minero.mp4",
+        "start": 228.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 234.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_20_alpacas_corriendo.mp4",
+        "start": 239.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 245.23333333333332,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_22_voz2_cierre.mp4",
+        "start": 250.73333333333332,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 256.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_23_apu_qorasma.mp4",
+        "start": 261.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 267.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_21_voz1_conclusiones.mp4",
+        "start": 272.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 278.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 283.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 289.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 294.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 300.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 305.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 311.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_05_laguna_viva.mp4",
+        "start": 316.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 322.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_06_camiones_puna.mp4",
+        "start": 327.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 333.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_09_comunero_asamblea.mp4",
+        "start": 338.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 344.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_10_glaciologo_inaigem.mp4",
+        "start": 349.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 355.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 360.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 366.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_11_manantial_rocas.mp4",
+        "start": 371.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 377.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_08_voz2_cuestiona.mp4",
+        "start": 382.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 388.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_12_perforadora_mina.mp4",
+        "start": 393.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 399.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_14_voz2_enfasis.mp4",
+        "start": 404.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06_chumbi.png",
+        "start": 410.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_15_asamblea_plaza.mp4",
+        "start": 415.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 421.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_16_rio_canon.mp4",
+        "start": 426.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 432.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_19_tajo_minero.mp4",
+        "start": 437.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 443.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_18_voz2_apuntes.mp4",
+        "start": 448.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 454.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_20_alpacas_corriendo.mp4",
+        "start": 459.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 465.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_03_voz1_analisis.mp4",
+        "start": 470.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 476.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_23_apu_qorasma.mp4",
+        "start": 481.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 487.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_07_voz1_documento.mp4",
+        "start": 492.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 498.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 503.73333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 509.23333333333335,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 514.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 520.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 525.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17_chumbi.png",
+        "start": 531.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_05_laguna_viva.mp4",
+        "start": 536.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 542.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_06_camiones_puna.mp4",
+        "start": 547.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 553.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_22_voz2_cierre.mp4",
+        "start": 558.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 564.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_09_comunero_asamblea.mp4",
+        "start": 569.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 575.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 580.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 586.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_10_glaciologo_inaigem.mp4",
+        "start": 591.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 597.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_08_voz2_cuestiona.mp4",
+        "start": 602.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 608.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_11_manantial_rocas.mp4",
+        "start": 613.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 619.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_13_voz1_escucha.mp4",
+        "start": 624.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 630.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_12_perforadora_mina.mp4",
+        "start": 635.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 641.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_15_asamblea_plaza.mp4",
+        "start": 646.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 652.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_16_rio_canon.mp4",
+        "start": 657.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 663.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_19_tajo_minero.mp4",
+        "start": 668.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 674.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_20_alpacas_corriendo.mp4",
+        "start": 679.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 685.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_23_apu_qorasma.mp4",
+        "start": 690.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 696.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 701.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 707.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 712.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 718.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 723.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 729.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_05_laguna_viva.mp4",
+        "start": 734.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06_chumbi.png",
+        "start": 740.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_06_camiones_puna.mp4",
+        "start": 745.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 751.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_17_voz1_grave.mp4",
+        "start": 756.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 762.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_09_comunero_asamblea.mp4",
+        "start": 767.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 773.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_10_glaciologo_inaigem.mp4",
+        "start": 778.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 784.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_11_manantial_rocas.mp4",
+        "start": 789.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 795.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_12_perforadora_mina.mp4",
+        "start": 800.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 806.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_15_asamblea_plaza.mp4",
+        "start": 811.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 817.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_14_voz2_enfasis.mp4",
+        "start": 822.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 828.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_16_rio_canon.mp4",
+        "start": 833.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 839.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_18_voz2_apuntes.mp4",
+        "start": 844.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 850.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_19_tajo_minero.mp4",
+        "start": 855.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17_chumbi.png",
+        "start": 861.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_22_voz2_cierre.mp4",
+        "start": 866.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 872.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_20_alpacas_corriendo.mp4",
+        "start": 877.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 883.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_21_voz1_conclusiones.mp4",
+        "start": 888.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 894.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_23_apu_qorasma.mp4",
+        "start": 899.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 905.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 910.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 916.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 921.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 927.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_03_voz1_analisis.mp4",
+        "start": 932.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 938.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 943.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 949.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_02_hook_excavadora.mp4",
+        "start": 954.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 960.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_05_laguna_viva.mp4",
+        "start": 965.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 971.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_08_voz2_cuestiona.mp4",
+        "start": 976.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 982.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_06_camiones_puna.mp4",
+        "start": 987.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 993.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_14_voz2_enfasis.mp4",
+        "start": 998.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 1004.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_09_comunero_asamblea.mp4",
+        "start": 1009.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 1015.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_18_voz2_apuntes.mp4",
+        "start": 1020.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 1026.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_10_glaciologo_inaigem.mp4",
+        "start": 1031.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 1037.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_11_manantial_rocas.mp4",
+        "start": 1042.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 1048.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_12_perforadora_mina.mp4",
+        "start": 1053.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 1059.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_07_voz1_documento.mp4",
+        "start": 1064.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06_chumbi.png",
+        "start": 1070.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_15_asamblea_plaza.mp4",
+        "start": 1075.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 1081.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_22_voz2_cierre.mp4",
+        "start": 1086.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 1092.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_16_rio_canon.mp4",
+        "start": 1097.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 1103.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_13_voz1_escucha.mp4",
+        "start": 1108.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 1114.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_19_tajo_minero.mp4",
+        "start": 1119.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 1125.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_17_voz1_grave.mp4",
+        "start": 1130.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 1136.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_20_alpacas_corriendo.mp4",
+        "start": 1141.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 1147.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_04_voz2_reaccion.mp4",
+        "start": 1152.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 1158.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_23_apu_qorasma.mp4",
+        "start": 1163.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 1169.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_21_voz1_conclusiones.mp4",
+        "start": 1174.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 1180.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 1185.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17_chumbi.png",
+        "start": 1191.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_03_voz1_analisis.mp4",
+        "start": 1196.7333333333333,
+        "duration": 5.5,
+        "source_in": 0.8,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 1202.2333333333333,
+        "duration": 5.5,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_01_hook_glaciar.mp4",
+        "start": 1207.7333333333333,
+        "duration": 2.2666666666666666,
+        "source_in": 0.6,
+        "clip_type": "media"
+      },
+      {
+        "name": "flow_24_cierre_amanecer.mp4",
+        "start": 1210.0,
+        "duration": 7.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "overlay_debate_v03.mov",
+        "start": 0.0,
+        "duration": 1217.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V3": [
+      {
+        "name": "logo_yawarmayu.png",
+        "start": 0.0,
+        "duration": 1217.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A1": [
+      {
+        "name": "debate_v03_48k.wav",
+        "start": 0.0,
+        "duration": 1217.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A2": [
+      {
+        "name": "musica_debate_v03_48k.wav",
+        "start": 0.0,
+        "duration": 1217.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": false,
+  "markers_count": 11,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/debate_v03_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 350725422,
+      "sha256": "1E69129EE53563AF8DF96A7CA3BAD6718A4107A50EDB3C7F15DAA2DA9D38FD60"
+    },
+    {
+      "path": "01_fuentes/audio/musica_debate_v03_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 350724294,
+      "sha256": "D63D8398996BD660933333D10B83444F07E990717AEDAC1403C6C90E18D0D31C"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_01.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2978819,
+      "sha256": "25B691D59579A3F37C66EFF60E482A78DB8D6192CF2A829578C8DC5C78F8531D"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_02.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3099606,
+      "sha256": "6D14451B146140B8C6294366B4194DAE462E82BE5DAB7A152B9A2AA9A99D5591"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_03.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2721057,
+      "sha256": "695FDB7D502274F7E1878773B37DC0DC13A61A23739FFE267478C506EB876ADB"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_04.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4114189,
+      "sha256": "A3CB3AF58E989EBFFC840EEA5B01650E6184374297CD369911E01428336B344F"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_05.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3420254,
+      "sha256": "2C8FA86DC1B797CB35358D31F0D752889A9D8D27C601F2C258810DE272A4F1B5"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_06_chumbi.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2947359,
+      "sha256": "10D7C671ADA80914DBAC64C2BEAB51BD67DF927EF61A9DE05692E36963A986F2"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_07.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2972311,
+      "sha256": "F9CBBEBB7EDEA5FA365700DD1B08250C13D324299523EBFFFF37FCEF149E6121"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_08.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2989256,
+      "sha256": "0ADD12B66F0F579087A2D270213ACCF2208446CB77D7271719C58D73A66118CF"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_09.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3469822,
+      "sha256": "4545F599C37F6775B3E555DE6101D606DC2E3276084987537FCFCA99017F0A84"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_10.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3201974,
+      "sha256": "C414FB783E58BAB5DF5FEFCA7F227A1F43433017CEE6C2D8F43A0917AC43315B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_11.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2580208,
+      "sha256": "8061B696B571FAABF43ECD01A09D2B008324EF11E6888B1BD54691875C4A650C"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_12.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2767381,
+      "sha256": "6406D8223472DF93D353977085B3831BBB11D9D57220E093CD4193AF5709BD18"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_13.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3012450,
+      "sha256": "26494EDDF96BE497BB20A55E02E07CB02890B41EFE721B9380F324E6FFBEC92A"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_14.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2008248,
+      "sha256": "98E0B2BDB34CF99A468AFE01DDAAD1966A06AB04D35086FF536AA064C27A86D0"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_15.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2884913,
+      "sha256": "56291EDCE1BBC89302803669469845937E2A29C68BCDCDF2A7B0430980EEF50B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_16.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2684836,
+      "sha256": "3A65C3FE45FAC63BEEBFC6C78DE5435C8AF2425C4D2A73B0B14E0894067E7BA6"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_17_chumbi.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2669174,
+      "sha256": "04FD9D9E9674217AD2D035F51728076BBD5CEDFEB4067CFFBBD9BFA8D1E9DB87"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_18.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2878277,
+      "sha256": "1A09FA9F6E367F74C062F087CD94DC4C28505D93B157CA217AB7ABFF7B8B619C"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_19.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2300860,
+      "sha256": "2692CE460E08F068109DDCC577E14026AF6416D0D6B080B0201964C76EC8CC2D"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_20.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2759058,
+      "sha256": "08D3D6E3410A1A3DA099A28DAE402369FEFB0D2FEF611E61500865164410FAEC"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_21.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3131665,
+      "sha256": "8799439838F1512BFA9C96EC6717942DBA7A4F98777736A8A3932A953E0FC1F4"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_22.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2881543,
+      "sha256": "28A32EEC98636E8CEE55A08340B1ADBA33580CDFDA3228E783653A28D110EF0B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_23.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2778426,
+      "sha256": "BF504AC7A275AC6C9C3B7D34341FE18AAB9281E1786D52A020BFD0231B2FA918"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_24.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2944893,
+      "sha256": "3E6A8F00F43FAEE85C1A54E684ACD3883DC734DDF64FE7E9002EC9B4EB7567CD"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_25.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3233517,
+      "sha256": "01A9C009D4B989E43D662675B2DD22163528D752F917C35BF87199C252736813"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_26.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2237952,
+      "sha256": "C505D77C6940F29CA3E44EEB90DF55F4135ED0E06CB67B2189D4949099D9BC60"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_27.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3106115,
+      "sha256": "C3D7E5E9C267ECD500C848C0E562B6775CB0C1A0D97A3D06FDA099C5C1959FDB"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_28.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2722900,
+      "sha256": "5D91197A2A94CF3065599652DBEC2A329E19DF6D69718090BCC95BB99EF52E3E"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_29.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3188665,
+      "sha256": "C4D56C18F50B330B6F28B1CB6327EC669E616754D2A71E13AEFBEFC50E4DDBA7"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_30.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2091952,
+      "sha256": "66CBF32E060D2D06EB169583E3FFE230FAA799581A41E1B4C6C34F4B1421FE6B"
+    },
+    {
+      "path": "01_fuentes/graficos/logo_yawarmayu.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 12360,
+      "sha256": "6DDCEE0E05A5881BEA3A15244EB236CEF9A783A2F97D1DE0C231619B08EBC538"
+    },
+    {
+      "path": "01_fuentes/graficos/overlay_debate_v03.mov",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3540532180,
+      "sha256": "057E59E33CAB54BDB9FE0B3E963BC83A92CF55F126713772F0875A4F764898A2"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_01_hook_glaciar.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11563540,
+      "sha256": "45D298BE8AA71F96E2F63A1E47DFA7C1C05BC36532F1E75DF63501C462201DBF"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_02_hook_excavadora.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 7127575,
+      "sha256": "569B2EC3BA76F7878E46840882E03BBD8A8974B5F65193DEF8A75B5D39851653"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_03_voz1_analisis.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3053903,
+      "sha256": "11AA8AD05522FDD7D13606053D2CEFD352F1C3D1C25DF28551CF001E2D6031FD"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_04_voz2_reaccion.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4824986,
+      "sha256": "3A245185C594856867238AFE722065276DBA1799F3546CF92FB76064B6291F81"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_05_laguna_viva.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 10234698,
+      "sha256": "95BEC849ED2FA7F9CD5F011A41E34BF23143F4F8DE81B9BCD25AD61BE37DC319"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_06_camiones_puna.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 9457452,
+      "sha256": "850D4F76636530A2FEA112835378E4BD8AD5DB225D218E028819E38F45F9F19F"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_07_voz1_documento.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4098256,
+      "sha256": "2DE766991DAE7C586835D9E95127E2B29CE9C17A8FF0A66CD85C591956F74465"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_08_voz2_cuestiona.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 5107064,
+      "sha256": "EE20D2B85AC00D8E0E8B4771F1CC3CA2BF12DDAED5F4349932AADCDCF95897A9"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_09_comunero_asamblea.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11537121,
+      "sha256": "E2CCD2FB8D8994BAD9C69DC0270E3788C68317505E481197C09A9B8E8E27F1C9"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_10_glaciologo_inaigem.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 7680191,
+      "sha256": "D3B12A6FA4C6E8F7B3657C08CF3051CAF8DCC63F7643607821711296D8747719"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_11_manantial_rocas.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 19185135,
+      "sha256": "89A6E397B0FC8CE556ED692854DEFB14E35D49E9D2A18057C4377CA6D9CA5EA9"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_12_perforadora_mina.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 10801689,
+      "sha256": "853E46CF95DC965C298BBA01FFBA72E693826E07CC2E57C1081BCC4E9C4465C7"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_13_voz1_escucha.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3441990,
+      "sha256": "9847976E01BC3EF7CB5B51205BF890AE931FB01E51C9A6E235E1B2DB5199B741"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_14_voz2_enfasis.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4893976,
+      "sha256": "16C49C545522CEFD05E2A628420FED0516E9B1B0EB0CC18E659D7A18AB6618F0"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_15_asamblea_plaza.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 11351323,
+      "sha256": "451279147EDFECC4B431841DEBDADFEE9337ED075ACD60C04E9044E2C3BBDD5A"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_16_rio_canon.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 18619366,
+      "sha256": "93C0057F19B0A5FFCE70282D67FA39083477C695B94E38B9120078E51A47D232"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_17_voz1_grave.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3016931,
+      "sha256": "D5CCFDA0E4E45637242D1BC021E218B704EB35421074F09F084F220186662F91"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_18_voz2_apuntes.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4855577,
+      "sha256": "C41CC684B433887DB41A16BA04582C1D076CCA3C7C8F55238F1E0293C35502E6"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_19_tajo_minero.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 8991357,
+      "sha256": "196022474A5BAC26F099540931BB4977B5B65802540CB11185011CD7D4082FB2"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_20_alpacas_corriendo.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 24585482,
+      "sha256": "E21E49D001E2306A76BCD1071AE8EF6956D3BAB18086DCB1732BA304F72BCAC2"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_21_voz1_conclusiones.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 5638028,
+      "sha256": "D7DD380C9FB999E5E90C483DE115F5650A4C83FA4AA36DAFDD1CFCFED2333CA6"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_22_voz2_cierre.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4614730,
+      "sha256": "77FA66E4FE9F57BB899ED398E21F80F4FBBF23D453CDDEEEC5C0331200B6139C"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_23_apu_qorasma.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 9362773,
+      "sha256": "5ED0068EC8ED6A594C9287F2F993B66842851B67F84F45C345B1A56D5B211EC3"
+    },
+    {
+      "path": "01_fuentes/video_flow/flow_24_cierre_amanecer.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4310673,
+      "sha256": "7D10D5AF5F17EE0958253BE24AFE399BA4F55E937DD953B1EC21E1E85D0266C6"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

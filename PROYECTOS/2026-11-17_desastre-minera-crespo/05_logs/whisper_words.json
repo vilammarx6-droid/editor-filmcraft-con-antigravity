@@ -1,0 +1,8426 @@
+{
+  "language": "es",
+  "duration": 427.8973125,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.42,
+      "text": "Imagínense despertar y encontrar su río cubierto del lodo tóxico. Fíjense en estas palabras.",
+      "words": [
+        {
+          "word": " Imagínense",
+          "start": 0.0,
+          "end": 0.7,
+          "prob": 0.757
+        },
+        {
+          "word": " despertar",
+          "start": 0.7,
+          "end": 1.22,
+          "prob": 0.947
+        },
+        {
+          "word": " y",
+          "start": 1.22,
+          "end": 1.36,
+          "prob": 0.992
+        },
+        {
+          "word": " encontrar",
+          "start": 1.36,
+          "end": 1.7,
+          "prob": 0.998
+        },
+        {
+          "word": " su",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.992
+        },
+        {
+          "word": " río",
+          "start": 1.92,
+          "end": 2.22,
+          "prob": 0.972
+        },
+        {
+          "word": " cubierto",
+          "start": 2.22,
+          "end": 3.16,
+          "prob": 0.973
+        },
+        {
+          "word": " del",
+          "start": 3.16,
+          "end": 3.38,
+          "prob": 0.935
+        },
+        {
+          "word": " lodo",
+          "start": 3.38,
+          "end": 3.6,
+          "prob": 0.643
+        },
+        {
+          "word": " tóxico.",
+          "start": 3.6,
+          "end": 3.96,
+          "prob": 0.858
+        },
+        {
+          "word": " Fíjense",
+          "start": 4.58,
+          "end": 4.82,
+          "prob": 0.985
+        },
+        {
+          "word": " en",
+          "start": 4.82,
+          "end": 4.92,
+          "prob": 0.988
+        },
+        {
+          "word": " estas",
+          "start": 4.92,
+          "end": 5.08,
+          "prob": 0.989
+        },
+        {
+          "word": " palabras.",
+          "start": 5.08,
+          "end": 5.42,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.98,
+      "end": 9.68,
+      "text": "La poza de cianuro de la empresa minera crezpo había colapsado en la madrugada,",
+      "words": [
+        {
+          "word": " La",
+          "start": 5.98,
+          "end": 6.06,
+          "prob": 0.98
+        },
+        {
+          "word": " poza",
+          "start": 6.06,
+          "end": 6.36,
+          "prob": 0.699
+        },
+        {
+          "word": " de",
+          "start": 6.36,
+          "end": 6.48,
+          "prob": 0.731
+        },
+        {
+          "word": " cianuro",
+          "start": 6.48,
+          "end": 6.78,
+          "prob": 0.695
+        },
+        {
+          "word": " de",
+          "start": 6.78,
+          "end": 6.96,
+          "prob": 0.909
+        },
+        {
+          "word": " la",
+          "start": 6.96,
+          "end": 7.02,
+          "prob": 0.994
+        },
+        {
+          "word": " empresa",
+          "start": 7.02,
+          "end": 7.28,
+          "prob": 0.982
+        },
+        {
+          "word": " minera",
+          "start": 7.28,
+          "end": 7.64,
+          "prob": 0.871
+        },
+        {
+          "word": " crezpo",
+          "start": 7.64,
+          "end": 8.04,
+          "prob": 0.724
+        },
+        {
+          "word": " había",
+          "start": 8.04,
+          "end": 8.48,
+          "prob": 0.864
+        },
+        {
+          "word": " colapsado",
+          "start": 8.48,
+          "end": 9.02,
+          "prob": 0.898
+        },
+        {
+          "word": " en",
+          "start": 9.02,
+          "end": 9.12,
+          "prob": 0.996
+        },
+        {
+          "word": " la",
+          "start": 9.12,
+          "end": 9.18,
+          "prob": 0.995
+        },
+        {
+          "word": " madrugada,",
+          "start": 9.18,
+          "end": 9.68,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.14,
+      "end": 14.6,
+      "text": "causando la muerte de truchas, ranas y otras especies, así como de ovejas y alpacas.",
+      "words": [
+        {
+          "word": " causando",
+          "start": 10.14,
+          "end": 10.48,
+          "prob": 0.959
+        },
+        {
+          "word": " la",
+          "start": 10.48,
+          "end": 10.58,
+          "prob": 0.976
+        },
+        {
+          "word": " muerte",
+          "start": 10.58,
+          "end": 10.76,
+          "prob": 0.993
+        },
+        {
+          "word": " de",
+          "start": 10.76,
+          "end": 11.0,
+          "prob": 0.999
+        },
+        {
+          "word": " truchas,",
+          "start": 11.0,
+          "end": 11.44,
+          "prob": 0.969
+        },
+        {
+          "word": " ranas",
+          "start": 11.84,
+          "end": 12.1,
+          "prob": 0.852
+        },
+        {
+          "word": " y",
+          "start": 12.1,
+          "end": 12.42,
+          "prob": 0.945
+        },
+        {
+          "word": " otras",
+          "start": 12.42,
+          "end": 12.64,
+          "prob": 0.996
+        },
+        {
+          "word": " especies,",
+          "start": 12.64,
+          "end": 13.1,
+          "prob": 0.978
+        },
+        {
+          "word": " así",
+          "start": 13.46,
+          "end": 13.6,
+          "prob": 0.927
+        },
+        {
+          "word": " como",
+          "start": 13.6,
+          "end": 13.76,
+          "prob": 0.998
+        },
+        {
+          "word": " de",
+          "start": 13.76,
+          "end": 13.92,
+          "prob": 0.979
+        },
+        {
+          "word": " ovejas",
+          "start": 13.92,
+          "end": 14.18,
+          "prob": 0.921
+        },
+        {
+          "word": " y",
+          "start": 14.18,
+          "end": 14.32,
+          "prob": 0.992
+        },
+        {
+          "word": " alpacas.",
+          "start": 14.32,
+          "end": 14.6,
+          "prob": 0.928
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.22,
+      "end": 17.04,
+      "text": "Que fuerte, ¿no? Esto no es un cuento.",
+      "words": [
+        {
+          "word": " Que",
+          "start": 15.22,
+          "end": 15.32,
+          "prob": 0.29
+        },
+        {
+          "word": " fuerte,",
+          "start": 15.32,
+          "end": 15.54,
+          "prob": 0.961
+        },
+        {
+          "word": " ¿no?",
+          "start": 15.68,
+          "end": 15.72,
+          "prob": 0.886
+        },
+        {
+          "word": " Esto",
+          "start": 16.26,
+          "end": 16.5,
+          "prob": 0.891
+        },
+        {
+          "word": " no",
+          "start": 16.5,
+          "end": 16.6,
+          "prob": 0.989
+        },
+        {
+          "word": " es",
+          "start": 16.6,
+          "end": 16.7,
+          "prob": 0.998
+        },
+        {
+          "word": " un",
+          "start": 16.7,
+          "end": 16.78,
+          "prob": 0.994
+        },
+        {
+          "word": " cuento.",
+          "start": 16.78,
+          "end": 17.04,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 17.46,
+      "end": 23.56,
+      "text": "Es un testimonio real de febrero de 2025, un amanecer literal, donde el ecosistema de río yura cancha",
+      "words": [
+        {
+          "word": " Es",
+          "start": 17.46,
+          "end": 17.58,
+          "prob": 0.979
+        },
+        {
+          "word": " un",
+          "start": 17.58,
+          "end": 17.68,
+          "prob": 0.997
+        },
+        {
+          "word": " testimonio",
+          "start": 17.68,
+          "end": 18.16,
+          "prob": 0.988
+        },
+        {
+          "word": " real",
+          "start": 18.16,
+          "end": 18.42,
+          "prob": 0.984
+        },
+        {
+          "word": " de",
+          "start": 18.42,
+          "end": 18.62,
+          "prob": 0.988
+        },
+        {
+          "word": " febrero",
+          "start": 18.62,
+          "end": 18.92,
+          "prob": 0.97
+        },
+        {
+          "word": " de",
+          "start": 18.92,
+          "end": 19.06,
+          "prob": 0.993
+        },
+        {
+          "word": " 2025,",
+          "start": 19.06,
+          "end": 19.66,
+          "prob": 0.87
+        },
+        {
+          "word": " un",
+          "start": 20.34,
+          "end": 20.48,
+          "prob": 0.295
+        },
+        {
+          "word": " amanecer",
+          "start": 20.48,
+          "end": 20.9,
+          "prob": 0.912
+        },
+        {
+          "word": " literal,",
+          "start": 20.9,
+          "end": 21.48,
+          "prob": 0.942
+        },
+        {
+          "word": " donde",
+          "start": 21.8,
+          "end": 22.0,
+          "prob": 0.994
+        },
+        {
+          "word": " el",
+          "start": 22.0,
+          "end": 22.14,
+          "prob": 0.651
+        },
+        {
+          "word": " ecosistema",
+          "start": 22.14,
+          "end": 22.54,
+          "prob": 0.996
+        },
+        {
+          "word": " de",
+          "start": 22.54,
+          "end": 22.68,
+          "prob": 0.907
+        },
+        {
+          "word": " río",
+          "start": 22.68,
+          "end": 22.9,
+          "prob": 0.911
+        },
+        {
+          "word": " yura",
+          "start": 22.9,
+          "end": 23.18,
+          "prob": 0.617
+        },
+        {
+          "word": " cancha",
+          "start": 23.18,
+          "end": 23.56,
+          "prob": 0.918
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 23.56,
+      "end": 25.14,
+      "text": "amaneció envenenado.",
+      "words": [
+        {
+          "word": " amaneció",
+          "start": 23.56,
+          "end": 24.38,
+          "prob": 0.959
+        },
+        {
+          "word": " envenenado.",
+          "start": 24.38,
+          "end": 25.14,
+          "prob": 0.852
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 25.86,
+      "end": 29.1,
+      "text": "No estamos hablando solo de un, entre comillas, accidente e industrial.",
+      "words": [
+        {
+          "word": " No",
+          "start": 25.86,
+          "end": 26.14,
+          "prob": 0.301
+        },
+        {
+          "word": " estamos",
+          "start": 26.14,
+          "end": 26.34,
+          "prob": 0.978
+        },
+        {
+          "word": " hablando",
+          "start": 26.34,
+          "end": 26.58,
+          "prob": 0.995
+        },
+        {
+          "word": " solo",
+          "start": 26.58,
+          "end": 26.84,
+          "prob": 0.6
+        },
+        {
+          "word": " de",
+          "start": 26.84,
+          "end": 27.02,
+          "prob": 0.943
+        },
+        {
+          "word": " un,",
+          "start": 27.02,
+          "end": 27.28,
+          "prob": 0.731
+        },
+        {
+          "word": " entre",
+          "start": 27.46,
+          "end": 27.74,
+          "prob": 0.979
+        },
+        {
+          "word": " comillas,",
+          "start": 27.74,
+          "end": 28.08,
+          "prob": 0.928
+        },
+        {
+          "word": " accidente",
+          "start": 28.28,
+          "end": 28.68,
+          "prob": 0.923
+        },
+        {
+          "word": " e",
+          "start": 28.68,
+          "end": 28.74,
+          "prob": 0.633
+        },
+        {
+          "word": " industrial.",
+          "start": 28.74,
+          "end": 29.1,
+          "prob": 0.552
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 29.6,
+      "end": 32.98,
+      "text": "Estamos hablando de familias enteras perdiendo de la noche a la mañana su sustento,",
+      "words": [
+        {
+          "word": " Estamos",
+          "start": 29.6,
+          "end": 29.82,
+          "prob": 0.976
+        },
+        {
+          "word": " hablando",
+          "start": 29.82,
+          "end": 30.08,
+          "prob": 0.997
+        },
+        {
+          "word": " de",
+          "start": 30.08,
+          "end": 30.22,
+          "prob": 0.999
+        },
+        {
+          "word": " familias",
+          "start": 30.22,
+          "end": 30.62,
+          "prob": 0.976
+        },
+        {
+          "word": " enteras",
+          "start": 30.62,
+          "end": 31.0,
+          "prob": 0.888
+        },
+        {
+          "word": " perdiendo",
+          "start": 31.0,
+          "end": 31.36,
+          "prob": 0.855
+        },
+        {
+          "word": " de",
+          "start": 31.36,
+          "end": 31.54,
+          "prob": 0.96
+        },
+        {
+          "word": " la",
+          "start": 31.54,
+          "end": 31.66,
+          "prob": 0.995
+        },
+        {
+          "word": " noche",
+          "start": 31.66,
+          "end": 31.88,
+          "prob": 0.907
+        },
+        {
+          "word": " a",
+          "start": 31.88,
+          "end": 32.02,
+          "prob": 0.937
+        },
+        {
+          "word": " la",
+          "start": 32.02,
+          "end": 32.02,
+          "prob": 0.986
+        },
+        {
+          "word": " mañana",
+          "start": 32.02,
+          "end": 32.26,
+          "prob": 0.994
+        },
+        {
+          "word": " su",
+          "start": 32.26,
+          "end": 32.54,
+          "prob": 0.744
+        },
+        {
+          "word": " sustento,",
+          "start": 32.54,
+          "end": 32.98,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 33.44,
+      "end": 37.78,
+      "text": "una herida gravísima para la comunidad. Exponiendo el desastre de minera crezpo.",
+      "words": [
+        {
+          "word": " una",
+          "start": 33.44,
+          "end": 33.6,
+          "prob": 0.9
+        },
+        {
+          "word": " herida",
+          "start": 33.6,
+          "end": 33.8,
+          "prob": 0.988
+        },
+        {
+          "word": " gravísima",
+          "start": 33.8,
+          "end": 34.32,
+          "prob": 0.875
+        },
+        {
+          "word": " para",
+          "start": 34.32,
+          "end": 34.5,
+          "prob": 0.994
+        },
+        {
+          "word": " la",
+          "start": 34.5,
+          "end": 34.6,
+          "prob": 0.998
+        },
+        {
+          "word": " comunidad.",
+          "start": 34.6,
+          "end": 34.98,
+          "prob": 0.987
+        },
+        {
+          "word": " Exponiendo",
+          "start": 35.9,
+          "end": 36.38,
+          "prob": 0.962
+        },
+        {
+          "word": " el",
+          "start": 36.38,
+          "end": 36.54,
+          "prob": 0.994
+        },
+        {
+          "word": " desastre",
+          "start": 36.54,
+          "end": 36.88,
+          "prob": 0.971
+        },
+        {
+          "word": " de",
+          "start": 36.88,
+          "end": 37.08,
+          "prob": 0.995
+        },
+        {
+          "word": " minera",
+          "start": 37.08,
+          "end": 37.4,
+          "prob": 0.82
+        },
+        {
+          "word": " crezpo.",
+          "start": 37.4,
+          "end": 37.78,
+          "prob": 0.75
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 38.7,
+      "end": 43.26,
+      "text": "Bienvenidos a una nueva explicación. Hoy vamos a transformar toda esta tragedia viseral en",
+      "words": [
+        {
+          "word": " Bienvenidos",
+          "start": 38.7,
+          "end": 39.22,
+          "prob": 0.953
+        },
+        {
+          "word": " a",
+          "start": 39.22,
+          "end": 39.4,
+          "prob": 0.998
+        },
+        {
+          "word": " una",
+          "start": 39.4,
+          "end": 39.52,
+          "prob": 0.985
+        },
+        {
+          "word": " nueva",
+          "start": 39.52,
+          "end": 39.68,
+          "prob": 0.966
+        },
+        {
+          "word": " explicación.",
+          "start": 39.68,
+          "end": 40.18,
+          "prob": 0.99
+        },
+        {
+          "word": " Hoy",
+          "start": 40.8,
+          "end": 40.9,
+          "prob": 0.978
+        },
+        {
+          "word": " vamos",
+          "start": 40.9,
+          "end": 41.06,
+          "prob": 0.995
+        },
+        {
+          "word": " a",
+          "start": 41.06,
+          "end": 41.14,
+          "prob": 0.996
+        },
+        {
+          "word": " transformar",
+          "start": 41.14,
+          "end": 41.62,
+          "prob": 0.993
+        },
+        {
+          "word": " toda",
+          "start": 41.62,
+          "end": 41.84,
+          "prob": 0.98
+        },
+        {
+          "word": " esta",
+          "start": 41.84,
+          "end": 42.08,
+          "prob": 0.986
+        },
+        {
+          "word": " tragedia",
+          "start": 42.08,
+          "end": 42.54,
+          "prob": 0.954
+        },
+        {
+          "word": " viseral",
+          "start": 42.54,
+          "end": 42.94,
+          "prob": 0.605
+        },
+        {
+          "word": " en",
+          "start": 42.94,
+          "end": 43.26,
+          "prob": 0.947
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 43.26,
+      "end": 48.7,
+      "text": "hechos puros y duros. Nos vamos a basar 100% en expedientes fiscales, reportes y evidencia",
+      "words": [
+        {
+          "word": " hechos",
+          "start": 43.26,
+          "end": 43.46,
+          "prob": 0.93
+        },
+        {
+          "word": " puros",
+          "start": 43.46,
+          "end": 43.96,
+          "prob": 0.958
+        },
+        {
+          "word": " y",
+          "start": 43.96,
+          "end": 44.1,
+          "prob": 0.987
+        },
+        {
+          "word": " duros.",
+          "start": 44.1,
+          "end": 44.44,
+          "prob": 0.946
+        },
+        {
+          "word": " Nos",
+          "start": 44.9,
+          "end": 45.0,
+          "prob": 0.976
+        },
+        {
+          "word": " vamos",
+          "start": 45.0,
+          "end": 45.14,
+          "prob": 0.986
+        },
+        {
+          "word": " a",
+          "start": 45.14,
+          "end": 45.26,
+          "prob": 0.999
+        },
+        {
+          "word": " basar",
+          "start": 45.26,
+          "end": 45.46,
+          "prob": 0.762
+        },
+        {
+          "word": " 100",
+          "start": 45.46,
+          "end": 45.72,
+          "prob": 0.967
+        },
+        {
+          "word": "%",
+          "start": 45.72,
+          "end": 46.28,
+          "prob": 0.794
+        },
+        {
+          "word": " en",
+          "start": 46.28,
+          "end": 46.38,
+          "prob": 0.976
+        },
+        {
+          "word": " expedientes",
+          "start": 46.38,
+          "end": 46.74,
+          "prob": 0.872
+        },
+        {
+          "word": " fiscales,",
+          "start": 46.74,
+          "end": 47.22,
+          "prob": 0.897
+        },
+        {
+          "word": " reportes",
+          "start": 47.64,
+          "end": 48.18,
+          "prob": 0.954
+        },
+        {
+          "word": " y",
+          "start": 48.18,
+          "end": 48.36,
+          "prob": 0.963
+        },
+        {
+          "word": " evidencia",
+          "start": 48.36,
+          "end": 48.7,
+          "prob": 0.928
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 48.7,
+      "end": 53.82,
+      "text": "documental para entender qué pasó realmente. Quien estaba cargo y lo más importante en este caso,",
+      "words": [
+        {
+          "word": " documental",
+          "start": 48.7,
+          "end": 49.28,
+          "prob": 0.985
+        },
+        {
+          "word": " para",
+          "start": 49.28,
+          "end": 49.68,
+          "prob": 0.945
+        },
+        {
+          "word": " entender",
+          "start": 49.68,
+          "end": 50.0,
+          "prob": 0.997
+        },
+        {
+          "word": " qué",
+          "start": 50.0,
+          "end": 50.26,
+          "prob": 0.782
+        },
+        {
+          "word": " pasó",
+          "start": 50.26,
+          "end": 50.5,
+          "prob": 0.881
+        },
+        {
+          "word": " realmente.",
+          "start": 50.5,
+          "end": 50.86,
+          "prob": 0.993
+        },
+        {
+          "word": " Quien",
+          "start": 51.42,
+          "end": 51.62,
+          "prob": 0.725
+        },
+        {
+          "word": " estaba",
+          "start": 51.62,
+          "end": 51.82,
+          "prob": 0.697
+        },
+        {
+          "word": " cargo",
+          "start": 51.82,
+          "end": 52.18,
+          "prob": 0.36
+        },
+        {
+          "word": " y",
+          "start": 52.18,
+          "end": 52.74,
+          "prob": 0.6
+        },
+        {
+          "word": " lo",
+          "start": 52.74,
+          "end": 52.84,
+          "prob": 0.992
+        },
+        {
+          "word": " más",
+          "start": 52.84,
+          "end": 52.98,
+          "prob": 0.982
+        },
+        {
+          "word": " importante",
+          "start": 52.98,
+          "end": 53.26,
+          "prob": 0.973
+        },
+        {
+          "word": " en",
+          "start": 53.26,
+          "end": 53.4,
+          "prob": 0.966
+        },
+        {
+          "word": " este",
+          "start": 53.4,
+          "end": 53.56,
+          "prob": 0.994
+        },
+        {
+          "word": " caso,",
+          "start": 53.56,
+          "end": 53.82,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 53.82,
+      "end": 58.12,
+      "text": "cómo el estado peruano falló rotundamente en su deber de prevenir este desastre.",
+      "words": [
+        {
+          "word": " cómo",
+          "start": 53.82,
+          "end": 54.42,
+          "prob": 0.092
+        },
+        {
+          "word": " el",
+          "start": 54.42,
+          "end": 54.62,
+          "prob": 0.969
+        },
+        {
+          "word": " estado",
+          "start": 54.62,
+          "end": 54.82,
+          "prob": 0.832
+        },
+        {
+          "word": " peruano",
+          "start": 54.82,
+          "end": 55.16,
+          "prob": 0.855
+        },
+        {
+          "word": " falló",
+          "start": 55.16,
+          "end": 55.56,
+          "prob": 0.894
+        },
+        {
+          "word": " rotundamente",
+          "start": 55.56,
+          "end": 56.38,
+          "prob": 0.986
+        },
+        {
+          "word": " en",
+          "start": 56.38,
+          "end": 56.76,
+          "prob": 0.986
+        },
+        {
+          "word": " su",
+          "start": 56.76,
+          "end": 56.9,
+          "prob": 0.99
+        },
+        {
+          "word": " deber",
+          "start": 56.9,
+          "end": 57.06,
+          "prob": 0.943
+        },
+        {
+          "word": " de",
+          "start": 57.06,
+          "end": 57.24,
+          "prob": 0.998
+        },
+        {
+          "word": " prevenir",
+          "start": 57.24,
+          "end": 57.5,
+          "prob": 0.964
+        },
+        {
+          "word": " este",
+          "start": 57.5,
+          "end": 57.74,
+          "prob": 0.975
+        },
+        {
+          "word": " desastre.",
+          "start": 57.74,
+          "end": 58.12,
+          "prob": 0.98
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 59.1,
+      "end": 61.62,
+      "text": "Sección 1. Sianuro y muerte ecológica.",
+      "words": [
+        {
+          "word": " Sección",
+          "start": 59.1,
+          "end": 59.4,
+          "prob": 0.563
+        },
+        {
+          "word": " 1.",
+          "start": 59.4,
+          "end": 59.72,
+          "prob": 0.825
+        },
+        {
+          "word": " Sianuro",
+          "start": 60.16,
+          "end": 60.52,
+          "prob": 0.753
+        },
+        {
+          "word": " y",
+          "start": 60.52,
+          "end": 60.84,
+          "prob": 0.869
+        },
+        {
+          "word": " muerte",
+          "start": 60.84,
+          "end": 61.1,
+          "prob": 0.251
+        },
+        {
+          "word": " ecológica.",
+          "start": 61.1,
+          "end": 61.62,
+          "prob": 0.901
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 62.48,
+      "end": 66.56,
+      "text": "Para entender el tamaño de esta negligencia, tenemos que ver el impacto físico. Y ojo,",
+      "words": [
+        {
+          "word": " Para",
+          "start": 62.48,
+          "end": 62.58,
+          "prob": 0.956
+        },
+        {
+          "word": " entender",
+          "start": 62.58,
+          "end": 62.9,
+          "prob": 0.998
+        },
+        {
+          "word": " el",
+          "start": 62.9,
+          "end": 63.08,
+          "prob": 0.998
+        },
+        {
+          "word": " tamaño",
+          "start": 63.08,
+          "end": 63.44,
+          "prob": 0.999
+        },
+        {
+          "word": " de",
+          "start": 63.44,
+          "end": 63.54,
+          "prob": 0.997
+        },
+        {
+          "word": " esta",
+          "start": 63.54,
+          "end": 63.68,
+          "prob": 0.996
+        },
+        {
+          "word": " negligencia,",
+          "start": 63.68,
+          "end": 64.26,
+          "prob": 0.841
+        },
+        {
+          "word": " tenemos",
+          "start": 64.54,
+          "end": 64.7,
+          "prob": 0.993
+        },
+        {
+          "word": " que",
+          "start": 64.7,
+          "end": 64.88,
+          "prob": 0.999
+        },
+        {
+          "word": " ver",
+          "start": 64.88,
+          "end": 64.98,
+          "prob": 0.994
+        },
+        {
+          "word": " el",
+          "start": 64.98,
+          "end": 65.1,
+          "prob": 0.998
+        },
+        {
+          "word": " impacto",
+          "start": 65.1,
+          "end": 65.36,
+          "prob": 0.985
+        },
+        {
+          "word": " físico.",
+          "start": 65.36,
+          "end": 65.84,
+          "prob": 0.99
+        },
+        {
+          "word": " Y",
+          "start": 66.24,
+          "end": 66.36,
+          "prob": 0.912
+        },
+        {
+          "word": " ojo,",
+          "start": 66.36,
+          "end": 66.56,
+          "prob": 0.744
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 66.76,
+      "end": 70.66,
+      "text": "no son rumores. Lo que vemos aquí es un documento oficial de la fiscalía.",
+      "words": [
+        {
+          "word": " no",
+          "start": 66.76,
+          "end": 66.92,
+          "prob": 0.996
+        },
+        {
+          "word": " son",
+          "start": 66.92,
+          "end": 67.16,
+          "prob": 0.995
+        },
+        {
+          "word": " rumores.",
+          "start": 67.16,
+          "end": 67.48,
+          "prob": 0.986
+        },
+        {
+          "word": " Lo",
+          "start": 68.1,
+          "end": 68.22,
+          "prob": 0.987
+        },
+        {
+          "word": " que",
+          "start": 68.22,
+          "end": 68.32,
+          "prob": 0.999
+        },
+        {
+          "word": " vemos",
+          "start": 68.32,
+          "end": 68.48,
+          "prob": 0.994
+        },
+        {
+          "word": " aquí",
+          "start": 68.48,
+          "end": 68.72,
+          "prob": 0.991
+        },
+        {
+          "word": " es",
+          "start": 68.72,
+          "end": 68.94,
+          "prob": 0.916
+        },
+        {
+          "word": " un",
+          "start": 68.94,
+          "end": 69.04,
+          "prob": 0.997
+        },
+        {
+          "word": " documento",
+          "start": 69.04,
+          "end": 69.52,
+          "prob": 0.996
+        },
+        {
+          "word": " oficial",
+          "start": 69.52,
+          "end": 69.92,
+          "prob": 0.993
+        },
+        {
+          "word": " de",
+          "start": 69.92,
+          "end": 70.12,
+          "prob": 0.999
+        },
+        {
+          "word": " la",
+          "start": 70.12,
+          "end": 70.22,
+          "prob": 0.989
+        },
+        {
+          "word": " fiscalía.",
+          "start": 70.22,
+          "end": 70.66,
+          "prob": 0.689
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 71.38,
+      "end": 75.58,
+      "text": "Los mismos fiscales registraron en papel, como un hecho absolutamente verificado,",
+      "words": [
+        {
+          "word": " Los",
+          "start": 71.38,
+          "end": 71.52,
+          "prob": 0.996
+        },
+        {
+          "word": " mismos",
+          "start": 71.52,
+          "end": 71.88,
+          "prob": 0.994
+        },
+        {
+          "word": " fiscales",
+          "start": 71.88,
+          "end": 72.38,
+          "prob": 0.955
+        },
+        {
+          "word": " registraron",
+          "start": 72.38,
+          "end": 72.86,
+          "prob": 0.916
+        },
+        {
+          "word": " en",
+          "start": 72.86,
+          "end": 73.02,
+          "prob": 0.996
+        },
+        {
+          "word": " papel,",
+          "start": 73.02,
+          "end": 73.28,
+          "prob": 0.996
+        },
+        {
+          "word": " como",
+          "start": 73.52,
+          "end": 73.66,
+          "prob": 0.996
+        },
+        {
+          "word": " un",
+          "start": 73.66,
+          "end": 73.8,
+          "prob": 0.978
+        },
+        {
+          "word": " hecho",
+          "start": 73.8,
+          "end": 73.94,
+          "prob": 0.996
+        },
+        {
+          "word": " absolutamente",
+          "start": 73.94,
+          "end": 74.64,
+          "prob": 0.991
+        },
+        {
+          "word": " verificado,",
+          "start": 74.64,
+          "end": 75.58,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 75.9,
+      "end": 80.86,
+      "text": "que la posa de sianuración colapsó. El documento dice clarito, que el lodo tóxico llegó a los",
+      "words": [
+        {
+          "word": " que",
+          "start": 75.9,
+          "end": 76.06,
+          "prob": 0.989
+        },
+        {
+          "word": " la",
+          "start": 76.06,
+          "end": 76.14,
+          "prob": 0.981
+        },
+        {
+          "word": " posa",
+          "start": 76.14,
+          "end": 76.4,
+          "prob": 0.54
+        },
+        {
+          "word": " de",
+          "start": 76.4,
+          "end": 76.48,
+          "prob": 0.923
+        },
+        {
+          "word": " sianuración",
+          "start": 76.48,
+          "end": 76.98,
+          "prob": 0.767
+        },
+        {
+          "word": " colapsó.",
+          "start": 76.98,
+          "end": 77.56,
+          "prob": 0.734
+        },
+        {
+          "word": " El",
+          "start": 78.08,
+          "end": 78.34,
+          "prob": 0.987
+        },
+        {
+          "word": " documento",
+          "start": 78.34,
+          "end": 78.7,
+          "prob": 0.999
+        },
+        {
+          "word": " dice",
+          "start": 78.7,
+          "end": 78.82,
+          "prob": 0.976
+        },
+        {
+          "word": " clarito,",
+          "start": 78.82,
+          "end": 79.32,
+          "prob": 0.885
+        },
+        {
+          "word": " que",
+          "start": 79.6,
+          "end": 79.68,
+          "prob": 0.988
+        },
+        {
+          "word": " el",
+          "start": 79.68,
+          "end": 79.84,
+          "prob": 0.985
+        },
+        {
+          "word": " lodo",
+          "start": 79.84,
+          "end": 79.94,
+          "prob": 0.657
+        },
+        {
+          "word": " tóxico",
+          "start": 79.94,
+          "end": 80.3,
+          "prob": 0.897
+        },
+        {
+          "word": " llegó",
+          "start": 80.3,
+          "end": 80.56,
+          "prob": 0.979
+        },
+        {
+          "word": " a",
+          "start": 80.56,
+          "end": 80.72,
+          "prob": 0.995
+        },
+        {
+          "word": " los",
+          "start": 80.72,
+          "end": 80.98,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 80.98,
+      "end": 84.82,
+      "text": "fluentes de agua y se pultó por completo los pastos naturales bajo esa masa de barro.",
+      "words": [
+        {
+          "word": " fluentes",
+          "start": 80.98,
+          "end": 81.22,
+          "prob": 0.193
+        },
+        {
+          "word": " de",
+          "start": 81.22,
+          "end": 81.32,
+          "prob": 0.996
+        },
+        {
+          "word": " agua",
+          "start": 81.32,
+          "end": 81.52,
+          "prob": 0.999
+        },
+        {
+          "word": " y",
+          "start": 81.52,
+          "end": 81.78,
+          "prob": 0.913
+        },
+        {
+          "word": " se",
+          "start": 81.78,
+          "end": 81.9,
+          "prob": 0.995
+        },
+        {
+          "word": " pultó",
+          "start": 81.9,
+          "end": 82.24,
+          "prob": 0.722
+        },
+        {
+          "word": " por",
+          "start": 82.24,
+          "end": 82.4,
+          "prob": 0.996
+        },
+        {
+          "word": " completo",
+          "start": 82.4,
+          "end": 82.8,
+          "prob": 0.998
+        },
+        {
+          "word": " los",
+          "start": 82.8,
+          "end": 83.06,
+          "prob": 0.977
+        },
+        {
+          "word": " pastos",
+          "start": 83.06,
+          "end": 83.26,
+          "prob": 0.896
+        },
+        {
+          "word": " naturales",
+          "start": 83.26,
+          "end": 83.74,
+          "prob": 0.96
+        },
+        {
+          "word": " bajo",
+          "start": 83.74,
+          "end": 83.96,
+          "prob": 0.969
+        },
+        {
+          "word": " esa",
+          "start": 83.96,
+          "end": 84.16,
+          "prob": 0.982
+        },
+        {
+          "word": " masa",
+          "start": 84.16,
+          "end": 84.36,
+          "prob": 0.9
+        },
+        {
+          "word": " de",
+          "start": 84.36,
+          "end": 84.56,
+          "prob": 0.988
+        },
+        {
+          "word": " barro.",
+          "start": 84.56,
+          "end": 84.82,
+          "prob": 0.889
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 85.46,
+      "end": 90.04,
+      "text": "Y fíjense en el saldo ecológico de todo esto porque es de terror. O sea, un desplazamiento",
+      "words": [
+        {
+          "word": " Y",
+          "start": 85.46,
+          "end": 85.68,
+          "prob": 0.064
+        },
+        {
+          "word": " fíjense",
+          "start": 85.68,
+          "end": 86.06,
+          "prob": 0.971
+        },
+        {
+          "word": " en",
+          "start": 86.06,
+          "end": 86.26,
+          "prob": 0.995
+        },
+        {
+          "word": " el",
+          "start": 86.26,
+          "end": 86.42,
+          "prob": 0.998
+        },
+        {
+          "word": " saldo",
+          "start": 86.42,
+          "end": 86.74,
+          "prob": 0.881
+        },
+        {
+          "word": " ecológico",
+          "start": 86.74,
+          "end": 87.18,
+          "prob": 0.91
+        },
+        {
+          "word": " de",
+          "start": 87.18,
+          "end": 87.32,
+          "prob": 0.988
+        },
+        {
+          "word": " todo",
+          "start": 87.32,
+          "end": 87.48,
+          "prob": 0.994
+        },
+        {
+          "word": " esto",
+          "start": 87.48,
+          "end": 87.8,
+          "prob": 0.992
+        },
+        {
+          "word": " porque",
+          "start": 87.8,
+          "end": 88.02,
+          "prob": 0.683
+        },
+        {
+          "word": " es",
+          "start": 88.02,
+          "end": 88.28,
+          "prob": 0.994
+        },
+        {
+          "word": " de",
+          "start": 88.28,
+          "end": 88.4,
+          "prob": 0.576
+        },
+        {
+          "word": " terror.",
+          "start": 88.4,
+          "end": 88.68,
+          "prob": 0.969
+        },
+        {
+          "word": " O",
+          "start": 89.18,
+          "end": 89.26,
+          "prob": 0.949
+        },
+        {
+          "word": " sea,",
+          "start": 89.26,
+          "end": 89.32,
+          "prob": 0.959
+        },
+        {
+          "word": " un",
+          "start": 89.44,
+          "end": 89.54,
+          "prob": 0.997
+        },
+        {
+          "word": " desplazamiento",
+          "start": 89.54,
+          "end": 90.04,
+          "prob": 0.955
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 90.04,
+      "end": 94.56,
+      "text": "masivo del lodo con sianuro directo al río, todo el pasto natural que comían los animales",
+      "words": [
+        {
+          "word": " masivo",
+          "start": 90.04,
+          "end": 90.5,
+          "prob": 0.956
+        },
+        {
+          "word": " del",
+          "start": 90.5,
+          "end": 90.74,
+          "prob": 0.478
+        },
+        {
+          "word": " lodo",
+          "start": 90.74,
+          "end": 91.06,
+          "prob": 0.641
+        },
+        {
+          "word": " con",
+          "start": 91.06,
+          "end": 91.3,
+          "prob": 0.874
+        },
+        {
+          "word": " sianuro",
+          "start": 91.3,
+          "end": 91.64,
+          "prob": 0.489
+        },
+        {
+          "word": " directo",
+          "start": 91.64,
+          "end": 92.3,
+          "prob": 0.855
+        },
+        {
+          "word": " al",
+          "start": 92.3,
+          "end": 92.46,
+          "prob": 0.995
+        },
+        {
+          "word": " río,",
+          "start": 92.46,
+          "end": 92.62,
+          "prob": 0.942
+        },
+        {
+          "word": " todo",
+          "start": 93.04,
+          "end": 93.12,
+          "prob": 0.994
+        },
+        {
+          "word": " el",
+          "start": 93.12,
+          "end": 93.26,
+          "prob": 0.995
+        },
+        {
+          "word": " pasto",
+          "start": 93.26,
+          "end": 93.5,
+          "prob": 0.846
+        },
+        {
+          "word": " natural",
+          "start": 93.5,
+          "end": 93.78,
+          "prob": 0.98
+        },
+        {
+          "word": " que",
+          "start": 93.78,
+          "end": 93.92,
+          "prob": 0.989
+        },
+        {
+          "word": " comían",
+          "start": 93.92,
+          "end": 94.14,
+          "prob": 0.908
+        },
+        {
+          "word": " los",
+          "start": 94.14,
+          "end": 94.24,
+          "prob": 0.994
+        },
+        {
+          "word": " animales",
+          "start": 94.24,
+          "end": 94.56,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 94.56,
+      "end": 99.46,
+      "text": "quedó completamente enterrado bajo este barro tóxico, la vida acuática local como truchas",
+      "words": [
+        {
+          "word": " quedó",
+          "start": 94.56,
+          "end": 94.9,
+          "prob": 0.979
+        },
+        {
+          "word": " completamente",
+          "start": 94.9,
+          "end": 95.38,
+          "prob": 0.989
+        },
+        {
+          "word": " enterrado",
+          "start": 95.38,
+          "end": 96.0,
+          "prob": 0.985
+        },
+        {
+          "word": " bajo",
+          "start": 96.0,
+          "end": 96.24,
+          "prob": 0.996
+        },
+        {
+          "word": " este",
+          "start": 96.24,
+          "end": 96.52,
+          "prob": 0.983
+        },
+        {
+          "word": " barro",
+          "start": 96.52,
+          "end": 96.84,
+          "prob": 0.987
+        },
+        {
+          "word": " tóxico,",
+          "start": 96.84,
+          "end": 97.24,
+          "prob": 0.853
+        },
+        {
+          "word": " la",
+          "start": 97.78,
+          "end": 97.86,
+          "prob": 0.996
+        },
+        {
+          "word": " vida",
+          "start": 97.86,
+          "end": 98.04,
+          "prob": 0.994
+        },
+        {
+          "word": " acuática",
+          "start": 98.04,
+          "end": 98.42,
+          "prob": 0.846
+        },
+        {
+          "word": " local",
+          "start": 98.42,
+          "end": 98.78,
+          "prob": 0.951
+        },
+        {
+          "word": " como",
+          "start": 98.78,
+          "end": 99.08,
+          "prob": 0.761
+        },
+        {
+          "word": " truchas",
+          "start": 99.08,
+          "end": 99.46,
+          "prob": 0.86
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 99.46,
+      "end": 103.84,
+      "text": "y ranas simplemente erradicada, o bejas y alpacas envenenadas. Y ni hablar de los",
+      "words": [
+        {
+          "word": " y",
+          "start": 99.46,
+          "end": 99.58,
+          "prob": 0.941
+        },
+        {
+          "word": " ranas",
+          "start": 99.58,
+          "end": 99.82,
+          "prob": 0.837
+        },
+        {
+          "word": " simplemente",
+          "start": 99.82,
+          "end": 100.3,
+          "prob": 0.765
+        },
+        {
+          "word": " erradicada,",
+          "start": 100.3,
+          "end": 101.1,
+          "prob": 0.971
+        },
+        {
+          "word": " o",
+          "start": 101.5,
+          "end": 101.58,
+          "prob": 0.906
+        },
+        {
+          "word": " bejas",
+          "start": 101.58,
+          "end": 101.82,
+          "prob": 0.756
+        },
+        {
+          "word": " y",
+          "start": 101.82,
+          "end": 101.98,
+          "prob": 0.983
+        },
+        {
+          "word": " alpacas",
+          "start": 101.98,
+          "end": 102.3,
+          "prob": 0.936
+        },
+        {
+          "word": " envenenadas.",
+          "start": 102.3,
+          "end": 102.88,
+          "prob": 0.828
+        },
+        {
+          "word": " Y",
+          "start": 103.18,
+          "end": 103.26,
+          "prob": 0.286
+        },
+        {
+          "word": " ni",
+          "start": 103.26,
+          "end": 103.32,
+          "prob": 0.973
+        },
+        {
+          "word": " hablar",
+          "start": 103.32,
+          "end": 103.48,
+          "prob": 0.995
+        },
+        {
+          "word": " de",
+          "start": 103.48,
+          "end": 103.62,
+          "prob": 0.997
+        },
+        {
+          "word": " los",
+          "start": 103.62,
+          "end": 103.84,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 103.84,
+      "end": 108.36,
+      "text": "bofedales que son estos sumedales súper sensibles en lo alto de los andes alterados por completo.",
+      "words": [
+        {
+          "word": " bofedales",
+          "start": 103.84,
+          "end": 104.26,
+          "prob": 0.781
+        },
+        {
+          "word": " que",
+          "start": 104.26,
+          "end": 104.5,
+          "prob": 0.663
+        },
+        {
+          "word": " son",
+          "start": 104.5,
+          "end": 104.66,
+          "prob": 0.998
+        },
+        {
+          "word": " estos",
+          "start": 104.66,
+          "end": 104.9,
+          "prob": 0.9
+        },
+        {
+          "word": " sumedales",
+          "start": 104.9,
+          "end": 105.3,
+          "prob": 0.885
+        },
+        {
+          "word": " súper",
+          "start": 105.3,
+          "end": 105.62,
+          "prob": 0.382
+        },
+        {
+          "word": " sensibles",
+          "start": 105.62,
+          "end": 106.1,
+          "prob": 0.956
+        },
+        {
+          "word": " en",
+          "start": 106.1,
+          "end": 106.32,
+          "prob": 0.967
+        },
+        {
+          "word": " lo",
+          "start": 106.32,
+          "end": 106.44,
+          "prob": 0.977
+        },
+        {
+          "word": " alto",
+          "start": 106.44,
+          "end": 106.6,
+          "prob": 0.99
+        },
+        {
+          "word": " de",
+          "start": 106.6,
+          "end": 106.72,
+          "prob": 0.998
+        },
+        {
+          "word": " los",
+          "start": 106.72,
+          "end": 106.84,
+          "prob": 0.99
+        },
+        {
+          "word": " andes",
+          "start": 106.84,
+          "end": 107.1,
+          "prob": 0.796
+        },
+        {
+          "word": " alterados",
+          "start": 107.1,
+          "end": 107.86,
+          "prob": 0.943
+        },
+        {
+          "word": " por",
+          "start": 107.86,
+          "end": 108.04,
+          "prob": 0.997
+        },
+        {
+          "word": " completo.",
+          "start": 108.04,
+          "end": 108.36,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 108.36,
+      "end": 111.88,
+      "text": "Estamos hablando de un costo incalculable para la vida y el sustento de la zona.",
+      "words": [
+        {
+          "word": " Estamos",
+          "start": 108.36,
+          "end": 108.94,
+          "prob": 0.162
+        },
+        {
+          "word": " hablando",
+          "start": 108.94,
+          "end": 109.16,
+          "prob": 0.998
+        },
+        {
+          "word": " de",
+          "start": 109.16,
+          "end": 109.3,
+          "prob": 0.996
+        },
+        {
+          "word": " un",
+          "start": 109.3,
+          "end": 109.38,
+          "prob": 0.992
+        },
+        {
+          "word": " costo",
+          "start": 109.38,
+          "end": 109.62,
+          "prob": 0.984
+        },
+        {
+          "word": " incalculable",
+          "start": 109.62,
+          "end": 110.34,
+          "prob": 0.966
+        },
+        {
+          "word": " para",
+          "start": 110.34,
+          "end": 110.54,
+          "prob": 0.997
+        },
+        {
+          "word": " la",
+          "start": 110.54,
+          "end": 110.64,
+          "prob": 0.997
+        },
+        {
+          "word": " vida",
+          "start": 110.64,
+          "end": 110.84,
+          "prob": 0.998
+        },
+        {
+          "word": " y",
+          "start": 110.84,
+          "end": 111.02,
+          "prob": 0.982
+        },
+        {
+          "word": " el",
+          "start": 111.02,
+          "end": 111.1,
+          "prob": 0.987
+        },
+        {
+          "word": " sustento",
+          "start": 111.1,
+          "end": 111.38,
+          "prob": 0.961
+        },
+        {
+          "word": " de",
+          "start": 111.38,
+          "end": 111.58,
+          "prob": 0.991
+        },
+        {
+          "word": " la",
+          "start": 111.58,
+          "end": 111.68,
+          "prob": 0.984
+        },
+        {
+          "word": " zona.",
+          "start": 111.68,
+          "end": 111.88,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 112.8,
+      "end": 118.4,
+      "text": "Sección 2. Los responsables. Minera crezpo. Pero a ver, detrás de cada máquina y cada",
+      "words": [
+        {
+          "word": " Sección",
+          "start": 112.8,
+          "end": 113.08,
+          "prob": 0.554
+        },
+        {
+          "word": " 2.",
+          "start": 113.08,
+          "end": 113.36,
+          "prob": 0.796
+        },
+        {
+          "word": " Los",
+          "start": 113.66,
+          "end": 113.74,
+          "prob": 0.976
+        },
+        {
+          "word": " responsables.",
+          "start": 113.74,
+          "end": 114.32,
+          "prob": 0.983
+        },
+        {
+          "word": " Minera",
+          "start": 114.66,
+          "end": 114.94,
+          "prob": 0.91
+        },
+        {
+          "word": " crezpo.",
+          "start": 114.94,
+          "end": 115.3,
+          "prob": 0.798
+        },
+        {
+          "word": " Pero",
+          "start": 115.98,
+          "end": 116.34,
+          "prob": 0.965
+        },
+        {
+          "word": " a",
+          "start": 116.34,
+          "end": 116.44,
+          "prob": 0.828
+        },
+        {
+          "word": " ver,",
+          "start": 116.44,
+          "end": 116.5,
+          "prob": 0.997
+        },
+        {
+          "word": " detrás",
+          "start": 116.86,
+          "end": 117.08,
+          "prob": 0.987
+        },
+        {
+          "word": " de",
+          "start": 117.08,
+          "end": 117.2,
+          "prob": 0.998
+        },
+        {
+          "word": " cada",
+          "start": 117.2,
+          "end": 117.44,
+          "prob": 0.991
+        },
+        {
+          "word": " máquina",
+          "start": 117.44,
+          "end": 117.8,
+          "prob": 0.994
+        },
+        {
+          "word": " y",
+          "start": 117.8,
+          "end": 118.14,
+          "prob": 0.939
+        },
+        {
+          "word": " cada",
+          "start": 118.14,
+          "end": 118.4,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 118.4,
+      "end": 123.08,
+      "text": "posa mal hecha, hay personas tomando decisiones, ¿verdad? Las corporaciones no son fantasmas",
+      "words": [
+        {
+          "word": " posa",
+          "start": 118.4,
+          "end": 118.72,
+          "prob": 0.652
+        },
+        {
+          "word": " mal",
+          "start": 118.72,
+          "end": 118.86,
+          "prob": 0.506
+        },
+        {
+          "word": " hecha,",
+          "start": 118.86,
+          "end": 119.1,
+          "prob": 0.588
+        },
+        {
+          "word": " hay",
+          "start": 119.44,
+          "end": 119.52,
+          "prob": 0.981
+        },
+        {
+          "word": " personas",
+          "start": 119.52,
+          "end": 119.8,
+          "prob": 0.999
+        },
+        {
+          "word": " tomando",
+          "start": 119.8,
+          "end": 120.14,
+          "prob": 0.99
+        },
+        {
+          "word": " decisiones,",
+          "start": 120.14,
+          "end": 120.68,
+          "prob": 0.996
+        },
+        {
+          "word": " ¿verdad?",
+          "start": 120.82,
+          "end": 121.0,
+          "prob": 0.83
+        },
+        {
+          "word": " Las",
+          "start": 121.56,
+          "end": 121.68,
+          "prob": 0.957
+        },
+        {
+          "word": " corporaciones",
+          "start": 121.68,
+          "end": 122.14,
+          "prob": 0.986
+        },
+        {
+          "word": " no",
+          "start": 122.14,
+          "end": 122.42,
+          "prob": 0.963
+        },
+        {
+          "word": " son",
+          "start": 122.42,
+          "end": 122.58,
+          "prob": 0.998
+        },
+        {
+          "word": " fantasmas",
+          "start": 122.58,
+          "end": 123.08,
+          "prob": 0.95
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 123.08,
+      "end": 128.22,
+      "text": "en rostro. Y aquí está la prueba. Este es el sello oficial del estado iniciando formalmente",
+      "words": [
+        {
+          "word": " en",
+          "start": 123.08,
+          "end": 123.26,
+          "prob": 0.976
+        },
+        {
+          "word": " rostro.",
+          "start": 123.26,
+          "end": 123.56,
+          "prob": 0.95
+        },
+        {
+          "word": " Y",
+          "start": 123.94,
+          "end": 124.12,
+          "prob": 0.957
+        },
+        {
+          "word": " aquí",
+          "start": 124.12,
+          "end": 124.32,
+          "prob": 0.974
+        },
+        {
+          "word": " está",
+          "start": 124.32,
+          "end": 124.52,
+          "prob": 0.927
+        },
+        {
+          "word": " la",
+          "start": 124.52,
+          "end": 124.64,
+          "prob": 0.997
+        },
+        {
+          "word": " prueba.",
+          "start": 124.64,
+          "end": 124.84,
+          "prob": 0.997
+        },
+        {
+          "word": " Este",
+          "start": 125.36,
+          "end": 125.58,
+          "prob": 0.599
+        },
+        {
+          "word": " es",
+          "start": 125.58,
+          "end": 125.66,
+          "prob": 0.996
+        },
+        {
+          "word": " el",
+          "start": 125.66,
+          "end": 125.8,
+          "prob": 0.998
+        },
+        {
+          "word": " sello",
+          "start": 125.8,
+          "end": 126.02,
+          "prob": 0.558
+        },
+        {
+          "word": " oficial",
+          "start": 126.02,
+          "end": 126.48,
+          "prob": 0.984
+        },
+        {
+          "word": " del",
+          "start": 126.48,
+          "end": 126.7,
+          "prob": 0.992
+        },
+        {
+          "word": " estado",
+          "start": 126.7,
+          "end": 127.02,
+          "prob": 0.552
+        },
+        {
+          "word": " iniciando",
+          "start": 127.02,
+          "end": 127.6,
+          "prob": 0.741
+        },
+        {
+          "word": " formalmente",
+          "start": 127.6,
+          "end": 128.22,
+          "prob": 0.949
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 128.22,
+      "end": 132.72,
+      "text": "una investigación penal. La fiscalía especializada no acusó a una empresa abstracta, sino a los",
+      "words": [
+        {
+          "word": " una",
+          "start": 128.22,
+          "end": 128.4,
+          "prob": 0.986
+        },
+        {
+          "word": " investigación",
+          "start": 128.4,
+          "end": 128.78,
+          "prob": 0.96
+        },
+        {
+          "word": " penal.",
+          "start": 128.78,
+          "end": 129.14,
+          "prob": 0.962
+        },
+        {
+          "word": " La",
+          "start": 129.6,
+          "end": 129.78,
+          "prob": 0.998
+        },
+        {
+          "word": " fiscalía",
+          "start": 129.78,
+          "end": 130.08,
+          "prob": 0.676
+        },
+        {
+          "word": " especializada",
+          "start": 130.08,
+          "end": 130.54,
+          "prob": 0.992
+        },
+        {
+          "word": " no",
+          "start": 130.54,
+          "end": 130.72,
+          "prob": 0.998
+        },
+        {
+          "word": " acusó",
+          "start": 130.72,
+          "end": 131.02,
+          "prob": 0.918
+        },
+        {
+          "word": " a",
+          "start": 131.02,
+          "end": 131.12,
+          "prob": 0.99
+        },
+        {
+          "word": " una",
+          "start": 131.12,
+          "end": 131.26,
+          "prob": 0.985
+        },
+        {
+          "word": " empresa",
+          "start": 131.26,
+          "end": 131.54,
+          "prob": 0.998
+        },
+        {
+          "word": " abstracta,",
+          "start": 131.54,
+          "end": 132.1,
+          "prob": 0.978
+        },
+        {
+          "word": " sino",
+          "start": 132.46,
+          "end": 132.54,
+          "prob": 0.985
+        },
+        {
+          "word": " a",
+          "start": 132.54,
+          "end": 132.62,
+          "prob": 0.99
+        },
+        {
+          "word": " los",
+          "start": 132.62,
+          "end": 132.72,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 132.72,
+      "end": 138.36,
+      "text": "representantes específicos por el delito de contaminación ambiental. Entonces, ¿quiénes",
+      "words": [
+        {
+          "word": " representantes",
+          "start": 132.72,
+          "end": 133.44,
+          "prob": 0.886
+        },
+        {
+          "word": " específicos",
+          "start": 133.44,
+          "end": 134.4,
+          "prob": 0.99
+        },
+        {
+          "word": " por",
+          "start": 134.4,
+          "end": 134.72,
+          "prob": 0.985
+        },
+        {
+          "word": " el",
+          "start": 134.72,
+          "end": 134.86,
+          "prob": 0.992
+        },
+        {
+          "word": " delito",
+          "start": 134.86,
+          "end": 135.12,
+          "prob": 0.957
+        },
+        {
+          "word": " de",
+          "start": 135.12,
+          "end": 135.28,
+          "prob": 0.97
+        },
+        {
+          "word": " contaminación",
+          "start": 135.28,
+          "end": 136.04,
+          "prob": 0.895
+        },
+        {
+          "word": " ambiental.",
+          "start": 136.04,
+          "end": 136.56,
+          "prob": 0.995
+        },
+        {
+          "word": " Entonces,",
+          "start": 137.34,
+          "end": 137.82,
+          "prob": 0.792
+        },
+        {
+          "word": " ¿quiénes",
+          "start": 138.06,
+          "end": 138.36,
+          "prob": 0.744
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 138.36,
+      "end": 143.06,
+      "text": "tenían exactamente el deber de evitar esto? Según la fiscalía, Edgardo Daniel Orderique",
+      "words": [
+        {
+          "word": " tenían",
+          "start": 138.36,
+          "end": 138.58,
+          "prob": 0.981
+        },
+        {
+          "word": " exactamente",
+          "start": 138.58,
+          "end": 139.1,
+          "prob": 0.86
+        },
+        {
+          "word": " el",
+          "start": 139.1,
+          "end": 139.38,
+          "prob": 0.996
+        },
+        {
+          "word": " deber",
+          "start": 139.38,
+          "end": 139.5,
+          "prob": 0.689
+        },
+        {
+          "word": " de",
+          "start": 139.5,
+          "end": 139.7,
+          "prob": 0.995
+        },
+        {
+          "word": " evitar",
+          "start": 139.7,
+          "end": 139.88,
+          "prob": 0.995
+        },
+        {
+          "word": " esto?",
+          "start": 139.88,
+          "end": 140.2,
+          "prob": 0.987
+        },
+        {
+          "word": " Según",
+          "start": 140.76,
+          "end": 140.94,
+          "prob": 0.981
+        },
+        {
+          "word": " la",
+          "start": 140.94,
+          "end": 141.04,
+          "prob": 0.955
+        },
+        {
+          "word": " fiscalía,",
+          "start": 141.04,
+          "end": 141.48,
+          "prob": 0.705
+        },
+        {
+          "word": " Edgardo",
+          "start": 141.76,
+          "end": 142.22,
+          "prob": 0.635
+        },
+        {
+          "word": " Daniel",
+          "start": 142.22,
+          "end": 142.48,
+          "prob": 0.718
+        },
+        {
+          "word": " Orderique",
+          "start": 142.48,
+          "end": 143.06,
+          "prob": 0.61
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 143.06,
+      "end": 148.36,
+      "text": "Luperdi, quien asumió como gerente general el 13 de mayo de 2024. Y Luis Alberto Espinosa",
+      "words": [
+        {
+          "word": " Luperdi,",
+          "start": 143.06,
+          "end": 143.62,
+          "prob": 0.557
+        },
+        {
+          "word": " quien",
+          "start": 143.84,
+          "end": 144.08,
+          "prob": 0.992
+        },
+        {
+          "word": " asumió",
+          "start": 144.08,
+          "end": 144.4,
+          "prob": 0.981
+        },
+        {
+          "word": " como",
+          "start": 144.4,
+          "end": 144.58,
+          "prob": 0.988
+        },
+        {
+          "word": " gerente",
+          "start": 144.58,
+          "end": 144.84,
+          "prob": 0.849
+        },
+        {
+          "word": " general",
+          "start": 144.84,
+          "end": 145.22,
+          "prob": 0.992
+        },
+        {
+          "word": " el",
+          "start": 145.22,
+          "end": 145.46,
+          "prob": 0.718
+        },
+        {
+          "word": " 13",
+          "start": 145.46,
+          "end": 145.68,
+          "prob": 0.889
+        },
+        {
+          "word": " de",
+          "start": 145.68,
+          "end": 145.86,
+          "prob": 0.992
+        },
+        {
+          "word": " mayo",
+          "start": 145.86,
+          "end": 146.04,
+          "prob": 0.9
+        },
+        {
+          "word": " de",
+          "start": 146.04,
+          "end": 146.2,
+          "prob": 0.988
+        },
+        {
+          "word": " 2024.",
+          "start": 146.2,
+          "end": 146.74,
+          "prob": 0.968
+        },
+        {
+          "word": " Y",
+          "start": 147.36,
+          "end": 147.44,
+          "prob": 0.934
+        },
+        {
+          "word": " Luis",
+          "start": 147.44,
+          "end": 147.66,
+          "prob": 0.958
+        },
+        {
+          "word": " Alberto",
+          "start": 147.66,
+          "end": 147.96,
+          "prob": 0.962
+        },
+        {
+          "word": " Espinosa",
+          "start": 147.96,
+          "end": 148.36,
+          "prob": 0.761
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 148.36,
+      "end": 152.7,
+      "text": "es lava, el gerente de medio ambiente desde el 15 de julio. A ellos se les acusa legalmente",
+      "words": [
+        {
+          "word": " es",
+          "start": 148.36,
+          "end": 148.52,
+          "prob": 0.768
+        },
+        {
+          "word": " lava,",
+          "start": 148.52,
+          "end": 148.64,
+          "prob": 0.318
+        },
+        {
+          "word": " el",
+          "start": 149.02,
+          "end": 149.12,
+          "prob": 0.958
+        },
+        {
+          "word": " gerente",
+          "start": 149.12,
+          "end": 149.4,
+          "prob": 0.989
+        },
+        {
+          "word": " de",
+          "start": 149.4,
+          "end": 149.56,
+          "prob": 0.994
+        },
+        {
+          "word": " medio",
+          "start": 149.56,
+          "end": 149.72,
+          "prob": 0.897
+        },
+        {
+          "word": " ambiente",
+          "start": 149.72,
+          "end": 150.04,
+          "prob": 0.976
+        },
+        {
+          "word": " desde",
+          "start": 150.04,
+          "end": 150.28,
+          "prob": 0.974
+        },
+        {
+          "word": " el",
+          "start": 150.28,
+          "end": 150.46,
+          "prob": 0.956
+        },
+        {
+          "word": " 15",
+          "start": 150.46,
+          "end": 150.56,
+          "prob": 0.88
+        },
+        {
+          "word": " de",
+          "start": 150.56,
+          "end": 150.76,
+          "prob": 0.989
+        },
+        {
+          "word": " julio.",
+          "start": 150.76,
+          "end": 150.98,
+          "prob": 0.926
+        },
+        {
+          "word": " A",
+          "start": 151.4,
+          "end": 151.58,
+          "prob": 0.968
+        },
+        {
+          "word": " ellos",
+          "start": 151.58,
+          "end": 151.72,
+          "prob": 0.684
+        },
+        {
+          "word": " se",
+          "start": 151.72,
+          "end": 151.92,
+          "prob": 0.937
+        },
+        {
+          "word": " les",
+          "start": 151.92,
+          "end": 151.96,
+          "prob": 0.966
+        },
+        {
+          "word": " acusa",
+          "start": 151.96,
+          "end": 152.22,
+          "prob": 0.932
+        },
+        {
+          "word": " legalmente",
+          "start": 152.22,
+          "end": 152.7,
+          "prob": 0.961
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 152.7,
+      "end": 157.1,
+      "text": "de omisión. Es decir, tenían todo el poder y la obligación de frenar esta catástrofe",
+      "words": [
+        {
+          "word": " de",
+          "start": 152.7,
+          "end": 152.9,
+          "prob": 0.986
+        },
+        {
+          "word": " omisión.",
+          "start": 152.9,
+          "end": 153.32,
+          "prob": 0.965
+        },
+        {
+          "word": " Es",
+          "start": 153.84,
+          "end": 153.94,
+          "prob": 0.982
+        },
+        {
+          "word": " decir,",
+          "start": 153.94,
+          "end": 154.14,
+          "prob": 0.995
+        },
+        {
+          "word": " tenían",
+          "start": 154.46,
+          "end": 154.62,
+          "prob": 0.992
+        },
+        {
+          "word": " todo",
+          "start": 154.62,
+          "end": 154.86,
+          "prob": 0.916
+        },
+        {
+          "word": " el",
+          "start": 154.86,
+          "end": 155.04,
+          "prob": 0.995
+        },
+        {
+          "word": " poder",
+          "start": 155.04,
+          "end": 155.22,
+          "prob": 0.999
+        },
+        {
+          "word": " y",
+          "start": 155.22,
+          "end": 155.44,
+          "prob": 0.994
+        },
+        {
+          "word": " la",
+          "start": 155.44,
+          "end": 155.54,
+          "prob": 0.99
+        },
+        {
+          "word": " obligación",
+          "start": 155.54,
+          "end": 156.0,
+          "prob": 0.996
+        },
+        {
+          "word": " de",
+          "start": 156.0,
+          "end": 156.12,
+          "prob": 0.994
+        },
+        {
+          "word": " frenar",
+          "start": 156.12,
+          "end": 156.4,
+          "prob": 0.991
+        },
+        {
+          "word": " esta",
+          "start": 156.4,
+          "end": 156.6,
+          "prob": 0.919
+        },
+        {
+          "word": " catástrofe",
+          "start": 156.6,
+          "end": 157.1,
+          "prob": 0.93
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 157.1,
+      "end": 163.84,
+      "text": "y simplemente no lo hicieron. Sección 3. Glaciares ocultos destruidos. Ahora,",
+      "words": [
+        {
+          "word": " y",
+          "start": 157.1,
+          "end": 157.28,
+          "prob": 0.437
+        },
+        {
+          "word": " simplemente",
+          "start": 157.28,
+          "end": 157.84,
+          "prob": 0.87
+        },
+        {
+          "word": " no",
+          "start": 157.84,
+          "end": 158.56,
+          "prob": 0.711
+        },
+        {
+          "word": " lo",
+          "start": 158.56,
+          "end": 158.66,
+          "prob": 0.992
+        },
+        {
+          "word": " hicieron.",
+          "start": 158.66,
+          "end": 158.88,
+          "prob": 0.949
+        },
+        {
+          "word": " Sección",
+          "start": 159.78,
+          "end": 160.08,
+          "prob": 0.392
+        },
+        {
+          "word": " 3.",
+          "start": 160.08,
+          "end": 160.42,
+          "prob": 0.849
+        },
+        {
+          "word": " Glaciares",
+          "start": 160.86,
+          "end": 161.32,
+          "prob": 0.806
+        },
+        {
+          "word": " ocultos",
+          "start": 161.32,
+          "end": 161.86,
+          "prob": 0.923
+        },
+        {
+          "word": " destruidos.",
+          "start": 161.86,
+          "end": 162.54,
+          "prob": 0.934
+        },
+        {
+          "word": " Ahora,",
+          "start": 163.5,
+          "end": 163.84,
+          "prob": 0.926
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 163.98,
+      "end": 168.24,
+      "text": "prepárense para esto, porque va más allá del cianuro. Se destruyó algo que literalmente",
+      "words": [
+        {
+          "word": " prepárense",
+          "start": 163.98,
+          "end": 164.48,
+          "prob": 0.818
+        },
+        {
+          "word": " para",
+          "start": 164.48,
+          "end": 164.66,
+          "prob": 0.992
+        },
+        {
+          "word": " esto,",
+          "start": 164.66,
+          "end": 164.9,
+          "prob": 0.991
+        },
+        {
+          "word": " porque",
+          "start": 165.18,
+          "end": 165.34,
+          "prob": 0.981
+        },
+        {
+          "word": " va",
+          "start": 165.34,
+          "end": 165.46,
+          "prob": 0.754
+        },
+        {
+          "word": " más",
+          "start": 165.46,
+          "end": 165.64,
+          "prob": 0.78
+        },
+        {
+          "word": " allá",
+          "start": 165.64,
+          "end": 165.84,
+          "prob": 0.991
+        },
+        {
+          "word": " del",
+          "start": 165.84,
+          "end": 166.0,
+          "prob": 0.999
+        },
+        {
+          "word": " cianuro.",
+          "start": 166.0,
+          "end": 166.28,
+          "prob": 0.795
+        },
+        {
+          "word": " Se",
+          "start": 166.66,
+          "end": 166.84,
+          "prob": 0.978
+        },
+        {
+          "word": " destruyó",
+          "start": 166.84,
+          "end": 167.22,
+          "prob": 0.83
+        },
+        {
+          "word": " algo",
+          "start": 167.22,
+          "end": 167.44,
+          "prob": 0.979
+        },
+        {
+          "word": " que",
+          "start": 167.44,
+          "end": 167.56,
+          "prob": 0.992
+        },
+        {
+          "word": " literalmente",
+          "start": 167.56,
+          "end": 168.24,
+          "prob": 0.926
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 168.24,
+      "end": 173.28,
+      "text": "no se puede reemplazar. Glaciares rocosos subterráneos. Para que nos hagamos una idea, no",
+      "words": [
+        {
+          "word": " no",
+          "start": 168.24,
+          "end": 168.66,
+          "prob": 0.98
+        },
+        {
+          "word": " se",
+          "start": 168.66,
+          "end": 168.86,
+          "prob": 0.996
+        },
+        {
+          "word": " puede",
+          "start": 168.86,
+          "end": 169.02,
+          "prob": 0.972
+        },
+        {
+          "word": " reemplazar.",
+          "start": 169.02,
+          "end": 169.52,
+          "prob": 0.811
+        },
+        {
+          "word": " Glaciares",
+          "start": 170.06,
+          "end": 170.62,
+          "prob": 0.994
+        },
+        {
+          "word": " rocosos",
+          "start": 170.62,
+          "end": 171.04,
+          "prob": 0.919
+        },
+        {
+          "word": " subterráneos.",
+          "start": 171.04,
+          "end": 171.68,
+          "prob": 0.916
+        },
+        {
+          "word": " Para",
+          "start": 172.1,
+          "end": 172.22,
+          "prob": 0.977
+        },
+        {
+          "word": " que",
+          "start": 172.22,
+          "end": 172.32,
+          "prob": 0.998
+        },
+        {
+          "word": " nos",
+          "start": 172.32,
+          "end": 172.4,
+          "prob": 0.983
+        },
+        {
+          "word": " hagamos",
+          "start": 172.4,
+          "end": 172.64,
+          "prob": 0.948
+        },
+        {
+          "word": " una",
+          "start": 172.64,
+          "end": 172.82,
+          "prob": 0.993
+        },
+        {
+          "word": " idea,",
+          "start": 172.82,
+          "end": 173.02,
+          "prob": 0.991
+        },
+        {
+          "word": " no",
+          "start": 173.24,
+          "end": 173.28,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 173.28,
+      "end": 178.1,
+      "text": "son sólo 8 arquitos helados. Son bloques masivos, milenarios de hielo sólido escondidos bajo",
+      "words": [
+        {
+          "word": " son",
+          "start": 173.28,
+          "end": 173.4,
+          "prob": 0.927
+        },
+        {
+          "word": " sólo",
+          "start": 173.4,
+          "end": 173.62,
+          "prob": 0.658
+        },
+        {
+          "word": " 8",
+          "start": 173.62,
+          "end": 173.78,
+          "prob": 0.318
+        },
+        {
+          "word": " arquitos",
+          "start": 173.78,
+          "end": 174.12,
+          "prob": 0.728
+        },
+        {
+          "word": " helados.",
+          "start": 174.12,
+          "end": 174.44,
+          "prob": 0.911
+        },
+        {
+          "word": " Son",
+          "start": 174.8,
+          "end": 174.96,
+          "prob": 0.952
+        },
+        {
+          "word": " bloques",
+          "start": 174.96,
+          "end": 175.26,
+          "prob": 0.973
+        },
+        {
+          "word": " masivos,",
+          "start": 175.26,
+          "end": 175.76,
+          "prob": 0.868
+        },
+        {
+          "word": " milenarios",
+          "start": 176.0,
+          "end": 176.58,
+          "prob": 0.964
+        },
+        {
+          "word": " de",
+          "start": 176.58,
+          "end": 176.98,
+          "prob": 0.286
+        },
+        {
+          "word": " hielo",
+          "start": 176.98,
+          "end": 177.16,
+          "prob": 0.722
+        },
+        {
+          "word": " sólido",
+          "start": 177.16,
+          "end": 177.54,
+          "prob": 0.962
+        },
+        {
+          "word": " escondidos",
+          "start": 177.54,
+          "end": 177.88,
+          "prob": 0.905
+        },
+        {
+          "word": " bajo",
+          "start": 177.88,
+          "end": 178.1,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 178.1,
+      "end": 183.14,
+      "text": "la tierra y las rocas. Funcionan como esponjas gigantes, súper vitales que almacenan y regulan",
+      "words": [
+        {
+          "word": " la",
+          "start": 178.1,
+          "end": 178.26,
+          "prob": 0.997
+        },
+        {
+          "word": " tierra",
+          "start": 178.26,
+          "end": 178.44,
+          "prob": 0.921
+        },
+        {
+          "word": " y",
+          "start": 178.44,
+          "end": 178.58,
+          "prob": 0.99
+        },
+        {
+          "word": " las",
+          "start": 178.58,
+          "end": 178.7,
+          "prob": 0.957
+        },
+        {
+          "word": " rocas.",
+          "start": 178.7,
+          "end": 178.96,
+          "prob": 0.953
+        },
+        {
+          "word": " Funcionan",
+          "start": 179.44,
+          "end": 179.84,
+          "prob": 0.779
+        },
+        {
+          "word": " como",
+          "start": 179.84,
+          "end": 180.0,
+          "prob": 0.989
+        },
+        {
+          "word": " esponjas",
+          "start": 180.0,
+          "end": 180.34,
+          "prob": 0.948
+        },
+        {
+          "word": " gigantes,",
+          "start": 180.34,
+          "end": 180.88,
+          "prob": 0.995
+        },
+        {
+          "word": " súper",
+          "start": 181.26,
+          "end": 181.46,
+          "prob": 0.625
+        },
+        {
+          "word": " vitales",
+          "start": 181.46,
+          "end": 182.06,
+          "prob": 0.944
+        },
+        {
+          "word": " que",
+          "start": 182.06,
+          "end": 182.34,
+          "prob": 0.516
+        },
+        {
+          "word": " almacenan",
+          "start": 182.34,
+          "end": 182.74,
+          "prob": 0.791
+        },
+        {
+          "word": " y",
+          "start": 182.74,
+          "end": 182.84,
+          "prob": 0.908
+        },
+        {
+          "word": " regulan",
+          "start": 182.84,
+          "end": 183.14,
+          "prob": 0.652
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 183.14,
+      "end": 187.54,
+      "text": "el agua de todos los rios ecosistemas alrededor. Son básicamente el seguro de vida hídrico",
+      "words": [
+        {
+          "word": " el",
+          "start": 183.14,
+          "end": 183.28,
+          "prob": 0.115
+        },
+        {
+          "word": " agua",
+          "start": 183.28,
+          "end": 183.46,
+          "prob": 0.991
+        },
+        {
+          "word": " de",
+          "start": 183.46,
+          "end": 183.6,
+          "prob": 0.981
+        },
+        {
+          "word": " todos",
+          "start": 183.6,
+          "end": 183.9,
+          "prob": 0.967
+        },
+        {
+          "word": " los",
+          "start": 183.9,
+          "end": 184.1,
+          "prob": 0.987
+        },
+        {
+          "word": " rios",
+          "start": 184.1,
+          "end": 184.28,
+          "prob": 0.627
+        },
+        {
+          "word": " ecosistemas",
+          "start": 184.28,
+          "end": 184.74,
+          "prob": 0.703
+        },
+        {
+          "word": " alrededor.",
+          "start": 184.74,
+          "end": 185.18,
+          "prob": 0.973
+        },
+        {
+          "word": " Son",
+          "start": 185.62,
+          "end": 185.88,
+          "prob": 0.605
+        },
+        {
+          "word": " básicamente",
+          "start": 185.88,
+          "end": 186.28,
+          "prob": 0.945
+        },
+        {
+          "word": " el",
+          "start": 186.28,
+          "end": 186.54,
+          "prob": 0.992
+        },
+        {
+          "word": " seguro",
+          "start": 186.54,
+          "end": 186.82,
+          "prob": 0.971
+        },
+        {
+          "word": " de",
+          "start": 186.82,
+          "end": 187.0,
+          "prob": 0.965
+        },
+        {
+          "word": " vida",
+          "start": 187.0,
+          "end": 187.18,
+          "prob": 0.982
+        },
+        {
+          "word": " hídrico",
+          "start": 187.18,
+          "end": 187.54,
+          "prob": 0.853
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 187.54,
+      "end": 192.24,
+      "text": "de las bondañas. Y aquí radica uno de los hallazgos que más rabiada en todo el reporte.",
+      "words": [
+        {
+          "word": " de",
+          "start": 187.54,
+          "end": 187.68,
+          "prob": 0.987
+        },
+        {
+          "word": " las",
+          "start": 187.68,
+          "end": 187.8,
+          "prob": 0.995
+        },
+        {
+          "word": " bondañas.",
+          "start": 187.8,
+          "end": 188.28,
+          "prob": 0.902
+        },
+        {
+          "word": " Y",
+          "start": 189.06,
+          "end": 189.26,
+          "prob": 0.945
+        },
+        {
+          "word": " aquí",
+          "start": 189.26,
+          "end": 189.46,
+          "prob": 0.971
+        },
+        {
+          "word": " radica",
+          "start": 189.46,
+          "end": 189.78,
+          "prob": 0.969
+        },
+        {
+          "word": " uno",
+          "start": 189.78,
+          "end": 189.96,
+          "prob": 0.962
+        },
+        {
+          "word": " de",
+          "start": 189.96,
+          "end": 190.02,
+          "prob": 0.997
+        },
+        {
+          "word": " los",
+          "start": 190.02,
+          "end": 190.18,
+          "prob": 0.995
+        },
+        {
+          "word": " hallazgos",
+          "start": 190.18,
+          "end": 190.5,
+          "prob": 0.867
+        },
+        {
+          "word": " que",
+          "start": 190.5,
+          "end": 190.68,
+          "prob": 0.98
+        },
+        {
+          "word": " más",
+          "start": 190.68,
+          "end": 190.88,
+          "prob": 0.97
+        },
+        {
+          "word": " rabiada",
+          "start": 190.88,
+          "end": 191.36,
+          "prob": 0.646
+        },
+        {
+          "word": " en",
+          "start": 191.36,
+          "end": 191.54,
+          "prob": 0.989
+        },
+        {
+          "word": " todo",
+          "start": 191.54,
+          "end": 191.7,
+          "prob": 0.978
+        },
+        {
+          "word": " el",
+          "start": 191.7,
+          "end": 191.86,
+          "prob": 0.995
+        },
+        {
+          "word": " reporte.",
+          "start": 191.86,
+          "end": 192.24,
+          "prob": 0.87
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 192.74,
+      "end": 196.42,
+      "text": "Según las actas de la fiscalía, la empresa metió maquinaria pesada enorme y destrozó",
+      "words": [
+        {
+          "word": " Según",
+          "start": 192.74,
+          "end": 192.9,
+          "prob": 0.989
+        },
+        {
+          "word": " las",
+          "start": 192.9,
+          "end": 193.02,
+          "prob": 0.982
+        },
+        {
+          "word": " actas",
+          "start": 193.02,
+          "end": 193.26,
+          "prob": 0.698
+        },
+        {
+          "word": " de",
+          "start": 193.26,
+          "end": 193.36,
+          "prob": 0.997
+        },
+        {
+          "word": " la",
+          "start": 193.36,
+          "end": 193.44,
+          "prob": 0.987
+        },
+        {
+          "word": " fiscalía,",
+          "start": 193.44,
+          "end": 193.88,
+          "prob": 0.819
+        },
+        {
+          "word": " la",
+          "start": 194.14,
+          "end": 194.16,
+          "prob": 0.87
+        },
+        {
+          "word": " empresa",
+          "start": 194.16,
+          "end": 194.4,
+          "prob": 0.996
+        },
+        {
+          "word": " metió",
+          "start": 194.4,
+          "end": 194.7,
+          "prob": 0.971
+        },
+        {
+          "word": " maquinaria",
+          "start": 194.7,
+          "end": 195.16,
+          "prob": 0.708
+        },
+        {
+          "word": " pesada",
+          "start": 195.16,
+          "end": 195.44,
+          "prob": 0.96
+        },
+        {
+          "word": " enorme",
+          "start": 195.44,
+          "end": 195.78,
+          "prob": 0.89
+        },
+        {
+          "word": " y",
+          "start": 195.78,
+          "end": 196.08,
+          "prob": 0.987
+        },
+        {
+          "word": " destrozó",
+          "start": 196.08,
+          "end": 196.42,
+          "prob": 0.804
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 196.42,
+      "end": 200.3,
+      "text": "directamente estas zonas, zonas donde el propio instituto nacional de glaciares ya había",
+      "words": [
+        {
+          "word": " directamente",
+          "start": 196.42,
+          "end": 196.7,
+          "prob": 0.942
+        },
+        {
+          "word": " estas",
+          "start": 196.7,
+          "end": 197.2,
+          "prob": 0.57
+        },
+        {
+          "word": " zonas,",
+          "start": 197.2,
+          "end": 197.44,
+          "prob": 0.972
+        },
+        {
+          "word": " zonas",
+          "start": 197.86,
+          "end": 198.08,
+          "prob": 0.991
+        },
+        {
+          "word": " donde",
+          "start": 198.08,
+          "end": 198.24,
+          "prob": 0.965
+        },
+        {
+          "word": " el",
+          "start": 198.24,
+          "end": 198.4,
+          "prob": 0.991
+        },
+        {
+          "word": " propio",
+          "start": 198.4,
+          "end": 198.58,
+          "prob": 0.981
+        },
+        {
+          "word": " instituto",
+          "start": 198.58,
+          "end": 199.0,
+          "prob": 0.813
+        },
+        {
+          "word": " nacional",
+          "start": 199.0,
+          "end": 199.24,
+          "prob": 0.942
+        },
+        {
+          "word": " de",
+          "start": 199.24,
+          "end": 199.42,
+          "prob": 0.993
+        },
+        {
+          "word": " glaciares",
+          "start": 199.42,
+          "end": 199.84,
+          "prob": 0.701
+        },
+        {
+          "word": " ya",
+          "start": 199.84,
+          "end": 200.08,
+          "prob": 0.943
+        },
+        {
+          "word": " había",
+          "start": 200.08,
+          "end": 200.3,
+          "prob": 0.968
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 200.3,
+      "end": 204.3,
+      "text": "identificado estas reservas subterráneas. O sea, modificaron físicamente el terreno,",
+      "words": [
+        {
+          "word": " identificado",
+          "start": 200.3,
+          "end": 200.86,
+          "prob": 0.993
+        },
+        {
+          "word": " estas",
+          "start": 200.86,
+          "end": 201.04,
+          "prob": 0.965
+        },
+        {
+          "word": " reservas",
+          "start": 201.04,
+          "end": 201.38,
+          "prob": 0.996
+        },
+        {
+          "word": " subterráneas.",
+          "start": 201.38,
+          "end": 201.9,
+          "prob": 0.729
+        },
+        {
+          "word": " O",
+          "start": 202.38,
+          "end": 202.44,
+          "prob": 0.983
+        },
+        {
+          "word": " sea,",
+          "start": 202.44,
+          "end": 202.58,
+          "prob": 0.954
+        },
+        {
+          "word": " modificaron",
+          "start": 202.9,
+          "end": 203.28,
+          "prob": 0.981
+        },
+        {
+          "word": " físicamente",
+          "start": 203.28,
+          "end": 203.76,
+          "prob": 0.979
+        },
+        {
+          "word": " el",
+          "start": 203.76,
+          "end": 203.98,
+          "prob": 0.998
+        },
+        {
+          "word": " terreno,",
+          "start": 203.98,
+          "end": 204.3,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 204.6,
+      "end": 209.2,
+      "text": "aplastaron los glaciares subterráneos y alteraron para siempre el flujo del agua. Todo esto, sabiendo",
+      "words": [
+        {
+          "word": " aplastaron",
+          "start": 204.6,
+          "end": 205.02,
+          "prob": 0.979
+        },
+        {
+          "word": " los",
+          "start": 205.02,
+          "end": 205.18,
+          "prob": 0.993
+        },
+        {
+          "word": " glaciares",
+          "start": 205.18,
+          "end": 205.5,
+          "prob": 0.985
+        },
+        {
+          "word": " subterráneos",
+          "start": 205.5,
+          "end": 206.0,
+          "prob": 0.99
+        },
+        {
+          "word": " y",
+          "start": 206.0,
+          "end": 206.32,
+          "prob": 0.942
+        },
+        {
+          "word": " alteraron",
+          "start": 206.32,
+          "end": 206.66,
+          "prob": 0.982
+        },
+        {
+          "word": " para",
+          "start": 206.66,
+          "end": 206.86,
+          "prob": 0.995
+        },
+        {
+          "word": " siempre",
+          "start": 206.86,
+          "end": 207.16,
+          "prob": 0.99
+        },
+        {
+          "word": " el",
+          "start": 207.16,
+          "end": 207.32,
+          "prob": 0.995
+        },
+        {
+          "word": " flujo",
+          "start": 207.32,
+          "end": 207.56,
+          "prob": 0.973
+        },
+        {
+          "word": " del",
+          "start": 207.56,
+          "end": 207.68,
+          "prob": 0.967
+        },
+        {
+          "word": " agua.",
+          "start": 207.68,
+          "end": 207.88,
+          "prob": 0.998
+        },
+        {
+          "word": " Todo",
+          "start": 208.38,
+          "end": 208.52,
+          "prob": 0.974
+        },
+        {
+          "word": " esto,",
+          "start": 208.52,
+          "end": 208.84,
+          "prob": 0.988
+        },
+        {
+          "word": " sabiendo",
+          "start": 208.96,
+          "end": 209.2,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 209.2,
+      "end": 211.54,
+      "text": "perfectamente lo increíblemente frágil que era el entorno.",
+      "words": [
+        {
+          "word": " perfectamente",
+          "start": 209.2,
+          "end": 209.8,
+          "prob": 0.87
+        },
+        {
+          "word": " lo",
+          "start": 209.8,
+          "end": 209.96,
+          "prob": 0.965
+        },
+        {
+          "word": " increíblemente",
+          "start": 209.96,
+          "end": 210.62,
+          "prob": 0.945
+        },
+        {
+          "word": " frágil",
+          "start": 210.62,
+          "end": 210.92,
+          "prob": 0.837
+        },
+        {
+          "word": " que",
+          "start": 210.92,
+          "end": 211.08,
+          "prob": 0.977
+        },
+        {
+          "word": " era",
+          "start": 211.08,
+          "end": 211.16,
+          "prob": 0.99
+        },
+        {
+          "word": " el",
+          "start": 211.16,
+          "end": 211.26,
+          "prob": 0.996
+        },
+        {
+          "word": " entorno.",
+          "start": 211.26,
+          "end": 211.54,
+          "prob": 0.981
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 212.6,
+      "end": 217.72,
+      "text": "Sección 4. Fechas clave del desastre. Para entender cómo el estado peruano falló tan",
+      "words": [
+        {
+          "word": " Sección",
+          "start": 212.6,
+          "end": 212.84,
+          "prob": 0.498
+        },
+        {
+          "word": " 4.",
+          "start": 212.84,
+          "end": 213.14,
+          "prob": 0.816
+        },
+        {
+          "word": " Fechas",
+          "start": 213.56,
+          "end": 213.74,
+          "prob": 0.88
+        },
+        {
+          "word": " clave",
+          "start": 213.74,
+          "end": 214.04,
+          "prob": 0.931
+        },
+        {
+          "word": " del",
+          "start": 214.04,
+          "end": 214.2,
+          "prob": 0.988
+        },
+        {
+          "word": " desastre.",
+          "start": 214.2,
+          "end": 214.56,
+          "prob": 0.948
+        },
+        {
+          "word": " Para",
+          "start": 215.1,
+          "end": 215.62,
+          "prob": 0.971
+        },
+        {
+          "word": " entender",
+          "start": 215.62,
+          "end": 215.96,
+          "prob": 0.998
+        },
+        {
+          "word": " cómo",
+          "start": 215.96,
+          "end": 216.38,
+          "prob": 0.899
+        },
+        {
+          "word": " el",
+          "start": 216.38,
+          "end": 216.54,
+          "prob": 0.987
+        },
+        {
+          "word": " estado",
+          "start": 216.54,
+          "end": 216.72,
+          "prob": 0.866
+        },
+        {
+          "word": " peruano",
+          "start": 216.72,
+          "end": 217.08,
+          "prob": 0.787
+        },
+        {
+          "word": " falló",
+          "start": 217.08,
+          "end": 217.42,
+          "prob": 0.849
+        },
+        {
+          "word": " tan",
+          "start": 217.42,
+          "end": 217.72,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 217.72,
+      "end": 222.34,
+      "text": "estrepitosamente, miremos las fechas. Es de locos la rapidez de la destrucción comparada",
+      "words": [
+        {
+          "word": " estrepitosamente,",
+          "start": 217.72,
+          "end": 218.62,
+          "prob": 0.824
+        },
+        {
+          "word": " miremos",
+          "start": 219.12,
+          "end": 219.4,
+          "prob": 0.936
+        },
+        {
+          "word": " las",
+          "start": 219.4,
+          "end": 219.5,
+          "prob": 0.996
+        },
+        {
+          "word": " fechas.",
+          "start": 219.5,
+          "end": 219.82,
+          "prob": 0.993
+        },
+        {
+          "word": " Es",
+          "start": 220.3,
+          "end": 220.44,
+          "prob": 0.944
+        },
+        {
+          "word": " de",
+          "start": 220.44,
+          "end": 220.5,
+          "prob": 0.937
+        },
+        {
+          "word": " locos",
+          "start": 220.5,
+          "end": 220.78,
+          "prob": 0.899
+        },
+        {
+          "word": " la",
+          "start": 220.78,
+          "end": 220.98,
+          "prob": 0.806
+        },
+        {
+          "word": " rapidez",
+          "start": 220.98,
+          "end": 221.26,
+          "prob": 0.877
+        },
+        {
+          "word": " de",
+          "start": 221.26,
+          "end": 221.42,
+          "prob": 0.998
+        },
+        {
+          "word": " la",
+          "start": 221.42,
+          "end": 221.54,
+          "prob": 0.998
+        },
+        {
+          "word": " destrucción",
+          "start": 221.54,
+          "end": 221.92,
+          "prob": 0.988
+        },
+        {
+          "word": " comparada",
+          "start": 221.92,
+          "end": 222.34,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 222.34,
+      "end": 226.98,
+      "text": "con la lentitud burocrática. El 14 de febrero ocurre un deslizamiento masivo del odotóxico.",
+      "words": [
+        {
+          "word": " con",
+          "start": 222.34,
+          "end": 222.5,
+          "prob": 0.998
+        },
+        {
+          "word": " la",
+          "start": 222.5,
+          "end": 222.62,
+          "prob": 0.983
+        },
+        {
+          "word": " lentitud",
+          "start": 222.62,
+          "end": 222.94,
+          "prob": 0.953
+        },
+        {
+          "word": " burocrática.",
+          "start": 222.94,
+          "end": 223.46,
+          "prob": 0.901
+        },
+        {
+          "word": " El",
+          "start": 224.04,
+          "end": 224.14,
+          "prob": 0.996
+        },
+        {
+          "word": " 14",
+          "start": 224.14,
+          "end": 224.34,
+          "prob": 0.96
+        },
+        {
+          "word": " de",
+          "start": 224.34,
+          "end": 224.54,
+          "prob": 0.998
+        },
+        {
+          "word": " febrero",
+          "start": 224.54,
+          "end": 224.86,
+          "prob": 0.968
+        },
+        {
+          "word": " ocurre",
+          "start": 224.86,
+          "end": 225.36,
+          "prob": 0.975
+        },
+        {
+          "word": " un",
+          "start": 225.36,
+          "end": 225.5,
+          "prob": 0.994
+        },
+        {
+          "word": " deslizamiento",
+          "start": 225.5,
+          "end": 225.92,
+          "prob": 0.964
+        },
+        {
+          "word": " masivo",
+          "start": 225.92,
+          "end": 226.32,
+          "prob": 0.972
+        },
+        {
+          "word": " del",
+          "start": 226.32,
+          "end": 226.52,
+          "prob": 0.593
+        },
+        {
+          "word": " odotóxico.",
+          "start": 226.52,
+          "end": 226.98,
+          "prob": 0.704
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 227.54,
+      "end": 231.72,
+      "text": "Dos días después, el 16, la comunidad se despierta y ve la posa de cianuro totalmente",
+      "words": [
+        {
+          "word": " Dos",
+          "start": 227.54,
+          "end": 227.68,
+          "prob": 0.869
+        },
+        {
+          "word": " días",
+          "start": 227.68,
+          "end": 227.84,
+          "prob": 0.993
+        },
+        {
+          "word": " después,",
+          "start": 227.84,
+          "end": 228.14,
+          "prob": 0.991
+        },
+        {
+          "word": " el",
+          "start": 228.36,
+          "end": 228.42,
+          "prob": 0.989
+        },
+        {
+          "word": " 16,",
+          "start": 228.42,
+          "end": 228.68,
+          "prob": 0.949
+        },
+        {
+          "word": " la",
+          "start": 229.08,
+          "end": 229.14,
+          "prob": 0.998
+        },
+        {
+          "word": " comunidad",
+          "start": 229.14,
+          "end": 229.4,
+          "prob": 0.978
+        },
+        {
+          "word": " se",
+          "start": 229.4,
+          "end": 229.66,
+          "prob": 0.999
+        },
+        {
+          "word": " despierta",
+          "start": 229.66,
+          "end": 230.1,
+          "prob": 0.942
+        },
+        {
+          "word": " y",
+          "start": 230.1,
+          "end": 230.3,
+          "prob": 0.986
+        },
+        {
+          "word": " ve",
+          "start": 230.3,
+          "end": 230.38,
+          "prob": 0.891
+        },
+        {
+          "word": " la",
+          "start": 230.38,
+          "end": 230.5,
+          "prob": 0.988
+        },
+        {
+          "word": " posa",
+          "start": 230.5,
+          "end": 230.74,
+          "prob": 0.677
+        },
+        {
+          "word": " de",
+          "start": 230.74,
+          "end": 230.82,
+          "prob": 0.944
+        },
+        {
+          "word": " cianuro",
+          "start": 230.82,
+          "end": 231.08,
+          "prob": 0.767
+        },
+        {
+          "word": " totalmente",
+          "start": 231.08,
+          "end": 231.72,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 231.72,
+      "end": 236.62,
+      "text": "colapsada. Pasa más de una semana, recién el 25, para que la policía haga una inspección",
+      "words": [
+        {
+          "word": " colapsada.",
+          "start": 231.72,
+          "end": 232.36,
+          "prob": 0.9
+        },
+        {
+          "word": " Pasa",
+          "start": 232.76,
+          "end": 233.08,
+          "prob": 0.806
+        },
+        {
+          "word": " más",
+          "start": 233.08,
+          "end": 233.3,
+          "prob": 0.989
+        },
+        {
+          "word": " de",
+          "start": 233.3,
+          "end": 233.44,
+          "prob": 0.999
+        },
+        {
+          "word": " una",
+          "start": 233.44,
+          "end": 233.6,
+          "prob": 0.975
+        },
+        {
+          "word": " semana,",
+          "start": 233.6,
+          "end": 233.94,
+          "prob": 0.999
+        },
+        {
+          "word": " recién",
+          "start": 234.16,
+          "end": 234.36,
+          "prob": 0.86
+        },
+        {
+          "word": " el",
+          "start": 234.36,
+          "end": 234.46,
+          "prob": 0.979
+        },
+        {
+          "word": " 25,",
+          "start": 234.46,
+          "end": 234.8,
+          "prob": 0.985
+        },
+        {
+          "word": " para",
+          "start": 235.16,
+          "end": 235.24,
+          "prob": 0.99
+        },
+        {
+          "word": " que",
+          "start": 235.24,
+          "end": 235.36,
+          "prob": 0.997
+        },
+        {
+          "word": " la",
+          "start": 235.36,
+          "end": 235.46,
+          "prob": 0.982
+        },
+        {
+          "word": " policía",
+          "start": 235.46,
+          "end": 235.86,
+          "prob": 0.973
+        },
+        {
+          "word": " haga",
+          "start": 235.86,
+          "end": 236.12,
+          "prob": 0.976
+        },
+        {
+          "word": " una",
+          "start": 236.12,
+          "end": 236.28,
+          "prob": 0.997
+        },
+        {
+          "word": " inspección",
+          "start": 236.28,
+          "end": 236.62,
+          "prob": 0.902
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 236.62,
+      "end": 241.96,
+      "text": "oficial. Y hasta el 4 de marzo, escuchen bien 4 de marzo. Recién ahí, el estado se digna",
+      "words": [
+        {
+          "word": " oficial.",
+          "start": 236.62,
+          "end": 236.98,
+          "prob": 0.755
+        },
+        {
+          "word": " Y",
+          "start": 237.5,
+          "end": 237.58,
+          "prob": 0.834
+        },
+        {
+          "word": " hasta",
+          "start": 237.58,
+          "end": 237.72,
+          "prob": 0.874
+        },
+        {
+          "word": " el",
+          "start": 237.72,
+          "end": 237.8,
+          "prob": 0.995
+        },
+        {
+          "word": " 4",
+          "start": 237.8,
+          "end": 237.9,
+          "prob": 0.613
+        },
+        {
+          "word": " de",
+          "start": 237.9,
+          "end": 238.1,
+          "prob": 0.945
+        },
+        {
+          "word": " marzo,",
+          "start": 238.1,
+          "end": 238.38,
+          "prob": 0.965
+        },
+        {
+          "word": " escuchen",
+          "start": 238.66,
+          "end": 238.88,
+          "prob": 0.63
+        },
+        {
+          "word": " bien",
+          "start": 238.88,
+          "end": 239.02,
+          "prob": 0.983
+        },
+        {
+          "word": " 4",
+          "start": 239.02,
+          "end": 239.42,
+          "prob": 0.687
+        },
+        {
+          "word": " de",
+          "start": 239.42,
+          "end": 239.62,
+          "prob": 0.979
+        },
+        {
+          "word": " marzo.",
+          "start": 239.62,
+          "end": 239.96,
+          "prob": 0.996
+        },
+        {
+          "word": " Recién",
+          "start": 240.38,
+          "end": 240.68,
+          "prob": 0.689
+        },
+        {
+          "word": " ahí,",
+          "start": 240.68,
+          "end": 240.86,
+          "prob": 0.941
+        },
+        {
+          "word": " el",
+          "start": 241.08,
+          "end": 241.2,
+          "prob": 0.99
+        },
+        {
+          "word": " estado",
+          "start": 241.2,
+          "end": 241.38,
+          "prob": 0.912
+        },
+        {
+          "word": " se",
+          "start": 241.38,
+          "end": 241.6,
+          "prob": 0.972
+        },
+        {
+          "word": " digna",
+          "start": 241.6,
+          "end": 241.96,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 241.96,
+      "end": 246.78,
+      "text": "a hacer pruebas de metales pesados en el agua. Y esos resultados del 4 de marzo son simplemente",
+      "words": [
+        {
+          "word": " a",
+          "start": 241.96,
+          "end": 242.12,
+          "prob": 0.892
+        },
+        {
+          "word": " hacer",
+          "start": 242.12,
+          "end": 242.3,
+          "prob": 0.946
+        },
+        {
+          "word": " pruebas",
+          "start": 242.3,
+          "end": 242.56,
+          "prob": 0.99
+        },
+        {
+          "word": " de",
+          "start": 242.56,
+          "end": 242.66,
+          "prob": 0.967
+        },
+        {
+          "word": " metales",
+          "start": 242.66,
+          "end": 242.88,
+          "prob": 0.559
+        },
+        {
+          "word": " pesados",
+          "start": 242.88,
+          "end": 243.2,
+          "prob": 0.981
+        },
+        {
+          "word": " en",
+          "start": 243.2,
+          "end": 243.36,
+          "prob": 0.997
+        },
+        {
+          "word": " el",
+          "start": 243.36,
+          "end": 243.48,
+          "prob": 0.986
+        },
+        {
+          "word": " agua.",
+          "start": 243.48,
+          "end": 243.64,
+          "prob": 0.997
+        },
+        {
+          "word": " Y",
+          "start": 244.4,
+          "end": 244.58,
+          "prob": 0.927
+        },
+        {
+          "word": " esos",
+          "start": 244.58,
+          "end": 244.8,
+          "prob": 0.973
+        },
+        {
+          "word": " resultados",
+          "start": 244.8,
+          "end": 245.16,
+          "prob": 0.982
+        },
+        {
+          "word": " del",
+          "start": 245.16,
+          "end": 245.4,
+          "prob": 0.989
+        },
+        {
+          "word": " 4",
+          "start": 245.4,
+          "end": 245.56,
+          "prob": 0.975
+        },
+        {
+          "word": " de",
+          "start": 245.56,
+          "end": 245.76,
+          "prob": 0.978
+        },
+        {
+          "word": " marzo",
+          "start": 245.76,
+          "end": 246.06,
+          "prob": 0.998
+        },
+        {
+          "word": " son",
+          "start": 246.06,
+          "end": 246.26,
+          "prob": 0.965
+        },
+        {
+          "word": " simplemente",
+          "start": 246.26,
+          "end": 246.78,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "start": 247.42,
+      "end": 251.94,
+      "text": "devastadores. Encontraron niveles de cadmio y plomo que volaban por los aires cualquier",
+      "words": [
+        {
+          "word": " devastadores.",
+          "start": 247.42,
+          "end": 247.86,
+          "prob": 0.962
+        },
+        {
+          "word": " Encontraron",
+          "start": 248.44,
+          "end": 248.84,
+          "prob": 0.833
+        },
+        {
+          "word": " niveles",
+          "start": 248.84,
+          "end": 249.12,
+          "prob": 0.974
+        },
+        {
+          "word": " de",
+          "start": 249.12,
+          "end": 249.22,
+          "prob": 0.997
+        },
+        {
+          "word": " cadmio",
+          "start": 249.22,
+          "end": 249.68,
+          "prob": 0.649
+        },
+        {
+          "word": " y",
+          "start": 249.68,
+          "end": 249.82,
+          "prob": 0.972
+        },
+        {
+          "word": " plomo",
+          "start": 249.82,
+          "end": 250.14,
+          "prob": 0.96
+        },
+        {
+          "word": " que",
+          "start": 250.14,
+          "end": 250.4,
+          "prob": 0.955
+        },
+        {
+          "word": " volaban",
+          "start": 250.4,
+          "end": 250.88,
+          "prob": 0.938
+        },
+        {
+          "word": " por",
+          "start": 250.88,
+          "end": 251.04,
+          "prob": 0.995
+        },
+        {
+          "word": " los",
+          "start": 251.04,
+          "end": 251.24,
+          "prob": 0.959
+        },
+        {
+          "word": " aires",
+          "start": 251.24,
+          "end": 251.42,
+          "prob": 0.823
+        },
+        {
+          "word": " cualquier",
+          "start": 251.42,
+          "end": 251.94,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "start": 251.94,
+      "end": 256.98,
+      "text": "límite permitido. Superaron la famosa Categoria 3. Y ¿qué significa la Categoria 3? Pues",
+      "words": [
+        {
+          "word": " límite",
+          "start": 251.94,
+          "end": 252.38,
+          "prob": 0.974
+        },
+        {
+          "word": " permitido.",
+          "start": 252.38,
+          "end": 252.88,
+          "prob": 0.992
+        },
+        {
+          "word": " Superaron",
+          "start": 253.36,
+          "end": 253.66,
+          "prob": 0.706
+        },
+        {
+          "word": " la",
+          "start": 253.66,
+          "end": 253.78,
+          "prob": 0.986
+        },
+        {
+          "word": " famosa",
+          "start": 253.78,
+          "end": 254.12,
+          "prob": 0.994
+        },
+        {
+          "word": " Categoria",
+          "start": 254.12,
+          "end": 254.5,
+          "prob": 0.702
+        },
+        {
+          "word": " 3.",
+          "start": 254.5,
+          "end": 254.72,
+          "prob": 0.793
+        },
+        {
+          "word": " Y",
+          "start": 255.22,
+          "end": 255.32,
+          "prob": 0.363
+        },
+        {
+          "word": " ¿qué",
+          "start": 255.32,
+          "end": 255.52,
+          "prob": 0.838
+        },
+        {
+          "word": " significa",
+          "start": 255.52,
+          "end": 255.8,
+          "prob": 0.991
+        },
+        {
+          "word": " la",
+          "start": 255.8,
+          "end": 255.98,
+          "prob": 0.96
+        },
+        {
+          "word": " Categoria",
+          "start": 255.98,
+          "end": 256.24,
+          "prob": 0.993
+        },
+        {
+          "word": " 3?",
+          "start": 256.24,
+          "end": 256.52,
+          "prob": 0.995
+        },
+        {
+          "word": " Pues",
+          "start": 256.88,
+          "end": 256.98,
+          "prob": 0.77
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "start": 256.98,
+      "end": 261.06,
+      "text": "es el estándar que mide si el agua es segura para regar vegetales o para que vean los animales.",
+      "words": [
+        {
+          "word": " es",
+          "start": 256.98,
+          "end": 257.24,
+          "prob": 0.71
+        },
+        {
+          "word": " el",
+          "start": 257.24,
+          "end": 257.34,
+          "prob": 0.993
+        },
+        {
+          "word": " estándar",
+          "start": 257.34,
+          "end": 257.66,
+          "prob": 0.783
+        },
+        {
+          "word": " que",
+          "start": 257.66,
+          "end": 257.76,
+          "prob": 0.991
+        },
+        {
+          "word": " mide",
+          "start": 257.76,
+          "end": 257.98,
+          "prob": 0.874
+        },
+        {
+          "word": " si",
+          "start": 257.98,
+          "end": 258.2,
+          "prob": 0.955
+        },
+        {
+          "word": " el",
+          "start": 258.2,
+          "end": 258.44,
+          "prob": 0.989
+        },
+        {
+          "word": " agua",
+          "start": 258.44,
+          "end": 258.58,
+          "prob": 0.994
+        },
+        {
+          "word": " es",
+          "start": 258.58,
+          "end": 258.68,
+          "prob": 0.828
+        },
+        {
+          "word": " segura",
+          "start": 258.68,
+          "end": 258.98,
+          "prob": 0.991
+        },
+        {
+          "word": " para",
+          "start": 258.98,
+          "end": 259.2,
+          "prob": 0.989
+        },
+        {
+          "word": " regar",
+          "start": 259.2,
+          "end": 259.48,
+          "prob": 0.934
+        },
+        {
+          "word": " vegetales",
+          "start": 259.48,
+          "end": 260.0,
+          "prob": 0.993
+        },
+        {
+          "word": " o",
+          "start": 260.0,
+          "end": 260.22,
+          "prob": 0.946
+        },
+        {
+          "word": " para",
+          "start": 260.22,
+          "end": 260.44,
+          "prob": 0.96
+        },
+        {
+          "word": " que",
+          "start": 260.44,
+          "end": 260.56,
+          "prob": 0.989
+        },
+        {
+          "word": " vean",
+          "start": 260.56,
+          "end": 260.72,
+          "prob": 0.422
+        },
+        {
+          "word": " los",
+          "start": 260.72,
+          "end": 260.82,
+          "prob": 0.998
+        },
+        {
+          "word": " animales.",
+          "start": 260.82,
+          "end": 261.06,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "start": 261.06,
+      "end": 265.62,
+      "text": "Me resumen, el agua que daba vida ahora era puro veneno con metales pesados.",
+      "words": [
+        {
+          "word": " Me",
+          "start": 261.06,
+          "end": 261.84,
+          "prob": 0.04
+        },
+        {
+          "word": " resumen,",
+          "start": 261.84,
+          "end": 262.14,
+          "prob": 0.912
+        },
+        {
+          "word": " el",
+          "start": 262.46,
+          "end": 262.6,
+          "prob": 0.986
+        },
+        {
+          "word": " agua",
+          "start": 262.6,
+          "end": 262.76,
+          "prob": 0.998
+        },
+        {
+          "word": " que",
+          "start": 262.76,
+          "end": 262.92,
+          "prob": 0.276
+        },
+        {
+          "word": " daba",
+          "start": 262.92,
+          "end": 263.1,
+          "prob": 0.986
+        },
+        {
+          "word": " vida",
+          "start": 263.1,
+          "end": 263.34,
+          "prob": 0.98
+        },
+        {
+          "word": " ahora",
+          "start": 263.34,
+          "end": 263.76,
+          "prob": 0.827
+        },
+        {
+          "word": " era",
+          "start": 263.76,
+          "end": 264.0,
+          "prob": 0.998
+        },
+        {
+          "word": " puro",
+          "start": 264.0,
+          "end": 264.32,
+          "prob": 0.894
+        },
+        {
+          "word": " veneno",
+          "start": 264.32,
+          "end": 264.64,
+          "prob": 0.941
+        },
+        {
+          "word": " con",
+          "start": 264.64,
+          "end": 264.9,
+          "prob": 0.944
+        },
+        {
+          "word": " metales",
+          "start": 264.9,
+          "end": 265.22,
+          "prob": 0.824
+        },
+        {
+          "word": " pesados.",
+          "start": 265.22,
+          "end": 265.62,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "start": 266.6,
+      "end": 271.16,
+      "text": "Pero la audacia de esta empresa iba a otro nivel. Miren esta diferencia entre lo que era legal y lo",
+      "words": [
+        {
+          "word": " Pero",
+          "start": 266.6,
+          "end": 266.84,
+          "prob": 0.974
+        },
+        {
+          "word": " la",
+          "start": 266.84,
+          "end": 266.98,
+          "prob": 0.981
+        },
+        {
+          "word": " audacia",
+          "start": 266.98,
+          "end": 267.36,
+          "prob": 0.934
+        },
+        {
+          "word": " de",
+          "start": 267.36,
+          "end": 267.48,
+          "prob": 0.966
+        },
+        {
+          "word": " esta",
+          "start": 267.48,
+          "end": 267.64,
+          "prob": 0.802
+        },
+        {
+          "word": " empresa",
+          "start": 267.64,
+          "end": 267.86,
+          "prob": 0.997
+        },
+        {
+          "word": " iba",
+          "start": 267.86,
+          "end": 268.24,
+          "prob": 0.978
+        },
+        {
+          "word": " a",
+          "start": 268.24,
+          "end": 268.4,
+          "prob": 0.996
+        },
+        {
+          "word": " otro",
+          "start": 268.4,
+          "end": 268.58,
+          "prob": 0.893
+        },
+        {
+          "word": " nivel.",
+          "start": 268.58,
+          "end": 268.84,
+          "prob": 0.992
+        },
+        {
+          "word": " Miren",
+          "start": 269.34,
+          "end": 269.5,
+          "prob": 0.894
+        },
+        {
+          "word": " esta",
+          "start": 269.5,
+          "end": 269.72,
+          "prob": 0.923
+        },
+        {
+          "word": " diferencia",
+          "start": 269.72,
+          "end": 269.98,
+          "prob": 0.991
+        },
+        {
+          "word": " entre",
+          "start": 269.98,
+          "end": 270.26,
+          "prob": 0.974
+        },
+        {
+          "word": " lo",
+          "start": 270.26,
+          "end": 270.36,
+          "prob": 0.967
+        },
+        {
+          "word": " que",
+          "start": 270.36,
+          "end": 270.46,
+          "prob": 0.997
+        },
+        {
+          "word": " era",
+          "start": 270.46,
+          "end": 270.6,
+          "prob": 0.997
+        },
+        {
+          "word": " legal",
+          "start": 270.6,
+          "end": 270.78,
+          "prob": 0.957
+        },
+        {
+          "word": " y",
+          "start": 270.78,
+          "end": 271.08,
+          "prob": 0.977
+        },
+        {
+          "word": " lo",
+          "start": 271.08,
+          "end": 271.16,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "start": 271.16,
+      "end": 277.36,
+      "text": "que realmente existía. La planta de tratamiento de agua que el estado aprobó debía medir 59.7 metros",
+      "words": [
+        {
+          "word": " que",
+          "start": 271.16,
+          "end": 271.3,
+          "prob": 0.997
+        },
+        {
+          "word": " realmente",
+          "start": 271.3,
+          "end": 271.74,
+          "prob": 0.977
+        },
+        {
+          "word": " existía.",
+          "start": 271.74,
+          "end": 272.28,
+          "prob": 0.99
+        },
+        {
+          "word": " La",
+          "start": 272.9,
+          "end": 272.98,
+          "prob": 0.992
+        },
+        {
+          "word": " planta",
+          "start": 272.98,
+          "end": 273.26,
+          "prob": 0.922
+        },
+        {
+          "word": " de",
+          "start": 273.26,
+          "end": 273.34,
+          "prob": 0.996
+        },
+        {
+          "word": " tratamiento",
+          "start": 273.34,
+          "end": 273.7,
+          "prob": 0.995
+        },
+        {
+          "word": " de",
+          "start": 273.7,
+          "end": 273.92,
+          "prob": 0.992
+        },
+        {
+          "word": " agua",
+          "start": 273.92,
+          "end": 274.12,
+          "prob": 0.996
+        },
+        {
+          "word": " que",
+          "start": 274.12,
+          "end": 274.3,
+          "prob": 0.966
+        },
+        {
+          "word": " el",
+          "start": 274.3,
+          "end": 274.42,
+          "prob": 0.978
+        },
+        {
+          "word": " estado",
+          "start": 274.42,
+          "end": 274.58,
+          "prob": 0.593
+        },
+        {
+          "word": " aprobó",
+          "start": 274.58,
+          "end": 275.0,
+          "prob": 0.944
+        },
+        {
+          "word": " debía",
+          "start": 275.0,
+          "end": 275.52,
+          "prob": 0.859
+        },
+        {
+          "word": " medir",
+          "start": 275.52,
+          "end": 275.78,
+          "prob": 0.941
+        },
+        {
+          "word": " 59",
+          "start": 275.78,
+          "end": 276.26,
+          "prob": 0.975
+        },
+        {
+          "word": ".7",
+          "start": 276.26,
+          "end": 277.02,
+          "prob": 0.973
+        },
+        {
+          "word": " metros",
+          "start": 277.02,
+          "end": 277.36,
+          "prob": 0.858
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "start": 277.36,
+      "end": 284.32,
+      "text": "cuadrados, redondeando 60 metros. Lo que descubrieron, 1.120 metros cuadrados. Construyeron una",
+      "words": [
+        {
+          "word": " cuadrados,",
+          "start": 277.36,
+          "end": 277.84,
+          "prob": 0.991
+        },
+        {
+          "word": " redondeando",
+          "start": 278.3,
+          "end": 278.66,
+          "prob": 0.819
+        },
+        {
+          "word": " 60",
+          "start": 278.66,
+          "end": 279.06,
+          "prob": 0.965
+        },
+        {
+          "word": " metros.",
+          "start": 279.06,
+          "end": 279.44,
+          "prob": 0.994
+        },
+        {
+          "word": " Lo",
+          "start": 280.04,
+          "end": 280.18,
+          "prob": 0.969
+        },
+        {
+          "word": " que",
+          "start": 280.18,
+          "end": 280.28,
+          "prob": 0.999
+        },
+        {
+          "word": " descubrieron,",
+          "start": 280.28,
+          "end": 280.72,
+          "prob": 0.995
+        },
+        {
+          "word": " 1",
+          "start": 281.1,
+          "end": 281.38,
+          "prob": 0.306
+        },
+        {
+          "word": ".120",
+          "start": 281.38,
+          "end": 282.14,
+          "prob": 0.775
+        },
+        {
+          "word": " metros",
+          "start": 282.14,
+          "end": 282.66,
+          "prob": 0.995
+        },
+        {
+          "word": " cuadrados.",
+          "start": 282.66,
+          "end": 283.08,
+          "prob": 0.989
+        },
+        {
+          "word": " Construyeron",
+          "start": 283.7,
+          "end": 284.18,
+          "prob": 0.977
+        },
+        {
+          "word": " una",
+          "start": 284.18,
+          "end": 284.32,
+          "prob": 0.769
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "start": 284.32,
+      "end": 290.46,
+      "text": "infraestructura casi 20 veces más grande del límite legal. Y ojo, se enteraron de estos recién meses",
+      "words": [
+        {
+          "word": " infraestructura",
+          "start": 284.32,
+          "end": 284.8,
+          "prob": 0.987
+        },
+        {
+          "word": " casi",
+          "start": 284.8,
+          "end": 285.02,
+          "prob": 0.99
+        },
+        {
+          "word": " 20",
+          "start": 285.02,
+          "end": 285.42,
+          "prob": 0.984
+        },
+        {
+          "word": " veces",
+          "start": 285.42,
+          "end": 285.84,
+          "prob": 0.997
+        },
+        {
+          "word": " más",
+          "start": 285.84,
+          "end": 286.02,
+          "prob": 0.992
+        },
+        {
+          "word": " grande",
+          "start": 286.02,
+          "end": 286.28,
+          "prob": 0.992
+        },
+        {
+          "word": " del",
+          "start": 286.28,
+          "end": 286.5,
+          "prob": 0.588
+        },
+        {
+          "word": " límite",
+          "start": 286.5,
+          "end": 286.78,
+          "prob": 0.906
+        },
+        {
+          "word": " legal.",
+          "start": 286.78,
+          "end": 287.04,
+          "prob": 0.991
+        },
+        {
+          "word": " Y",
+          "start": 288.0,
+          "end": 288.16,
+          "prob": 0.966
+        },
+        {
+          "word": " ojo,",
+          "start": 288.16,
+          "end": 288.42,
+          "prob": 0.856
+        },
+        {
+          "word": " se",
+          "start": 288.66,
+          "end": 288.82,
+          "prob": 0.878
+        },
+        {
+          "word": " enteraron",
+          "start": 288.82,
+          "end": 289.22,
+          "prob": 0.977
+        },
+        {
+          "word": " de",
+          "start": 289.22,
+          "end": 289.38,
+          "prob": 0.994
+        },
+        {
+          "word": " estos",
+          "start": 289.38,
+          "end": 289.66,
+          "prob": 0.461
+        },
+        {
+          "word": " recién",
+          "start": 289.66,
+          "end": 290.18,
+          "prob": 0.767
+        },
+        {
+          "word": " meses",
+          "start": 290.18,
+          "end": 290.46,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "start": 290.46,
+      "end": 295.36,
+      "text": "después del lérame. Tuvieron que mandar drones especializados en julio de 2025 para mapear",
+      "words": [
+        {
+          "word": " después",
+          "start": 290.46,
+          "end": 290.72,
+          "prob": 0.063
+        },
+        {
+          "word": " del",
+          "start": 290.72,
+          "end": 290.96,
+          "prob": 0.959
+        },
+        {
+          "word": " lérame.",
+          "start": 290.96,
+          "end": 291.26,
+          "prob": 0.569
+        },
+        {
+          "word": " Tuvieron",
+          "start": 291.66,
+          "end": 292.0,
+          "prob": 0.842
+        },
+        {
+          "word": " que",
+          "start": 292.0,
+          "end": 292.12,
+          "prob": 0.998
+        },
+        {
+          "word": " mandar",
+          "start": 292.12,
+          "end": 292.32,
+          "prob": 0.667
+        },
+        {
+          "word": " drones",
+          "start": 292.32,
+          "end": 292.62,
+          "prob": 0.972
+        },
+        {
+          "word": " especializados",
+          "start": 292.62,
+          "end": 293.28,
+          "prob": 0.975
+        },
+        {
+          "word": " en",
+          "start": 293.28,
+          "end": 293.46,
+          "prob": 0.979
+        },
+        {
+          "word": " julio",
+          "start": 293.46,
+          "end": 293.72,
+          "prob": 0.942
+        },
+        {
+          "word": " de",
+          "start": 293.72,
+          "end": 293.84,
+          "prob": 0.991
+        },
+        {
+          "word": " 2025",
+          "start": 293.84,
+          "end": 294.46,
+          "prob": 0.873
+        },
+        {
+          "word": " para",
+          "start": 294.46,
+          "end": 295.04,
+          "prob": 0.921
+        },
+        {
+          "word": " mapear",
+          "start": 295.04,
+          "end": 295.36,
+          "prob": 0.865
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "start": 295.36,
+      "end": 300.54,
+      "text": "todo desde el cielo. Y ahí el OFA descubre que 9 componentes mineros distintos superaban la",
+      "words": [
+        {
+          "word": " todo",
+          "start": 295.36,
+          "end": 295.58,
+          "prob": 0.984
+        },
+        {
+          "word": " desde",
+          "start": 295.58,
+          "end": 295.86,
+          "prob": 0.97
+        },
+        {
+          "word": " el",
+          "start": 295.86,
+          "end": 296.06,
+          "prob": 0.988
+        },
+        {
+          "word": " cielo.",
+          "start": 296.06,
+          "end": 296.24,
+          "prob": 0.993
+        },
+        {
+          "word": " Y",
+          "start": 296.64,
+          "end": 296.72,
+          "prob": 0.883
+        },
+        {
+          "word": " ahí",
+          "start": 296.72,
+          "end": 296.88,
+          "prob": 0.904
+        },
+        {
+          "word": " el",
+          "start": 296.88,
+          "end": 297.02,
+          "prob": 0.76
+        },
+        {
+          "word": " OFA",
+          "start": 297.02,
+          "end": 297.32,
+          "prob": 0.614
+        },
+        {
+          "word": " descubre",
+          "start": 297.32,
+          "end": 297.76,
+          "prob": 0.981
+        },
+        {
+          "word": " que",
+          "start": 297.76,
+          "end": 297.9,
+          "prob": 0.997
+        },
+        {
+          "word": " 9",
+          "start": 297.9,
+          "end": 298.3,
+          "prob": 0.443
+        },
+        {
+          "word": " componentes",
+          "start": 298.3,
+          "end": 299.08,
+          "prob": 0.95
+        },
+        {
+          "word": " mineros",
+          "start": 299.08,
+          "end": 299.32,
+          "prob": 0.802
+        },
+        {
+          "word": " distintos",
+          "start": 299.32,
+          "end": 299.62,
+          "prob": 0.968
+        },
+        {
+          "word": " superaban",
+          "start": 299.62,
+          "end": 300.42,
+          "prob": 0.964
+        },
+        {
+          "word": " la",
+          "start": 300.42,
+          "end": 300.54,
+          "prob": 0.927
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "start": 300.54,
+      "end": 306.02,
+      "text": "autorizado en más de un 30%. Armaron una mega operación minera ilegal a plena luz del día frente",
+      "words": [
+        {
+          "word": " autorizado",
+          "start": 300.54,
+          "end": 300.96,
+          "prob": 0.934
+        },
+        {
+          "word": " en",
+          "start": 300.96,
+          "end": 301.18,
+          "prob": 0.988
+        },
+        {
+          "word": " más",
+          "start": 301.18,
+          "end": 301.28,
+          "prob": 0.971
+        },
+        {
+          "word": " de",
+          "start": 301.28,
+          "end": 301.38,
+          "prob": 0.999
+        },
+        {
+          "word": " un",
+          "start": 301.38,
+          "end": 301.46,
+          "prob": 0.877
+        },
+        {
+          "word": " 30%.",
+          "start": 301.46,
+          "end": 302.5,
+          "prob": 0.746
+        },
+        {
+          "word": " Armaron",
+          "start": 302.5,
+          "end": 303.18,
+          "prob": 0.926
+        },
+        {
+          "word": " una",
+          "start": 303.18,
+          "end": 303.42,
+          "prob": 0.984
+        },
+        {
+          "word": " mega",
+          "start": 303.42,
+          "end": 303.8,
+          "prob": 0.844
+        },
+        {
+          "word": " operación",
+          "start": 303.8,
+          "end": 304.16,
+          "prob": 0.783
+        },
+        {
+          "word": " minera",
+          "start": 304.16,
+          "end": 304.42,
+          "prob": 0.937
+        },
+        {
+          "word": " ilegal",
+          "start": 304.42,
+          "end": 304.76,
+          "prob": 0.905
+        },
+        {
+          "word": " a",
+          "start": 304.76,
+          "end": 304.9,
+          "prob": 0.896
+        },
+        {
+          "word": " plena",
+          "start": 304.9,
+          "end": 305.16,
+          "prob": 0.859
+        },
+        {
+          "word": " luz",
+          "start": 305.16,
+          "end": 305.3,
+          "prob": 0.997
+        },
+        {
+          "word": " del",
+          "start": 305.3,
+          "end": 305.44,
+          "prob": 0.99
+        },
+        {
+          "word": " día",
+          "start": 305.44,
+          "end": 305.66,
+          "prob": 0.976
+        },
+        {
+          "word": " frente",
+          "start": 305.66,
+          "end": 306.02,
+          "prob": 0.856
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "start": 306.02,
+      "end": 313.34,
+      "text": "a las narices de un estado que, por lo visto, no miraba. Sección 5. ¿Cómo el estado falló? Y esto",
+      "words": [
+        {
+          "word": " a",
+          "start": 306.02,
+          "end": 306.18,
+          "prob": 0.987
+        },
+        {
+          "word": " las",
+          "start": 306.18,
+          "end": 306.28,
+          "prob": 0.994
+        },
+        {
+          "word": " narices",
+          "start": 306.28,
+          "end": 306.62,
+          "prob": 0.968
+        },
+        {
+          "word": " de",
+          "start": 306.62,
+          "end": 306.76,
+          "prob": 0.994
+        },
+        {
+          "word": " un",
+          "start": 306.76,
+          "end": 306.88,
+          "prob": 0.996
+        },
+        {
+          "word": " estado",
+          "start": 306.88,
+          "end": 307.1,
+          "prob": 0.912
+        },
+        {
+          "word": " que,",
+          "start": 307.1,
+          "end": 307.34,
+          "prob": 0.98
+        },
+        {
+          "word": " por",
+          "start": 307.44,
+          "end": 307.68,
+          "prob": 0.998
+        },
+        {
+          "word": " lo",
+          "start": 307.68,
+          "end": 307.78,
+          "prob": 0.975
+        },
+        {
+          "word": " visto,",
+          "start": 307.78,
+          "end": 308.0,
+          "prob": 0.972
+        },
+        {
+          "word": " no",
+          "start": 308.34,
+          "end": 308.44,
+          "prob": 0.966
+        },
+        {
+          "word": " miraba.",
+          "start": 308.44,
+          "end": 308.7,
+          "prob": 0.989
+        },
+        {
+          "word": " Sección",
+          "start": 309.82,
+          "end": 310.16,
+          "prob": 0.593
+        },
+        {
+          "word": " 5.",
+          "start": 310.16,
+          "end": 310.52,
+          "prob": 0.947
+        },
+        {
+          "word": " ¿Cómo",
+          "start": 311.18,
+          "end": 311.4,
+          "prob": 0.893
+        },
+        {
+          "word": " el",
+          "start": 311.4,
+          "end": 311.56,
+          "prob": 0.96
+        },
+        {
+          "word": " estado",
+          "start": 311.56,
+          "end": 311.82,
+          "prob": 0.713
+        },
+        {
+          "word": " falló?",
+          "start": 311.82,
+          "end": 312.18,
+          "prob": 0.947
+        },
+        {
+          "word": " Y",
+          "start": 312.96,
+          "end": 313.16,
+          "prob": 0.9
+        },
+        {
+          "word": " esto",
+          "start": 313.16,
+          "end": 313.34,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "start": 313.34,
+      "end": 317.6,
+      "text": "nos lleva al punto central de esta explicación. Si están aplastando glaciares y construyendo",
+      "words": [
+        {
+          "word": " nos",
+          "start": 313.34,
+          "end": 313.48,
+          "prob": 0.999
+        },
+        {
+          "word": " lleva",
+          "start": 313.48,
+          "end": 313.64,
+          "prob": 0.995
+        },
+        {
+          "word": " al",
+          "start": 313.64,
+          "end": 313.86,
+          "prob": 0.972
+        },
+        {
+          "word": " punto",
+          "start": 313.86,
+          "end": 314.06,
+          "prob": 0.993
+        },
+        {
+          "word": " central",
+          "start": 314.06,
+          "end": 314.44,
+          "prob": 0.993
+        },
+        {
+          "word": " de",
+          "start": 314.44,
+          "end": 314.58,
+          "prob": 0.814
+        },
+        {
+          "word": " esta",
+          "start": 314.58,
+          "end": 314.7,
+          "prob": 0.909
+        },
+        {
+          "word": " explicación.",
+          "start": 314.7,
+          "end": 315.16,
+          "prob": 0.997
+        },
+        {
+          "word": " Si",
+          "start": 315.6,
+          "end": 315.84,
+          "prob": 0.602
+        },
+        {
+          "word": " están",
+          "start": 315.84,
+          "end": 316.02,
+          "prob": 0.981
+        },
+        {
+          "word": " aplastando",
+          "start": 316.02,
+          "end": 316.48,
+          "prob": 0.989
+        },
+        {
+          "word": " glaciares",
+          "start": 316.48,
+          "end": 316.98,
+          "prob": 0.668
+        },
+        {
+          "word": " y",
+          "start": 316.98,
+          "end": 317.12,
+          "prob": 0.986
+        },
+        {
+          "word": " construyendo",
+          "start": 317.12,
+          "end": 317.6,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "start": 317.6,
+      "end": 322.74,
+      "text": "mega plantas ilegales, donde diáblos estaban las autoridades. Esta es la anatomía del fracasso",
+      "words": [
+        {
+          "word": " mega",
+          "start": 317.6,
+          "end": 317.84,
+          "prob": 0.077
+        },
+        {
+          "word": " plantas",
+          "start": 317.84,
+          "end": 318.2,
+          "prob": 0.808
+        },
+        {
+          "word": " ilegales,",
+          "start": 318.2,
+          "end": 318.64,
+          "prob": 0.743
+        },
+        {
+          "word": " donde",
+          "start": 319.04,
+          "end": 319.22,
+          "prob": 0.948
+        },
+        {
+          "word": " diáblos",
+          "start": 319.22,
+          "end": 319.6,
+          "prob": 0.689
+        },
+        {
+          "word": " estaban",
+          "start": 319.6,
+          "end": 319.84,
+          "prob": 0.96
+        },
+        {
+          "word": " las",
+          "start": 319.84,
+          "end": 319.96,
+          "prob": 0.99
+        },
+        {
+          "word": " autoridades.",
+          "start": 319.96,
+          "end": 320.38,
+          "prob": 0.999
+        },
+        {
+          "word": " Esta",
+          "start": 321.04,
+          "end": 321.46,
+          "prob": 0.903
+        },
+        {
+          "word": " es",
+          "start": 321.46,
+          "end": 321.68,
+          "prob": 0.991
+        },
+        {
+          "word": " la",
+          "start": 321.68,
+          "end": 321.8,
+          "prob": 0.996
+        },
+        {
+          "word": " anatomía",
+          "start": 321.8,
+          "end": 322.2,
+          "prob": 0.989
+        },
+        {
+          "word": " del",
+          "start": 322.2,
+          "end": 322.38,
+          "prob": 0.93
+        },
+        {
+          "word": " fracasso",
+          "start": 322.38,
+          "end": 322.74,
+          "prob": 0.84
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "start": 322.74,
+      "end": 328.22,
+      "text": "estatal. El OFA hizo supervisión en 2024 que literalmente se quedaron años travadas en la",
+      "words": [
+        {
+          "word": " estatal.",
+          "start": 322.74,
+          "end": 323.04,
+          "prob": 0.971
+        },
+        {
+          "word": " El",
+          "start": 323.54,
+          "end": 323.8,
+          "prob": 0.965
+        },
+        {
+          "word": " OFA",
+          "start": 323.8,
+          "end": 324.24,
+          "prob": 0.398
+        },
+        {
+          "word": " hizo",
+          "start": 324.24,
+          "end": 324.6,
+          "prob": 0.546
+        },
+        {
+          "word": " supervisión",
+          "start": 324.6,
+          "end": 325.1,
+          "prob": 0.514
+        },
+        {
+          "word": " en",
+          "start": 325.1,
+          "end": 325.28,
+          "prob": 0.941
+        },
+        {
+          "word": " 2024",
+          "start": 325.28,
+          "end": 325.68,
+          "prob": 0.946
+        },
+        {
+          "word": " que",
+          "start": 325.68,
+          "end": 326.08,
+          "prob": 0.651
+        },
+        {
+          "word": " literalmente",
+          "start": 326.08,
+          "end": 326.64,
+          "prob": 0.823
+        },
+        {
+          "word": " se",
+          "start": 326.64,
+          "end": 326.82,
+          "prob": 0.991
+        },
+        {
+          "word": " quedaron",
+          "start": 326.82,
+          "end": 327.12,
+          "prob": 0.996
+        },
+        {
+          "word": " años",
+          "start": 327.12,
+          "end": 327.5,
+          "prob": 0.899
+        },
+        {
+          "word": " travadas",
+          "start": 327.5,
+          "end": 327.96,
+          "prob": 0.715
+        },
+        {
+          "word": " en",
+          "start": 327.96,
+          "end": 328.14,
+          "prob": 0.993
+        },
+        {
+          "word": " la",
+          "start": 328.14,
+          "end": 328.22,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "start": 328.22,
+      "end": 332.68,
+      "text": "fase de análisis de resultados. Cuando fue la emergencia en febrero, simplemente sumaron los",
+      "words": [
+        {
+          "word": " fase",
+          "start": 328.22,
+          "end": 328.46,
+          "prob": 0.34
+        },
+        {
+          "word": " de",
+          "start": 328.46,
+          "end": 328.66,
+          "prob": 0.296
+        },
+        {
+          "word": " análisis",
+          "start": 328.66,
+          "end": 329.48,
+          "prob": 0.979
+        },
+        {
+          "word": " de",
+          "start": 329.48,
+          "end": 329.6,
+          "prob": 0.99
+        },
+        {
+          "word": " resultados.",
+          "start": 329.6,
+          "end": 330.08,
+          "prob": 0.997
+        },
+        {
+          "word": " Cuando",
+          "start": 330.58,
+          "end": 330.76,
+          "prob": 0.992
+        },
+        {
+          "word": " fue",
+          "start": 330.76,
+          "end": 330.9,
+          "prob": 0.975
+        },
+        {
+          "word": " la",
+          "start": 330.9,
+          "end": 330.98,
+          "prob": 0.86
+        },
+        {
+          "word": " emergencia",
+          "start": 330.98,
+          "end": 331.28,
+          "prob": 0.956
+        },
+        {
+          "word": " en",
+          "start": 331.28,
+          "end": 331.4,
+          "prob": 0.964
+        },
+        {
+          "word": " febrero,",
+          "start": 331.4,
+          "end": 331.7,
+          "prob": 0.936
+        },
+        {
+          "word": " simplemente",
+          "start": 332.06,
+          "end": 332.18,
+          "prob": 0.974
+        },
+        {
+          "word": " sumaron",
+          "start": 332.18,
+          "end": 332.52,
+          "prob": 0.991
+        },
+        {
+          "word": " los",
+          "start": 332.52,
+          "end": 332.68,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "start": 332.68,
+      "end": 337.96,
+      "text": "reportes a la pila de trámites. Jamás dictaron una sanción firme para parar la mina. La autoridad",
+      "words": [
+        {
+          "word": " reportes",
+          "start": 332.68,
+          "end": 333.1,
+          "prob": 0.95
+        },
+        {
+          "word": " a",
+          "start": 333.1,
+          "end": 333.2,
+          "prob": 0.978
+        },
+        {
+          "word": " la",
+          "start": 333.2,
+          "end": 333.28,
+          "prob": 0.983
+        },
+        {
+          "word": " pila",
+          "start": 333.28,
+          "end": 333.48,
+          "prob": 0.824
+        },
+        {
+          "word": " de",
+          "start": 333.48,
+          "end": 333.56,
+          "prob": 0.993
+        },
+        {
+          "word": " trámites.",
+          "start": 333.56,
+          "end": 333.9,
+          "prob": 0.947
+        },
+        {
+          "word": " Jamás",
+          "start": 334.32,
+          "end": 334.74,
+          "prob": 0.946
+        },
+        {
+          "word": " dictaron",
+          "start": 334.74,
+          "end": 335.1,
+          "prob": 0.986
+        },
+        {
+          "word": " una",
+          "start": 335.1,
+          "end": 335.3,
+          "prob": 0.997
+        },
+        {
+          "word": " sanción",
+          "start": 335.3,
+          "end": 335.58,
+          "prob": 0.678
+        },
+        {
+          "word": " firme",
+          "start": 335.58,
+          "end": 335.94,
+          "prob": 0.981
+        },
+        {
+          "word": " para",
+          "start": 335.94,
+          "end": 336.18,
+          "prob": 0.984
+        },
+        {
+          "word": " parar",
+          "start": 336.18,
+          "end": 336.4,
+          "prob": 0.918
+        },
+        {
+          "word": " la",
+          "start": 336.4,
+          "end": 336.56,
+          "prob": 0.95
+        },
+        {
+          "word": " mina.",
+          "start": 336.56,
+          "end": 336.72,
+          "prob": 0.822
+        },
+        {
+          "word": " La",
+          "start": 337.52,
+          "end": 337.64,
+          "prob": 0.977
+        },
+        {
+          "word": " autoridad",
+          "start": 337.64,
+          "end": 337.96,
+          "prob": 0.909
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "start": 337.96,
+      "end": 342.74,
+      "text": "nacional del agua, aferrada formalismos, se negó a proteger fuentes de agua super vulnerables. Y lo",
+      "words": [
+        {
+          "word": " nacional",
+          "start": 337.96,
+          "end": 338.3,
+          "prob": 0.989
+        },
+        {
+          "word": " del",
+          "start": 338.3,
+          "end": 338.46,
+          "prob": 0.801
+        },
+        {
+          "word": " agua,",
+          "start": 338.46,
+          "end": 338.7,
+          "prob": 0.978
+        },
+        {
+          "word": " aferrada",
+          "start": 338.92,
+          "end": 339.14,
+          "prob": 0.627
+        },
+        {
+          "word": " formalismos,",
+          "start": 339.14,
+          "end": 339.82,
+          "prob": 0.772
+        },
+        {
+          "word": " se",
+          "start": 339.98,
+          "end": 340.0,
+          "prob": 0.972
+        },
+        {
+          "word": " negó",
+          "start": 340.0,
+          "end": 340.12,
+          "prob": 0.774
+        },
+        {
+          "word": " a",
+          "start": 340.12,
+          "end": 340.26,
+          "prob": 0.996
+        },
+        {
+          "word": " proteger",
+          "start": 340.26,
+          "end": 340.54,
+          "prob": 0.931
+        },
+        {
+          "word": " fuentes",
+          "start": 340.54,
+          "end": 340.9,
+          "prob": 0.993
+        },
+        {
+          "word": " de",
+          "start": 340.9,
+          "end": 341.06,
+          "prob": 0.998
+        },
+        {
+          "word": " agua",
+          "start": 341.06,
+          "end": 341.2,
+          "prob": 0.536
+        },
+        {
+          "word": " super",
+          "start": 341.2,
+          "end": 341.58,
+          "prob": 0.702
+        },
+        {
+          "word": " vulnerables.",
+          "start": 341.58,
+          "end": 342.1,
+          "prob": 0.865
+        },
+        {
+          "word": " Y",
+          "start": 342.56,
+          "end": 342.68,
+          "prob": 0.956
+        },
+        {
+          "word": " lo",
+          "start": 342.68,
+          "end": 342.74,
+          "prob": 0.922
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "start": 342.74,
+      "end": 347.0,
+      "text": "más frustrante de todo, las comunidades llevaban semanas suplicando en asambleas que el estado",
+      "words": [
+        {
+          "word": " más",
+          "start": 342.74,
+          "end": 342.9,
+          "prob": 0.993
+        },
+        {
+          "word": " frustrante",
+          "start": 342.9,
+          "end": 343.16,
+          "prob": 0.891
+        },
+        {
+          "word": " de",
+          "start": 343.16,
+          "end": 343.34,
+          "prob": 0.987
+        },
+        {
+          "word": " todo,",
+          "start": 343.34,
+          "end": 343.54,
+          "prob": 0.996
+        },
+        {
+          "word": " las",
+          "start": 343.88,
+          "end": 344.04,
+          "prob": 0.99
+        },
+        {
+          "word": " comunidades",
+          "start": 344.04,
+          "end": 344.4,
+          "prob": 0.997
+        },
+        {
+          "word": " llevaban",
+          "start": 344.4,
+          "end": 344.8,
+          "prob": 0.988
+        },
+        {
+          "word": " semanas",
+          "start": 344.8,
+          "end": 345.26,
+          "prob": 0.996
+        },
+        {
+          "word": " suplicando",
+          "start": 345.26,
+          "end": 346.08,
+          "prob": 0.86
+        },
+        {
+          "word": " en",
+          "start": 346.08,
+          "end": 346.16,
+          "prob": 0.973
+        },
+        {
+          "word": " asambleas",
+          "start": 346.16,
+          "end": 346.56,
+          "prob": 0.908
+        },
+        {
+          "word": " que",
+          "start": 346.56,
+          "end": 346.72,
+          "prob": 0.976
+        },
+        {
+          "word": " el",
+          "start": 346.72,
+          "end": 346.8,
+          "prob": 0.984
+        },
+        {
+          "word": " estado",
+          "start": 346.8,
+          "end": 347.0,
+          "prob": 0.64
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "start": 347.0,
+      "end": 352.4,
+      "text": "interviniera antes de que ocurrir a la catástrofe. Y fueron ignoradas. La ironía que quedó plasmada en",
+      "words": [
+        {
+          "word": " interviniera",
+          "start": 347.0,
+          "end": 347.54,
+          "prob": 0.579
+        },
+        {
+          "word": " antes",
+          "start": 347.54,
+          "end": 347.9,
+          "prob": 0.903
+        },
+        {
+          "word": " de",
+          "start": 347.9,
+          "end": 348.0,
+          "prob": 0.982
+        },
+        {
+          "word": " que",
+          "start": 348.0,
+          "end": 348.08,
+          "prob": 0.949
+        },
+        {
+          "word": " ocurrir",
+          "start": 348.08,
+          "end": 348.38,
+          "prob": 0.838
+        },
+        {
+          "word": " a",
+          "start": 348.38,
+          "end": 348.48,
+          "prob": 0.935
+        },
+        {
+          "word": " la",
+          "start": 348.48,
+          "end": 348.56,
+          "prob": 0.967
+        },
+        {
+          "word": " catástrofe.",
+          "start": 348.56,
+          "end": 349.06,
+          "prob": 0.948
+        },
+        {
+          "word": " Y",
+          "start": 349.42,
+          "end": 349.48,
+          "prob": 0.849
+        },
+        {
+          "word": " fueron",
+          "start": 349.48,
+          "end": 349.66,
+          "prob": 0.973
+        },
+        {
+          "word": " ignoradas.",
+          "start": 349.66,
+          "end": 350.1,
+          "prob": 0.986
+        },
+        {
+          "word": " La",
+          "start": 351.04,
+          "end": 351.14,
+          "prob": 0.932
+        },
+        {
+          "word": " ironía",
+          "start": 351.14,
+          "end": 351.56,
+          "prob": 0.801
+        },
+        {
+          "word": " que",
+          "start": 351.56,
+          "end": 351.68,
+          "prob": 0.974
+        },
+        {
+          "word": " quedó",
+          "start": 351.68,
+          "end": 351.92,
+          "prob": 0.995
+        },
+        {
+          "word": " plasmada",
+          "start": 351.92,
+          "end": 352.26,
+          "prob": 0.904
+        },
+        {
+          "word": " en",
+          "start": 352.26,
+          "end": 352.4,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "start": 352.4,
+      "end": 356.88,
+      "text": "este documento oficial es tremenda. Si le en la sección de las supervisiones de agosto, el trámite",
+      "words": [
+        {
+          "word": " este",
+          "start": 352.4,
+          "end": 352.56,
+          "prob": 0.968
+        },
+        {
+          "word": " documento",
+          "start": 352.56,
+          "end": 352.96,
+          "prob": 0.998
+        },
+        {
+          "word": " oficial",
+          "start": 352.96,
+          "end": 353.26,
+          "prob": 0.996
+        },
+        {
+          "word": " es",
+          "start": 353.26,
+          "end": 353.64,
+          "prob": 0.949
+        },
+        {
+          "word": " tremenda.",
+          "start": 353.64,
+          "end": 354.3,
+          "prob": 0.965
+        },
+        {
+          "word": " Si",
+          "start": 354.78,
+          "end": 354.88,
+          "prob": 0.651
+        },
+        {
+          "word": " le",
+          "start": 354.88,
+          "end": 354.98,
+          "prob": 0.235
+        },
+        {
+          "word": " en",
+          "start": 354.98,
+          "end": 355.04,
+          "prob": 0.647
+        },
+        {
+          "word": " la",
+          "start": 355.04,
+          "end": 355.1,
+          "prob": 0.971
+        },
+        {
+          "word": " sección",
+          "start": 355.1,
+          "end": 355.32,
+          "prob": 0.988
+        },
+        {
+          "word": " de",
+          "start": 355.32,
+          "end": 355.44,
+          "prob": 0.991
+        },
+        {
+          "word": " las",
+          "start": 355.44,
+          "end": 355.52,
+          "prob": 0.91
+        },
+        {
+          "word": " supervisiones",
+          "start": 355.52,
+          "end": 355.9,
+          "prob": 0.868
+        },
+        {
+          "word": " de",
+          "start": 355.9,
+          "end": 356.04,
+          "prob": 0.977
+        },
+        {
+          "word": " agosto,",
+          "start": 356.04,
+          "end": 356.34,
+          "prob": 0.758
+        },
+        {
+          "word": " el",
+          "start": 356.54,
+          "end": 356.64,
+          "prob": 0.937
+        },
+        {
+          "word": " trámite",
+          "start": 356.64,
+          "end": 356.88,
+          "prob": 0.888
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "start": 356.88,
+      "end": 362.14,
+      "text": "figura y sito textualmente, en etapa de análisis de resultados. Mientras los funcionarios se",
+      "words": [
+        {
+          "word": " figura",
+          "start": 356.88,
+          "end": 357.24,
+          "prob": 0.939
+        },
+        {
+          "word": " y",
+          "start": 357.24,
+          "end": 357.54,
+          "prob": 0.557
+        },
+        {
+          "word": " sito",
+          "start": 357.54,
+          "end": 357.78,
+          "prob": 0.453
+        },
+        {
+          "word": " textualmente,",
+          "start": 357.78,
+          "end": 358.3,
+          "prob": 0.986
+        },
+        {
+          "word": " en",
+          "start": 358.72,
+          "end": 358.84,
+          "prob": 0.98
+        },
+        {
+          "word": " etapa",
+          "start": 358.84,
+          "end": 359.24,
+          "prob": 0.976
+        },
+        {
+          "word": " de",
+          "start": 359.24,
+          "end": 359.42,
+          "prob": 0.996
+        },
+        {
+          "word": " análisis",
+          "start": 359.42,
+          "end": 359.88,
+          "prob": 0.99
+        },
+        {
+          "word": " de",
+          "start": 359.88,
+          "end": 360.02,
+          "prob": 0.97
+        },
+        {
+          "word": " resultados.",
+          "start": 360.02,
+          "end": 360.5,
+          "prob": 0.997
+        },
+        {
+          "word": " Mientras",
+          "start": 361.2,
+          "end": 361.42,
+          "prob": 0.811
+        },
+        {
+          "word": " los",
+          "start": 361.42,
+          "end": 361.58,
+          "prob": 0.992
+        },
+        {
+          "word": " funcionarios",
+          "start": 361.58,
+          "end": 361.96,
+          "prob": 0.985
+        },
+        {
+          "word": " se",
+          "start": 361.96,
+          "end": 362.14,
+          "prob": 0.951
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "start": 362.14,
+      "end": 366.86,
+      "text": "evaluaban papeles en sus escritorios, el cianuro ya estaba bajando por el río. Es un ciclo eterno de",
+      "words": [
+        {
+          "word": " evaluaban",
+          "start": 362.14,
+          "end": 362.4,
+          "prob": 0.693
+        },
+        {
+          "word": " papeles",
+          "start": 362.4,
+          "end": 362.74,
+          "prob": 0.777
+        },
+        {
+          "word": " en",
+          "start": 362.74,
+          "end": 362.9,
+          "prob": 0.996
+        },
+        {
+          "word": " sus",
+          "start": 362.9,
+          "end": 363.02,
+          "prob": 0.981
+        },
+        {
+          "word": " escritorios,",
+          "start": 363.02,
+          "end": 363.48,
+          "prob": 0.916
+        },
+        {
+          "word": " el",
+          "start": 363.8,
+          "end": 363.9,
+          "prob": 0.98
+        },
+        {
+          "word": " cianuro",
+          "start": 363.9,
+          "end": 364.2,
+          "prob": 0.777
+        },
+        {
+          "word": " ya",
+          "start": 364.2,
+          "end": 364.48,
+          "prob": 0.97
+        },
+        {
+          "word": " estaba",
+          "start": 364.48,
+          "end": 364.7,
+          "prob": 0.944
+        },
+        {
+          "word": " bajando",
+          "start": 364.7,
+          "end": 365.02,
+          "prob": 0.992
+        },
+        {
+          "word": " por",
+          "start": 365.02,
+          "end": 365.18,
+          "prob": 0.996
+        },
+        {
+          "word": " el",
+          "start": 365.18,
+          "end": 365.32,
+          "prob": 0.995
+        },
+        {
+          "word": " río.",
+          "start": 365.32,
+          "end": 365.54,
+          "prob": 0.963
+        },
+        {
+          "word": " Es",
+          "start": 366.02,
+          "end": 366.16,
+          "prob": 0.967
+        },
+        {
+          "word": " un",
+          "start": 366.16,
+          "end": 366.24,
+          "prob": 0.999
+        },
+        {
+          "word": " ciclo",
+          "start": 366.24,
+          "end": 366.44,
+          "prob": 0.971
+        },
+        {
+          "word": " eterno",
+          "start": 366.44,
+          "end": 366.78,
+          "prob": 0.98
+        },
+        {
+          "word": " de",
+          "start": 366.78,
+          "end": 366.86,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "start": 366.86,
+      "end": 371.52,
+      "text": "burocracia que no sirvió para proteger ninguna sola gota de agua. Entonces, la gran conclusión",
+      "words": [
+        {
+          "word": " burocracia",
+          "start": 366.86,
+          "end": 367.34,
+          "prob": 0.945
+        },
+        {
+          "word": " que",
+          "start": 367.34,
+          "end": 367.52,
+          "prob": 0.76
+        },
+        {
+          "word": " no",
+          "start": 367.52,
+          "end": 367.62,
+          "prob": 0.926
+        },
+        {
+          "word": " sirvió",
+          "start": 367.62,
+          "end": 367.78,
+          "prob": 0.876
+        },
+        {
+          "word": " para",
+          "start": 367.78,
+          "end": 367.96,
+          "prob": 0.994
+        },
+        {
+          "word": " proteger",
+          "start": 367.96,
+          "end": 368.28,
+          "prob": 0.964
+        },
+        {
+          "word": " ninguna",
+          "start": 368.28,
+          "end": 368.62,
+          "prob": 0.764
+        },
+        {
+          "word": " sola",
+          "start": 368.62,
+          "end": 368.84,
+          "prob": 0.888
+        },
+        {
+          "word": " gota",
+          "start": 368.84,
+          "end": 369.1,
+          "prob": 0.906
+        },
+        {
+          "word": " de",
+          "start": 369.1,
+          "end": 369.2,
+          "prob": 0.998
+        },
+        {
+          "word": " agua.",
+          "start": 369.2,
+          "end": 369.38,
+          "prob": 0.999
+        },
+        {
+          "word": " Entonces,",
+          "start": 370.24,
+          "end": 370.56,
+          "prob": 0.934
+        },
+        {
+          "word": " la",
+          "start": 370.76,
+          "end": 370.84,
+          "prob": 0.994
+        },
+        {
+          "word": " gran",
+          "start": 370.84,
+          "end": 371.04,
+          "prob": 0.99
+        },
+        {
+          "word": " conclusión",
+          "start": 371.04,
+          "end": 371.52,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "start": 371.52,
+      "end": 376.82,
+      "text": "que salta la vista al revisar toda esta montaña de papeles y peritajes es súper clara. El papeléo",
+      "words": [
+        {
+          "word": " que",
+          "start": 371.52,
+          "end": 371.64,
+          "prob": 0.995
+        },
+        {
+          "word": " salta",
+          "start": 371.64,
+          "end": 371.88,
+          "prob": 0.961
+        },
+        {
+          "word": " la",
+          "start": 371.88,
+          "end": 372.0,
+          "prob": 0.814
+        },
+        {
+          "word": " vista",
+          "start": 372.0,
+          "end": 372.22,
+          "prob": 0.982
+        },
+        {
+          "word": " al",
+          "start": 372.22,
+          "end": 372.44,
+          "prob": 0.948
+        },
+        {
+          "word": " revisar",
+          "start": 372.44,
+          "end": 372.78,
+          "prob": 0.985
+        },
+        {
+          "word": " toda",
+          "start": 372.78,
+          "end": 373.1,
+          "prob": 0.97
+        },
+        {
+          "word": " esta",
+          "start": 373.1,
+          "end": 373.44,
+          "prob": 0.975
+        },
+        {
+          "word": " montaña",
+          "start": 373.44,
+          "end": 373.76,
+          "prob": 0.984
+        },
+        {
+          "word": " de",
+          "start": 373.76,
+          "end": 373.88,
+          "prob": 0.999
+        },
+        {
+          "word": " papeles",
+          "start": 373.88,
+          "end": 374.16,
+          "prob": 0.989
+        },
+        {
+          "word": " y",
+          "start": 374.16,
+          "end": 374.28,
+          "prob": 0.967
+        },
+        {
+          "word": " peritajes",
+          "start": 374.28,
+          "end": 374.68,
+          "prob": 0.818
+        },
+        {
+          "word": " es",
+          "start": 374.68,
+          "end": 374.98,
+          "prob": 0.914
+        },
+        {
+          "word": " súper",
+          "start": 374.98,
+          "end": 375.24,
+          "prob": 0.519
+        },
+        {
+          "word": " clara.",
+          "start": 375.24,
+          "end": 375.52,
+          "prob": 0.967
+        },
+        {
+          "word": " El",
+          "start": 376.0,
+          "end": 376.26,
+          "prob": 0.976
+        },
+        {
+          "word": " papeléo",
+          "start": 376.26,
+          "end": 376.82,
+          "prob": 0.573
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "start": 376.82,
+      "end": 381.18,
+      "text": "interminable se convirtió en el escudo de la destrucción ambiental. Mientras el estado peruano",
+      "words": [
+        {
+          "word": " interminable",
+          "start": 376.82,
+          "end": 377.44,
+          "prob": 0.756
+        },
+        {
+          "word": " se",
+          "start": 377.44,
+          "end": 377.68,
+          "prob": 0.877
+        },
+        {
+          "word": " convirtió",
+          "start": 377.68,
+          "end": 378.04,
+          "prob": 0.995
+        },
+        {
+          "word": " en",
+          "start": 378.04,
+          "end": 378.12,
+          "prob": 0.995
+        },
+        {
+          "word": " el",
+          "start": 378.12,
+          "end": 378.22,
+          "prob": 0.99
+        },
+        {
+          "word": " escudo",
+          "start": 378.22,
+          "end": 378.6,
+          "prob": 0.978
+        },
+        {
+          "word": " de",
+          "start": 378.6,
+          "end": 378.76,
+          "prob": 0.992
+        },
+        {
+          "word": " la",
+          "start": 378.76,
+          "end": 378.86,
+          "prob": 0.993
+        },
+        {
+          "word": " destrucción",
+          "start": 378.86,
+          "end": 379.26,
+          "prob": 0.986
+        },
+        {
+          "word": " ambiental.",
+          "start": 379.26,
+          "end": 379.7,
+          "prob": 0.994
+        },
+        {
+          "word": " Mientras",
+          "start": 380.28,
+          "end": 380.52,
+          "prob": 0.967
+        },
+        {
+          "word": " el",
+          "start": 380.52,
+          "end": 380.7,
+          "prob": 0.975
+        },
+        {
+          "word": " estado",
+          "start": 380.7,
+          "end": 380.86,
+          "prob": 0.814
+        },
+        {
+          "word": " peruano",
+          "start": 380.86,
+          "end": 381.18,
+          "prob": 0.858
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "start": 381.18,
+      "end": 386.5,
+      "text": "pasaba meses en una fase eterna de evaluaciones y instrucciones administrativas, minera crezpo hacia",
+      "words": [
+        {
+          "word": " pasaba",
+          "start": 381.18,
+          "end": 381.56,
+          "prob": 0.991
+        },
+        {
+          "word": " meses",
+          "start": 381.56,
+          "end": 381.94,
+          "prob": 0.965
+        },
+        {
+          "word": " en",
+          "start": 381.94,
+          "end": 382.18,
+          "prob": 0.968
+        },
+        {
+          "word": " una",
+          "start": 382.18,
+          "end": 382.3,
+          "prob": 0.997
+        },
+        {
+          "word": " fase",
+          "start": 382.3,
+          "end": 382.54,
+          "prob": 0.967
+        },
+        {
+          "word": " eterna",
+          "start": 382.54,
+          "end": 383.16,
+          "prob": 0.844
+        },
+        {
+          "word": " de",
+          "start": 383.16,
+          "end": 383.36,
+          "prob": 0.994
+        },
+        {
+          "word": " evaluaciones",
+          "start": 383.36,
+          "end": 384.0,
+          "prob": 0.99
+        },
+        {
+          "word": " y",
+          "start": 384.0,
+          "end": 384.2,
+          "prob": 0.324
+        },
+        {
+          "word": " instrucciones",
+          "start": 384.2,
+          "end": 384.56,
+          "prob": 0.991
+        },
+        {
+          "word": " administrativas,",
+          "start": 384.56,
+          "end": 385.32,
+          "prob": 0.995
+        },
+        {
+          "word": " minera",
+          "start": 385.74,
+          "end": 385.92,
+          "prob": 0.672
+        },
+        {
+          "word": " crezpo",
+          "start": 385.92,
+          "end": 386.3,
+          "prob": 0.821
+        },
+        {
+          "word": " hacia",
+          "start": 386.3,
+          "end": 386.5,
+          "prob": 0.952
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "start": 386.5,
+      "end": 390.68,
+      "text": "lo que quería, aplastando glaciares y llenando posas inestables que tenían que colapsar en algún",
+      "words": [
+        {
+          "word": " lo",
+          "start": 386.5,
+          "end": 386.62,
+          "prob": 0.96
+        },
+        {
+          "word": " que",
+          "start": 386.62,
+          "end": 386.72,
+          "prob": 0.997
+        },
+        {
+          "word": " quería,",
+          "start": 386.72,
+          "end": 386.98,
+          "prob": 0.936
+        },
+        {
+          "word": " aplastando",
+          "start": 387.34,
+          "end": 387.76,
+          "prob": 0.985
+        },
+        {
+          "word": " glaciares",
+          "start": 387.76,
+          "end": 388.22,
+          "prob": 0.569
+        },
+        {
+          "word": " y",
+          "start": 388.22,
+          "end": 388.44,
+          "prob": 0.986
+        },
+        {
+          "word": " llenando",
+          "start": 388.44,
+          "end": 388.7,
+          "prob": 0.985
+        },
+        {
+          "word": " posas",
+          "start": 388.7,
+          "end": 389.04,
+          "prob": 0.635
+        },
+        {
+          "word": " inestables",
+          "start": 389.04,
+          "end": 389.52,
+          "prob": 0.948
+        },
+        {
+          "word": " que",
+          "start": 389.52,
+          "end": 389.68,
+          "prob": 0.991
+        },
+        {
+          "word": " tenían",
+          "start": 389.68,
+          "end": 389.94,
+          "prob": 0.975
+        },
+        {
+          "word": " que",
+          "start": 389.94,
+          "end": 390.1,
+          "prob": 0.998
+        },
+        {
+          "word": " colapsar",
+          "start": 390.1,
+          "end": 390.44,
+          "prob": 0.955
+        },
+        {
+          "word": " en",
+          "start": 390.44,
+          "end": 390.54,
+          "prob": 0.983
+        },
+        {
+          "word": " algún",
+          "start": 390.54,
+          "end": 390.68,
+          "prob": 0.98
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "start": 390.68,
+      "end": 395.56,
+      "text": "momento. La burocracia estatal no fue una barrera de protección. En la práctica le dio cobertura a la",
+      "words": [
+        {
+          "word": " momento.",
+          "start": 390.68,
+          "end": 390.98,
+          "prob": 1.0
+        },
+        {
+          "word": " La",
+          "start": 391.56,
+          "end": 391.68,
+          "prob": 0.985
+        },
+        {
+          "word": " burocracia",
+          "start": 391.68,
+          "end": 392.1,
+          "prob": 0.898
+        },
+        {
+          "word": " estatal",
+          "start": 392.1,
+          "end": 392.52,
+          "prob": 0.993
+        },
+        {
+          "word": " no",
+          "start": 392.52,
+          "end": 392.74,
+          "prob": 0.982
+        },
+        {
+          "word": " fue",
+          "start": 392.74,
+          "end": 392.84,
+          "prob": 0.993
+        },
+        {
+          "word": " una",
+          "start": 392.84,
+          "end": 392.98,
+          "prob": 0.99
+        },
+        {
+          "word": " barrera",
+          "start": 392.98,
+          "end": 393.24,
+          "prob": 0.987
+        },
+        {
+          "word": " de",
+          "start": 393.24,
+          "end": 393.36,
+          "prob": 0.998
+        },
+        {
+          "word": " protección.",
+          "start": 393.36,
+          "end": 393.74,
+          "prob": 0.996
+        },
+        {
+          "word": " En",
+          "start": 394.1,
+          "end": 394.16,
+          "prob": 0.964
+        },
+        {
+          "word": " la",
+          "start": 394.16,
+          "end": 394.22,
+          "prob": 0.995
+        },
+        {
+          "word": " práctica",
+          "start": 394.22,
+          "end": 394.54,
+          "prob": 0.979
+        },
+        {
+          "word": " le",
+          "start": 394.54,
+          "end": 394.78,
+          "prob": 0.779
+        },
+        {
+          "word": " dio",
+          "start": 394.78,
+          "end": 394.9,
+          "prob": 0.972
+        },
+        {
+          "word": " cobertura",
+          "start": 394.9,
+          "end": 395.34,
+          "prob": 0.982
+        },
+        {
+          "word": " a",
+          "start": 395.34,
+          "end": 395.48,
+          "prob": 0.992
+        },
+        {
+          "word": " la",
+          "start": 395.48,
+          "end": 395.56,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "start": 395.56,
+      "end": 400.48,
+      "text": "impunidad. Y esto nos deja con una reflexión bastante profunda. Si la destrucción de glaciares",
+      "words": [
+        {
+          "word": " impunidad.",
+          "start": 395.56,
+          "end": 395.88,
+          "prob": 0.977
+        },
+        {
+          "word": " Y",
+          "start": 396.68,
+          "end": 396.8,
+          "prob": 0.955
+        },
+        {
+          "word": " esto",
+          "start": 396.8,
+          "end": 396.98,
+          "prob": 0.986
+        },
+        {
+          "word": " nos",
+          "start": 396.98,
+          "end": 397.08,
+          "prob": 0.999
+        },
+        {
+          "word": " deja",
+          "start": 397.08,
+          "end": 397.26,
+          "prob": 0.933
+        },
+        {
+          "word": " con",
+          "start": 397.26,
+          "end": 397.44,
+          "prob": 0.991
+        },
+        {
+          "word": " una",
+          "start": 397.44,
+          "end": 397.58,
+          "prob": 0.996
+        },
+        {
+          "word": " reflexión",
+          "start": 397.58,
+          "end": 397.96,
+          "prob": 0.986
+        },
+        {
+          "word": " bastante",
+          "start": 397.96,
+          "end": 398.38,
+          "prob": 0.996
+        },
+        {
+          "word": " profunda.",
+          "start": 398.38,
+          "end": 398.8,
+          "prob": 0.995
+        },
+        {
+          "word": " Si",
+          "start": 399.44,
+          "end": 399.56,
+          "prob": 0.949
+        },
+        {
+          "word": " la",
+          "start": 399.56,
+          "end": 399.68,
+          "prob": 0.996
+        },
+        {
+          "word": " destrucción",
+          "start": 399.68,
+          "end": 400.06,
+          "prob": 0.998
+        },
+        {
+          "word": " de",
+          "start": 400.06,
+          "end": 400.18,
+          "prob": 0.982
+        },
+        {
+          "word": " glaciares",
+          "start": 400.18,
+          "end": 400.48,
+          "prob": 0.939
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "start": 400.48,
+      "end": 405.28,
+      "text": "milenarios, el envenenamiento de los ríos y la muerte del sustento de toda una comunidad, lo único",
+      "words": [
+        {
+          "word": " milenarios,",
+          "start": 400.48,
+          "end": 400.98,
+          "prob": 0.973
+        },
+        {
+          "word": " el",
+          "start": 401.38,
+          "end": 401.48,
+          "prob": 0.985
+        },
+        {
+          "word": " envenenamiento",
+          "start": 401.48,
+          "end": 402.0,
+          "prob": 0.833
+        },
+        {
+          "word": " de",
+          "start": 402.0,
+          "end": 402.14,
+          "prob": 0.998
+        },
+        {
+          "word": " los",
+          "start": 402.14,
+          "end": 402.28,
+          "prob": 0.994
+        },
+        {
+          "word": " ríos",
+          "start": 402.28,
+          "end": 402.54,
+          "prob": 0.953
+        },
+        {
+          "word": " y",
+          "start": 402.54,
+          "end": 402.7,
+          "prob": 0.982
+        },
+        {
+          "word": " la",
+          "start": 402.7,
+          "end": 402.84,
+          "prob": 0.993
+        },
+        {
+          "word": " muerte",
+          "start": 402.84,
+          "end": 403.14,
+          "prob": 0.994
+        },
+        {
+          "word": " del",
+          "start": 403.14,
+          "end": 403.38,
+          "prob": 0.99
+        },
+        {
+          "word": " sustento",
+          "start": 403.38,
+          "end": 403.66,
+          "prob": 0.969
+        },
+        {
+          "word": " de",
+          "start": 403.66,
+          "end": 403.86,
+          "prob": 0.997
+        },
+        {
+          "word": " toda",
+          "start": 403.86,
+          "end": 404.04,
+          "prob": 0.994
+        },
+        {
+          "word": " una",
+          "start": 404.04,
+          "end": 404.28,
+          "prob": 0.907
+        },
+        {
+          "word": " comunidad,",
+          "start": 404.28,
+          "end": 404.68,
+          "prob": 0.987
+        },
+        {
+          "word": " lo",
+          "start": 405.02,
+          "end": 405.08,
+          "prob": 0.995
+        },
+        {
+          "word": " único",
+          "start": 405.08,
+          "end": 405.28,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "start": 405.28,
+      "end": 410.44,
+      "text": "que genera es un interminable análisis burocrático. Entonces, ¿quién está protegiendo realmente en",
+      "words": [
+        {
+          "word": " que",
+          "start": 405.28,
+          "end": 405.44,
+          "prob": 0.745
+        },
+        {
+          "word": " genera",
+          "start": 405.44,
+          "end": 405.72,
+          "prob": 0.992
+        },
+        {
+          "word": " es",
+          "start": 405.72,
+          "end": 405.86,
+          "prob": 0.599
+        },
+        {
+          "word": " un",
+          "start": 405.86,
+          "end": 405.98,
+          "prob": 0.938
+        },
+        {
+          "word": " interminable",
+          "start": 405.98,
+          "end": 406.5,
+          "prob": 0.921
+        },
+        {
+          "word": " análisis",
+          "start": 406.5,
+          "end": 407.14,
+          "prob": 0.969
+        },
+        {
+          "word": " burocrático.",
+          "start": 407.14,
+          "end": 407.64,
+          "prob": 0.911
+        },
+        {
+          "word": " Entonces,",
+          "start": 408.18,
+          "end": 408.52,
+          "prob": 0.958
+        },
+        {
+          "word": " ¿quién",
+          "start": 408.88,
+          "end": 409.2,
+          "prob": 0.89
+        },
+        {
+          "word": " está",
+          "start": 409.2,
+          "end": 409.48,
+          "prob": 0.927
+        },
+        {
+          "word": " protegiendo",
+          "start": 409.48,
+          "end": 409.94,
+          "prob": 0.99
+        },
+        {
+          "word": " realmente",
+          "start": 409.94,
+          "end": 410.26,
+          "prob": 0.951
+        },
+        {
+          "word": " en",
+          "start": 410.26,
+          "end": 410.44,
+          "prob": 0.236
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "start": 410.44,
+      "end": 415.22,
+      "text": "medio ambiente? Las garantías legales pierden absolutamente todo el sentido cuando el estado se vuelve",
+      "words": [
+        {
+          "word": " medio",
+          "start": 410.44,
+          "end": 410.56,
+          "prob": 0.962
+        },
+        {
+          "word": " ambiente?",
+          "start": 410.56,
+          "end": 410.84,
+          "prob": 0.988
+        },
+        {
+          "word": " Las",
+          "start": 411.52,
+          "end": 411.72,
+          "prob": 0.981
+        },
+        {
+          "word": " garantías",
+          "start": 411.72,
+          "end": 412.02,
+          "prob": 0.952
+        },
+        {
+          "word": " legales",
+          "start": 412.02,
+          "end": 412.36,
+          "prob": 0.816
+        },
+        {
+          "word": " pierden",
+          "start": 412.36,
+          "end": 412.68,
+          "prob": 0.966
+        },
+        {
+          "word": " absolutamente",
+          "start": 412.68,
+          "end": 413.14,
+          "prob": 0.972
+        },
+        {
+          "word": " todo",
+          "start": 413.14,
+          "end": 413.66,
+          "prob": 0.998
+        },
+        {
+          "word": " el",
+          "start": 413.66,
+          "end": 413.82,
+          "prob": 0.995
+        },
+        {
+          "word": " sentido",
+          "start": 413.82,
+          "end": 414.06,
+          "prob": 1.0
+        },
+        {
+          "word": " cuando",
+          "start": 414.06,
+          "end": 414.28,
+          "prob": 0.943
+        },
+        {
+          "word": " el",
+          "start": 414.28,
+          "end": 414.42,
+          "prob": 0.991
+        },
+        {
+          "word": " estado",
+          "start": 414.42,
+          "end": 414.68,
+          "prob": 0.52
+        },
+        {
+          "word": " se",
+          "start": 414.68,
+          "end": 415.08,
+          "prob": 0.935
+        },
+        {
+          "word": " vuelve",
+          "start": 415.08,
+          "end": 415.22,
+          "prob": 0.726
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "start": 415.22,
+      "end": 420.08,
+      "text": "un cómplice silencioso por pura inacción. Ojalá esto nos haga cuestionar cómo están funcionando las",
+      "words": [
+        {
+          "word": " un",
+          "start": 415.22,
+          "end": 415.38,
+          "prob": 0.929
+        },
+        {
+          "word": " cómplice",
+          "start": 415.38,
+          "end": 415.68,
+          "prob": 0.822
+        },
+        {
+          "word": " silencioso",
+          "start": 415.68,
+          "end": 416.18,
+          "prob": 0.952
+        },
+        {
+          "word": " por",
+          "start": 416.18,
+          "end": 416.46,
+          "prob": 0.981
+        },
+        {
+          "word": " pura",
+          "start": 416.46,
+          "end": 416.74,
+          "prob": 0.804
+        },
+        {
+          "word": " inacción.",
+          "start": 416.74,
+          "end": 417.02,
+          "prob": 0.626
+        },
+        {
+          "word": " Ojalá",
+          "start": 417.84,
+          "end": 418.12,
+          "prob": 0.97
+        },
+        {
+          "word": " esto",
+          "start": 418.12,
+          "end": 418.32,
+          "prob": 0.985
+        },
+        {
+          "word": " nos",
+          "start": 418.32,
+          "end": 418.42,
+          "prob": 0.997
+        },
+        {
+          "word": " haga",
+          "start": 418.42,
+          "end": 418.56,
+          "prob": 0.977
+        },
+        {
+          "word": " cuestionar",
+          "start": 418.56,
+          "end": 418.98,
+          "prob": 0.899
+        },
+        {
+          "word": " cómo",
+          "start": 418.98,
+          "end": 419.3,
+          "prob": 0.881
+        },
+        {
+          "word": " están",
+          "start": 419.3,
+          "end": 419.52,
+          "prob": 0.975
+        },
+        {
+          "word": " funcionando",
+          "start": 419.52,
+          "end": 419.96,
+          "prob": 0.996
+        },
+        {
+          "word": " las",
+          "start": 419.96,
+          "end": 420.08,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "start": 420.08,
+      "end": 423.84,
+      "text": "cosas allá fuera. Muchísimas gracias por acompañarnos en esta explicación y nos vemos en",
+      "words": [
+        {
+          "word": " cosas",
+          "start": 420.08,
+          "end": 420.24,
+          "prob": 0.997
+        },
+        {
+          "word": " allá",
+          "start": 420.24,
+          "end": 420.48,
+          "prob": 0.692
+        },
+        {
+          "word": " fuera.",
+          "start": 420.48,
+          "end": 420.68,
+          "prob": 0.765
+        },
+        {
+          "word": " Muchísimas",
+          "start": 421.24,
+          "end": 421.62,
+          "prob": 0.928
+        },
+        {
+          "word": " gracias",
+          "start": 421.62,
+          "end": 421.82,
+          "prob": 0.993
+        },
+        {
+          "word": " por",
+          "start": 421.82,
+          "end": 422.0,
+          "prob": 0.989
+        },
+        {
+          "word": " acompañarnos",
+          "start": 422.0,
+          "end": 422.38,
+          "prob": 0.997
+        },
+        {
+          "word": " en",
+          "start": 422.38,
+          "end": 422.56,
+          "prob": 0.996
+        },
+        {
+          "word": " esta",
+          "start": 422.56,
+          "end": 422.68,
+          "prob": 0.908
+        },
+        {
+          "word": " explicación",
+          "start": 422.68,
+          "end": 423.12,
+          "prob": 0.994
+        },
+        {
+          "word": " y",
+          "start": 423.12,
+          "end": 423.4,
+          "prob": 0.869
+        },
+        {
+          "word": " nos",
+          "start": 423.4,
+          "end": 423.52,
+          "prob": 0.999
+        },
+        {
+          "word": " vemos",
+          "start": 423.52,
+          "end": 423.66,
+          "prob": 0.999
+        },
+        {
+          "word": " en",
+          "start": 423.66,
+          "end": 423.94,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-11-18T00:57:13Z",
+  "project": "2026-11-17_desastre-minera-crespo",
+  "version": 1,
+  "plan_file": "00_brief/edit-plan.json",
+  "plan_sha256": "B911D741C9ECA579C1D1C5C226E614A10AC3FE94C251AB3483AD1DED0470917C",
+  "timeline_file": "02_filmcraft/desastre-minera-crespo_v01.fcproj",
+  "timeline_sha256": "2C1D22D0DE372D88F8E9C85F061A45EB0705F2A855EC29616AE977F9DC68276D",
+  "exported": true,
+  "raw_export": "03_exports/desastre-minera-crespo_v01_timeline.mp4",
+  "raw_export_sha256": "68058B0E5BCBB4405129BB3C47A3C4575191EAA6D2195991A2D92FE132A825AA",
+  "master_file": "03_exports/desastre-minera-crespo_v01_master.mp4",
+  "master_sha256": "A848B20B79BEAD9997E712FC7C4ABB9BD68D9017F778B191FF0637CCA8CD88C3",
+  "duration_seconds": 427.897,
+  "sequence": {
+    "name": "Principal",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 427.9
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "escena_01.png",
+        "start": 0.0,
+        "duration": 25.566666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 25.566666666666666,
+        "duration": 32.96666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 58.53333333333333,
+        "duration": 26.666666666666668,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 85.2,
+        "duration": 27.066666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 112.26666666666667,
+        "duration": 47.03333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 159.3,
+        "duration": 52.766666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 212.06666666666666,
+        "duration": 32.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 244.06666666666666,
+        "duration": 22.166666666666668,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 266.23333333333335,
+        "duration": 43.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 309.23333333333335,
+        "duration": 41.333333333333336,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 350.56666666666666,
+        "duration": 45.766666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 396.3333333333333,
+        "duration": 31.566666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "Titular_01_Colapso",
+        "start": 0.0,
+        "duration": 14.8,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "frame_00015.png",
+        "start": 14.9,
+        "duration": 1.3,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_01b_Testimonio",
+        "start": 16.3,
+        "duration": 8.9,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_02_Familias",
+        "start": 26.0,
+        "duration": 11.5,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "lt_yawarmayu.mov",
+        "start": 38.5,
+        "duration": 5.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_02b_Estado",
+        "start": 44.0,
+        "duration": 14.0,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_03_Fiscalia",
+        "start": 59.0,
+        "duration": 25.5,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_04_Saldo",
+        "start": 85.5,
+        "duration": 26.0,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_05_Penal",
+        "start": 112.8,
+        "duration": 21.2,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "card_penal_304.png",
+        "start": 135.0,
+        "duration": 22.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "alerta_latido.gif",
+        "start": 158.0,
+        "duration": 1.3,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_06_Glaciares",
+        "start": 159.8,
+        "duration": 51.7,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_07_Cronologia",
+        "start": 212.5,
+        "duration": 30.5,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "frame_00015.png",
+        "start": 243.1,
+        "duration": 1.2,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "card_metales_cat3.png",
+        "start": 244.5,
+        "duration": 21.3,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_09_Planta20x",
+        "start": 266.8,
+        "duration": 19.2,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "card_exceso_30.png",
+        "start": 287.0,
+        "duration": 21.8,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_10_Asambleas",
+        "start": 309.8,
+        "duration": 39.8,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "alerta_latido.gif",
+        "start": 349.7,
+        "duration": 1.2,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "Titular_11_Impunidad",
+        "start": 351.0,
+        "duration": 44.8,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      },
+      {
+        "name": "Titular_12_Cierre",
+        "start": 396.8,
+        "duration": 30.7,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      }
+    ],
+    "V3": [
+      {
+        "name": "logo_yawarmayu_badge.png",
+        "start": 0.0,
+        "duration": 427.9,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A1": [
+      {
+        "name": "locucion_48k.wav",
+        "start": 0.0,
+        "duration": 427.9,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A2": [
+      {
+        "name": "banda_sonora_emocional_48k.wav",
+        "start": 0.0,
+        "duration": 427.9,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": true,
+  "markers_count": 11,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/locucion_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 123234536,
+      "sha256": "35989834D902F93915DEC9B0FC0907AA9EFAC79C86CCDF4DCB98E08E573111EB"
+    },
+    {
+      "path": "01_fuentes/audio/subtitulos.srt",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 17760,
+      "sha256": "D220516E5F6C354E0E1B880E748E142DBF8BE75CB1738E0FCAF72168DE8BF957"
+    },
+    {
+      "path": "01_fuentes/graficos/alerta_latido.gif",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 245869,
+      "sha256": "7E73A39F1731B3616BCE2D843C1DACF6DB96C49860D10976CE262CEA36802902"
+    },
+    {
+      "path": "01_fuentes/graficos/anim_alerta/frame_00015.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 26571,
+      "sha256": "48E18E63984084B15F891A577AF1DF6E143634F4DB4DBFEF391898F059BC841D"
+    },
+    {
+      "path": "01_fuentes/graficos/card_exceso_30.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 46485,
+      "sha256": "BE9EFE9AFC1F51FC4EAEAEE238E521836B2511B9EE353732715DF18537D446D1"
+    },
+    {
+      "path": "01_fuentes/graficos/card_metales_cat3.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 48015,
+      "sha256": "602010F18F08D3DD61BDBC849C2D2A106E5C49EB9C403F80EDEECC30839B886A"
+    },
+    {
+      "path": "01_fuentes/graficos/card_penal_304.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 46816,
+      "sha256": "CFCCAB4675F91477643F5159C307EE6DDAD53264D69679C20A386D8FB34179C7"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_01.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 69993,
+      "sha256": "C62069C9B2F613D2122E7710B92BAFD5B91F01FEBB7DC2E8C6C8F75690485DE2"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_02.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 61211,
+      "sha256": "2EB48D0BFDA2DEDF4156266E4337642A4A0A3F414CD8555EA0D571709EBAB77B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_03.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 58403,
+      "sha256": "58F8F7D102ED15C0DCD176CDFF7289BA35F87135D9323AB06DD55CEB962AC0DF"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_04.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 49152,
+      "sha256": "CF77E5439664E37E2466C0289F7467FE5251EEB34DFC3F649B8061EE13ABE3D0"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_05.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 43807,
+      "sha256": "5B3EF6582AA0D54470A27FFCF53E0D11969A2921F4FE7D61ACACA42A3564C0E6"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_06.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 59487,
+      "sha256": "77D0D532EDE39B57D8901C958A3EFC9175EBE32F05F2F24871CE74E52F7A8C50"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_07.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 64840,
+      "sha256": "C84C78E60274AB80D8E6D540E6F2D1EED5388B379654F4D65A3434C4F4BE6ED0"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_08.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 54959,
+      "sha256": "D25A8161938A0B12E77DFDBA6686E4AF8F09BCE30D83EC275DF926B42D5241A2"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_09.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 50467,
+      "sha256": "3A81A9F9DB3B7E6481B9892D62924D462A62B9801A7C90FA7FDCF6984EA3D56B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_10.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 62664,
+      "sha256": "C5514D49B308C5AA5DCCBB3474EB2532271BE61F70B2188265207E93E4450178"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_11.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 47695,
+      "sha256": "BD74C027352BC9E2CB84BCA5AF08ED751DF27A0B21CF10B811B7B65653672C6C"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_12.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 68997,
+      "sha256": "5CC3365F9AC848EE1595E4A265C6437DD684E8B11AEB814E852ADE97065F1D6B"
+    },
+    {
+      "path": "01_fuentes/graficos/logo_yawarmayu_badge.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 34711,
+      "sha256": "DA346A96995136F052E6923AB6CCDFCF54F653225F05873109BA3245F93D0B86"
+    },
+    {
+      "path": "01_fuentes/graficos/lt_yawarmayu.mov",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 17101718,
+      "sha256": "FE628B3AA683B84927E3B6FF23D8E726CFE624DC199A7316F779483CBF09F59F"
+    },
+    {
+      "path": "01_fuentes/musica/banda_sonora_emocional_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 123234536,
+      "sha256": "41809DE0DDB31085CFA96F075BF4CB6AC6C9D4F494CF744D8887C433086955A2"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

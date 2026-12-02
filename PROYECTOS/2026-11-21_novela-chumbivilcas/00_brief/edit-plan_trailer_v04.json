@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Tráiler Cinematográfico v04 (47.0s) — Música de fondo andina/chumbivilcana continua y 100% audible (chillador huaylía en loop + cumbia cultural + tensión con tinya + comparsa qorilaza), 0 placas PowerPoint y 20 SFX cinematográficos/culturales",
+  "sequence": {
+    "name": "Trailer_Cinema_v04",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 4
+  },
+  "duration": 47.0,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "in": 0.55,
+        "out": 5.85,
+        "motion": { "scale": 104.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip02_duelo_familiar.mp4",
+        "start": 5.3,
+        "in": 0.65,
+        "out": 7.45,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip03_quimica_valeria.mp4",
+        "start": 12.1,
+        "in": 0.55,
+        "out": 7.45,
+        "motion": { "scale": 106.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip04_comedia_fonda.mp4",
+        "start": 19.0,
+        "in": 0.5,
+        "out": 7.4,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip05_desafio_plaza.mp4",
+        "start": 25.9,
+        "in": 0.45,
+        "out": 9.95,
+        "motion": { "scale": 104.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip01_gancho_venta.mp4",
+        "start": 35.4,
+        "in": 1.4,
+        "out": 2.2,
+        "motion": { "scale": 116.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip05_desafio_plaza.mp4",
+        "start": 36.2,
+        "in": 4.5,
+        "out": 5.3,
+        "motion": { "scale": 116.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip02_duelo_familiar.mp4",
+        "start": 37.0,
+        "in": 1.5,
+        "out": 2.3,
+        "motion": { "scale": 114.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip06_climax_ruedo.mp4",
+        "start": 37.8,
+        "in": 0.8,
+        "out": 8.0,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/trailer_freeze_relampago.png",
+        "start": 45.0,
+        "duration": 2.0,
+        "motion": { "scale": 110.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "essential_graphics",
+        "name": "Titulo_Cierre_Transparente_Sobre_Ruedo",
+        "start": 45.0,
+        "duration": 2.0,
+        "texts": [
+          {
+            "text": "ORGULLO QORILAZO",
+            "position": [540, 1280],
+            "size": 78,
+            "font": "Bebas Neue",
+            "fontStyle": "Regular",
+            "props": { "fill_color": "#FACC15", "align": "center" }
+          },
+          {
+            "text": "LA HERENCIA DE PAMPA BLANCA",
+            "position": [540, 1365],
+            "size": 36,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FFFFFF", "align": "center" }
+          },
+          {
+            "text": "80 CAPÍTULOS · ESTRENO CAP. 1",
+            "position": [540, 1430],
+            "size": 28,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": { "fill_color": "#FACC15", "align": "center" }
+          }
+        ]
+      }
+    ],
+    "V3": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 45.0,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 32.0
+        }
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 45.0,
+        "duration": 2.0,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 72.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip01_gancho_venta.mp4",
+        "start": 0.0,
+        "in": 0.55,
+        "out": 5.85,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip02_duelo_familiar.mp4",
+        "start": 5.3,
+        "in": 0.65,
+        "out": 7.45,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip03_quimica_valeria.mp4",
+        "start": 12.1,
+        "in": 0.55,
+        "out": 7.45,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip04_comedia_fonda.mp4",
+        "start": 19.0,
+        "in": 0.5,
+        "out": 7.4,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip05_desafio_plaza.mp4",
+        "start": 25.9,
+        "in": 0.45,
+        "out": 9.95,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/trailer/trailer_clip06_climax_ruedo.mp4",
+        "start": 37.8,
+        "in": 0.8,
+        "out": 8.0,
+        "gain_db": 1.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "license": "CC0-1.0",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 7.5,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "license": "CC0-1.0",
+        "start": 7.5,
+        "in": 0.0,
+        "out": 7.5,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/chillador_rasgueo_huaylia_chumbivilcana.wav",
+        "license": "CC0-1.0",
+        "start": 15.0,
+        "in": 0.0,
+        "out": 4.0,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/Cumbia_Cultural_Bailable.mp3",
+        "license": "Royalty-Free",
+        "start": 19.0,
+        "in": 12.0,
+        "out": 18.9,
+        "gain_db": -4.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/Ambient_Documentary_Pad.mp3",
+        "license": "Royalty-Free",
+        "start": 25.9,
+        "in": 0.0,
+        "out": 9.5,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/fiesta_comparsa_carnavalesca.wav",
+        "license": "CC0-1.0",
+        "start": 35.4,
+        "in": 0.0,
+        "out": 9.6,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/fiesta_comparsa_carnavalesca.wav",
+        "license": "CC0-1.0",
+        "start": 45.0,
+        "in": 9.6,
+        "out": 11.6,
+        "gain_db": -1.5
+      }
+    ],
+    "A3": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_punch.wav",
+        "license": "CC0-1.0",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 0.55,
+        "gain_db": -5.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 2.45,
+        "in": 0.0,
+        "out": 1.4,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_heavy.wav",
+        "license": "CC0-1.0",
+        "start": 5.05,
+        "in": 0.0,
+        "out": 0.65,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_cinematic.wav",
+        "license": "CC0-1.0",
+        "start": 11.75,
+        "in": 0.0,
+        "out": 0.85,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/memes_y_virales/record_scratch_freeze_frame.wav",
+        "license": "CC0-1.0",
+        "start": 18.65,
+        "in": 0.0,
+        "out": 0.65,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/camera_shutter.wav",
+        "license": "CC0-1.0",
+        "start": 19.4,
+        "in": 0.0,
+        "out": 0.32,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/pop_bubble.wav",
+        "license": "CC0-1.0",
+        "start": 21.6,
+        "in": 0.0,
+        "out": 0.14,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_punch.wav",
+        "license": "CC0-1.0",
+        "start": 24.1,
+        "in": 0.0,
+        "out": 0.6,
+        "gain_db": -5.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 25.8,
+        "in": 0.0,
+        "out": 1.5,
+        "gain_db": -5.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/riser_tension_3s.wav",
+        "license": "CC0-1.0",
+        "start": 32.4,
+        "in": 0.0,
+        "out": 3.0,
+        "gain_db": -4.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_fast.wav",
+        "license": "CC0-1.0",
+        "start": 35.4,
+        "in": 0.0,
+        "out": 0.4,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_fast.wav",
+        "license": "CC0-1.0",
+        "start": 36.2,
+        "in": 0.0,
+        "out": 0.4,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_heavy.wav",
+        "license": "CC0-1.0",
+        "start": 37.0,
+        "in": 0.0,
+        "out": 0.65,
+        "gain_db": -3.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 37.8,
+        "in": 0.0,
+        "out": 1.5,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 45.0,
+        "in": 0.0,
+        "out": 1.5,
+        "gain_db": -4.5
+      }
+    ],
+    "A4": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_llamada_corta.wav",
+        "license": "CC0-1.0",
+        "start": 5.3,
+        "in": 0.0,
+        "out": 2.5,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/cascabeles_espuelas_qorilazo.wav",
+        "license": "CC0-1.0",
+        "start": 12.1,
+        "in": 0.0,
+        "out": 1.6,
+        "gain_db": -1.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+        "license": "CC0-1.0",
+        "start": 25.85,
+        "in": 0.0,
+        "out": 6.0,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+        "license": "CC0-1.0",
+        "start": 31.85,
+        "in": 0.0,
+        "out": 3.55,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_remate_takanakuy.wav",
+        "license": "CC0-1.0",
+        "start": 42.2,
+        "in": 0.0,
+        "out": 4.8,
+        "gain_db": -6.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/trailer/trailer_subs_v03.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 44,
+      "color": "#FFFDF5",
+      "background": true,
+      "backgroundColor": "#0F0706CC",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.20
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Gancho", "comment": "Huaylía chillador en loop + golpe de carpeta", "color": "#EF4444" },
+    { "seconds": 5.3, "name": "Duelo", "comment": "Corte directo con Wakawaqra y whoosh", "color": "#F59E0B" },
+    { "seconds": 12.1, "name": "Valeria", "comment": "Química en Plaza + espuelas qorilazas", "color": "#38BDF8" },
+    { "seconds": 19.0, "name": "Comedia", "comment": "Cumbia cultural bailable + record scratch", "color": "#22C55E" },
+    { "seconds": 25.9, "name": "Escalada", "comment": "Tensión + Tinya andina continua + riser 3s", "color": "#A855F7" },
+    { "seconds": 35.4, "name": "FlashCut", "comment": "Comparsa qorilaza + montaje rápido 3x0.8s", "color": "#EC4899" },
+    { "seconds": 37.8, "name": "Climax", "comment": "Ruedo Campo Ferial con Relámpago", "color": "#EF4444" },
+    { "seconds": 45.0, "name": "Titulo", "comment": "Comparsa a tope + Wakawaqra + título vivo", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-trailer-60s",
+    "version": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "engine": "PhotoCraft CLI 2026-10-25)",
+  "thumbnail_file": "thumbnail.jpg",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\03_exports\\thumbnail.jpg",
+  "width": 1080,
+  "height": 1080,
+  "aspect": "1:1",
+  "size_bytes": 163846,
+  "sha256": "7C8BF6DB6B88E4AA5898D3155188E8512F6B2824191F140B5A8F93E9DBF0F94B",
+  "source_image": "escena_01.png",
+  "source_sha256": "C62069C9B2F613D2122E7710B92BAFD5B91F01FEBB7DC2E8C6C8F75690485DE2"
+}

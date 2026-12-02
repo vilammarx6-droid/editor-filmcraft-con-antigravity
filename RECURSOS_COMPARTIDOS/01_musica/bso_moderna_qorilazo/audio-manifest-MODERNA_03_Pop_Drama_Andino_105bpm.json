@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "MODERNA_03_Pop_Drama_Andino_105bpm_proc.wav",
+  "output_file": "MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_moderna_qorilazo\\MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 166.50666666666666,
+  "sample_format": "Int24",
+  "size_bytes": 47954024,
+  "sha256": "D1BBFD062468AD77CB6781F8698608DAEF6FE274F3090FAA91517D6FD8678977",
+  "peak_normalized": false
+}

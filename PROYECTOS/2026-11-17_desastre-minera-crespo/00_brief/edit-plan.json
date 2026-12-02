@@ -1,0 +1,670 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-17_desastre-minera-crespo",
+  "description": "Documental ilustrado 1:1 Facebook (Yawarmayu) sobre el desastre ambiental de Minera Crespo en el río Yurac Cancha (febrero 2025). Sin video original.",
+  "sequence": {
+    "name": "Principal",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 427.897,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "graficos/escena_01.png",
+        "start": 0.0,
+        "duration": 25.58,
+        "motion": { "position": [540, 540], "scale": 101.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_02.png",
+        "start": 25.58,
+        "duration": 32.97,
+        "motion": { "position": [539, 539], "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_03.png",
+        "start": 58.55,
+        "duration": 26.65,
+        "motion": { "position": [541, 539], "scale": 101.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_04.png",
+        "start": 85.20,
+        "duration": 27.07,
+        "motion": { "position": [540, 541], "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_05.png",
+        "start": 112.27,
+        "duration": 47.03,
+        "motion": { "position": [539, 540], "scale": 102.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_06.png",
+        "start": 159.30,
+        "duration": 52.76,
+        "motion": { "position": [541, 540], "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_07.png",
+        "start": 212.06,
+        "duration": 32.00,
+        "motion": { "position": [540, 539], "scale": 101.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_08.png",
+        "start": 244.06,
+        "duration": 22.16,
+        "motion": { "position": [539, 541], "scale": 102.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_09.png",
+        "start": 266.22,
+        "duration": 43.02,
+        "motion": { "position": [541, 539], "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_10.png",
+        "start": 309.24,
+        "duration": 41.33,
+        "motion": { "position": [540, 540], "scale": 101.8 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_11.png",
+        "start": 350.57,
+        "duration": 45.77,
+        "motion": { "position": [539, 540], "scale": 102.5 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/escena_12.png",
+        "start": 396.34,
+        "duration": 31.557,
+        "motion": { "position": [540, 540], "scale": 101.2 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "essential_graphics",
+        "name": "Titular_01_Colapso",
+        "start": 0.0,
+        "duration": 14.8,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "POZA DE CIANURO COLAPSA EN RÍO YURAC CANCHA",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/anim_alerta/frame_00015.png",
+        "start": 14.9,
+        "duration": 1.3,
+        "motion": { "position": [540, 810], "scale": 34.0 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_01b_Testimonio",
+        "start": 16.3,
+        "duration": 8.9,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#F7E017",
+              "stroke": true,
+              "stroke_color": "#7C0A02",
+              "stroke_width": 4,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "FEBRERO 2025 · ECOSISTEMA ENVENENADO",
+            "position": [540, 799],
+            "size": 36,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#7C0A02",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_02_Familias",
+        "start": 26.0,
+        "duration": 11.5,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "NO FUE UN ACCIDENTE: FAMILIAS SIN SUSTENTO",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#FFFDF5",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/lt_yawarmayu.mov",
+        "start": 38.5,
+        "in": 0.0,
+        "out": 5.0,
+        "motion": { "position": [540, 620], "scale": 56.25 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_02b_Estado",
+        "start": 44.0,
+        "duration": 14.0,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "100% EXPEDIENTES FISCALES · EL ESTADO FALLÓ",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_03_Fiscalia",
+        "start": 59.0,
+        "duration": 25.5,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "ACTA OFICIAL: LODO TÓXICO SEPULTÓ PASTOS",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_04_Saldo",
+        "start": 85.5,
+        "duration": 26.0,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#F7E017",
+              "stroke": true,
+              "stroke_color": "#7C0A02",
+              "stroke_width": 4,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "TRUCHAS, RANAS Y ALPACAS ENVENENADAS",
+            "position": [540, 799],
+            "size": 35,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#7C0A02",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_05_Penal",
+        "start": 112.8,
+        "duration": 21.2,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "INVESTIGACIÓN PENAL POR CONTAMINACIÓN",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/card_penal_304.png",
+        "start": 135.0,
+        "duration": 22.8,
+        "motion": { "position": [540, 810], "scale": 54.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/alerta_latido.gif",
+        "start": 158.0,
+        "duration": 1.3,
+        "motion": { "position": [540, 810], "scale": 34.0 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_06_Glaciares",
+        "start": 159.8,
+        "duration": 51.7,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "APLASTARON GLACIARES MILENARIOS CON MAQUINARIA",
+            "position": [540, 799],
+            "size": 33,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_07_Cronologia",
+        "start": 212.5,
+        "duration": 30.5,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#F7E017",
+              "stroke": true,
+              "stroke_color": "#7C0A02",
+              "stroke_width": 4,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "14 FEB DESLIZAMIENTO -> 4 MAR RECIÉN EXAMEN",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#7C0A02",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/anim_alerta/frame_00015.png",
+        "start": 243.1,
+        "duration": 1.2,
+        "motion": { "position": [540, 810], "scale": 34.0 }
+      },
+      {
+        "type": "media",
+        "source": "graficos/card_metales_cat3.png",
+        "start": 244.5,
+        "duration": 21.3,
+        "motion": { "position": [540, 810], "scale": 54.0 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_09_Planta20x",
+        "start": 266.8,
+        "duration": 19.2,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "APROBADO 59.7 m2 -> CONSTRUIDO 1,120 m2 (20x)",
+            "position": [540, 799],
+            "size": 33,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/card_exceso_30.png",
+        "start": 287.0,
+        "duration": 21.8,
+        "motion": { "position": [540, 810], "scale": 54.0 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_10_Asambleas",
+        "start": 309.8,
+        "duration": 39.8,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#F7E017",
+              "stroke": true,
+              "stroke_color": "#7C0A02",
+              "stroke_width": 4,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "COMUNIDADES SUPLICANDO FUERON IGNORADAS",
+            "position": [540, 799],
+            "size": 35,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#7C0A02",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "graficos/alerta_latido.gif",
+        "start": 349.7,
+        "duration": 1.2,
+        "motion": { "position": [540, 810], "scale": 34.0 }
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_11_Impunidad",
+        "start": 351.0,
+        "duration": 44.8,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "BUROCRACIA ETERNA = ESCUDO A LA IMPUNIDAD",
+            "position": [540, 799],
+            "size": 34,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#F7E017",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      },
+      {
+        "type": "essential_graphics",
+        "name": "Titular_12_Cierre",
+        "start": 396.8,
+        "duration": 30.7,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [540, 785],
+            "size": [990, 66],
+            "props": {
+              "fill_color": "#7C0A02",
+              "stroke": true,
+              "stroke_color": "#F7E017",
+              "stroke_width": 3,
+              "corner_radius": 12
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "¿QUIÉN PROTEGE EL AGUA? · YAWARMAYU",
+            "position": [540, 799],
+            "size": 35,
+            "font": "Impact",
+            "fontStyle": "Regular",
+            "props": {
+              "fill_color": "#FFFDF5",
+              "align": "center",
+              "tracking": 15
+            }
+          }
+        ]
+      }
+    ],
+    "V3": [
+      {
+        "type": "media",
+        "source": "graficos/logo_yawarmayu_badge.png",
+        "start": 0.0,
+        "duration": 427.897,
+        "motion": { "position": [996, 56], "scale": 17.0 }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "audio/locucion_48k.wav",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 427.897,
+        "gain_db": 0.0,
+        "essential_sound": "dialogue"
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source": "musica/banda_sonora_emocional_48k.wav",
+        "start": 0.0,
+        "in": 0.0,
+        "out": 427.897,
+        "gain_db": -4.0,
+        "essential_sound": "music"
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/subtitulos.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Arial",
+      "fontStyle": "Bold",
+      "size": 48,
+      "color": "#F7E017",
+      "background": true,
+      "backgroundColor": "#1E0505F2",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.05,
+      "outline": 3,
+      "outlineColor": "#7C0A02"
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Hook - Río Envenenado", "comment": "Colapso de poza de cianuro en Yurac Cancha", "color": "#F7E017" },
+    { "seconds": 58.55, "name": "Sec 1 - Acta Fiscal Cianuro", "comment": "Verificación fiscal de lodo tóxico", "color": "#7C0A02" },
+    { "seconds": 85.2, "name": "Saldo Ecológico", "comment": "Truchas, ranas, alpacas y bofedales afectados", "color": "#F7E017" },
+    { "seconds": 112.27, "name": "Sec 2 - Responsables Penales", "comment": "Investigación penal contra Orderique y Espinosa por omisión", "color": "#7C0A02" },
+    { "seconds": 159.3, "name": "Sec 3 - Glaciares Destruidos", "comment": "Destrucción de glaciares rocosos subterráneos INAIGEM", "color": "#7C0A02" },
+    { "seconds": 212.06, "name": "Sec 4 - Cronología Abandono", "comment": "14 feb deslizamiento hasta 4 mar análisis", "color": "#F7E017" },
+    { "seconds": 244.06, "name": "Cadmio y Plomo > Cat 3", "comment": "Agua convertida en veneno con metales pesados", "color": "#7C0A02" },
+    { "seconds": 266.22, "name": "Planta 20x y Drones +30%", "comment": "1,120 m2 construidos vs 59.7 m2 aprobados", "color": "#F7E017" },
+    { "seconds": 309.24, "name": "Sec 5 - Asambleas Ignoradas", "comment": "Parálisis OEFA y ANA frente al clamor comunal", "color": "#7C0A02" },
+    { "seconds": 350.57, "name": "Clímax - Escudo Impunidad", "comment": "Burocracia como cobertura de impunidad", "color": "#7C0A02" },
+    { "seconds": 396.34, "name": "Cierre - ¿Quién Protege el Agua?", "comment": "Reflexión final y despedida Yawarmayu", "color": "#F7E017" }
+  ],
+  "output": {
+    "slug": "desastre-minera-crespo"
+  }
+}

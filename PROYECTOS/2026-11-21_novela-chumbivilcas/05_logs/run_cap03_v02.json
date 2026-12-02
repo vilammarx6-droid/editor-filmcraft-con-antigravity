@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  3,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:19:38.0771932-05:00",
+    "lufs":  "-14.1 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "70.70s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap03_v02_master.mp4",
+                       "bytes":  156754027,
+                       "sha256":  "A2B046DB7D33603129570FDBEE3B3CE507E06073ADA2CA316FC0EFA5F02D1429"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap03_v02.fcproj",
+                   "bytes":  43147,
+                   "sha256":  "8615CB3763DC191BF76DDA2DEA83C84519E28020C85A884DA2B7895E9B582E1B"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP03_Cafe_Amargo_en_la_Plaza_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP03_Cafe_Amargo_en_la_Plaza_v02_VIRAL.fcproj"
+                  ]
+}

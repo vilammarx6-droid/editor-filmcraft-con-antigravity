@@ -1,26 +1,16 @@
 #!/usr/bin/env python3
 """
-montar-proyecto.py - Montador determinista de proyectos FilmCraft.
+montar-proyecto.py - Montador determinista de proyectos FilmCraft (v1.2.0).
 
-Lee un contrato `edit-plan.json`, valida las fuentes, crea un proyecto nativo
-.fcproj, importa los medios, coloca cada clip en su pista y exporta el master
-desde la propia linea de tiempo de FilmCraft.
+Lee un contrato `edit-plan.json` (1.0.0, 1.1.0 o 1.2.0), valida las fuentes,
+crea un proyecto nativo .fcproj, importa los medios (video, imagen estática y audio),
+coloca clips nativos (media, Color Matte, Essential Graphics con shapes/texts, motion,
+ganancia/Essential Sound), importa subtítulos SRT en C1 y marcadores, verifica toda
+la timeline y exporta el master desde FilmCraft.
 
-El master exportado se normaliza despues con `remediar-audio.py` para cumplir
+El master exportado se normaliza después con `remediar-audio.py` para cumplir
 EBU R128. El video NO se recompone con FFmpeg: se conserva el video exportado
 por FilmCraft y solo se reencoda la pista de audio.
-
-Salidas:
-  02_filmcraft/<slug>_vNN.fcproj
-  02_filmcraft/edit-manifest_vNN.json
-  02_filmcraft/edit-manifest.json
-  03_exports/<slug>_vNN_timeline.mp4
-  03_exports/<slug>_vNN_master.mp4
-
-Uso:
-  python HERRAMIENTAS/montar-proyecto.py --project PROYECTOS/mi-proyecto
-  python HERRAMIENTAS/montar-proyecto.py --project ... --plan 00_brief/edit-plan.json
-  python HERRAMIENTAS/montar-proyecto.py --project ... --no-export
 """
 
 from __future__ import annotations
@@ -37,7 +27,10 @@ from pathlib import Path
 
 TICKS_PER_SECOND = 254016000000
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".m4v", ".mkv", ".avi", ".webm", ".mxf"}
+IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"}
 AUDIO_EXTENSIONS = {".wav", ".mp3", ".m4a", ".aac", ".flac", ".aif", ".aiff", ".ogg"}
+SUPPORTED_SCHEMAS = {"1.0.0", "1.1.0", "1.2.0"}
+VALID_ESSENTIAL_SOUND = {"dialogue", "music", "sfx", "ambience"}
 TRACK_RE = re.compile(r"^([VA])([1-9][0-9]*)$")
 DEFAULT_PLAN_PATHS = (
     Path("00_brief") / "edit-plan.json",
@@ -67,6 +60,26 @@ def load_config() -> dict:
         raise FileNotFoundError(f"No existe {cfg_path}")
     with cfg_path.open("r", encoding="utf-8-sig") as f:
         return json.load(f)
+
+
+_ENGINE_LABEL_CACHE: str | None = None
+
+
+def get_engine_label(cli: Path | None = None) -> str:
+    global _ENGINE_LABEL_CACHE
+    if _ENGINE_LABEL_CACHE:
+        return _ENGINE_LABEL_CACHE
+    try:
+        target = cli or get_filmcraft_cli()
+        r = subprocess.run([str(target), "--version"], capture_output=True, text=True, timeout=5)
+        if r.returncode == 0 and r.stdout.strip():
+            ver = r.stdout.strip().split()[-1]
+            _ENGINE_LABEL_CACHE = f"FilmCraft CLI {ver}"
+            return _ENGINE_LABEL_CACHE
+    except Exception:
+        pass
+    _ENGINE_LABEL_CACHE = "FilmCraft CLI"
+    return _ENGINE_LABEL_CACHE
 
 
 def get_filmcraft_cli() -> Path:
@@ -130,6 +143,17 @@ def run_python(script: Path, args: list[str]):
 
 
 def probe_media(path: Path) -> dict:
+    if path.suffix.lower() in IMAGE_EXTENSIONS:
+        from PIL import Image
+
+        with Image.open(path) as img:
+            return {
+                "duration": None,
+                "is_still": True,
+                "video": {"codec_type": "video", "width": img.width, "height": img.height},
+                "audio": None,
+            }
+
     cmd = [
         "ffprobe", "-v", "error",
         "-show_entries", "stream=codec_type,width,height,sample_rate,channels:format=duration",
@@ -145,6 +169,7 @@ def probe_media(path: Path) -> dict:
     streams = data.get("streams", [])
     return {
         "duration": float(duration_raw),
+        "is_still": False,
         "video": next((s for s in streams if s.get("codec_type") == "video"), None),
         "audio": next((s for s in streams if s.get("codec_type") == "audio"), None),
     }
@@ -200,7 +225,7 @@ def normalized_project_slug(name: str) -> str:
 def resolve_source(clip: dict, project: Path, repo_root: Path) -> dict:
     source = str(clip.get("source", "")).strip()
     if not source:
-        raise ValueError("Cada clip debe declarar 'source'.")
+        raise ValueError("Cada clip media debe declarar 'source'.")
     source_path = Path(source)
     if source_path.is_absolute():
         raise ValueError(f"La fuente debe ser relativa, no absoluta: {source}")
@@ -238,6 +263,26 @@ def resolve_source(clip: dict, project: Path, repo_root: Path) -> dict:
     }
 
 
+def resolve_caption_source(raw_source: str, project: Path) -> tuple[Path, str]:
+    src = str(raw_source).strip()
+    if not src:
+        raise ValueError("'captions.source' no puede estar vacio.")
+    src_path = Path(src)
+    if src_path.is_absolute():
+        raise ValueError(f"'captions.source' debe ser relativa, no absoluta: {src}")
+
+    fuentes_base = (project / "01_fuentes").resolve()
+    cand_fuentes = (fuentes_base / src_path).resolve()
+    cand_proj = (project / src_path).resolve()
+    if cand_fuentes.is_file():
+        ensure_within(cand_fuentes, fuentes_base, src)
+        return cand_fuentes, posix_rel(cand_fuentes, project)
+    if cand_proj.is_file():
+        ensure_within(cand_proj, project.resolve(), src)
+        return cand_proj, posix_rel(cand_proj, project)
+    raise FileNotFoundError(f"No existe archivo de subtitulos: {cand_fuentes}")
+
+
 def as_seconds(value, field: str) -> float:
     try:
         number = float(value)
@@ -248,9 +293,58 @@ def as_seconds(value, field: str) -> float:
     return number
 
 
+def _parse_clip_timing(raw_clip: dict, label: str, max_duration: float | None, is_still: bool) -> tuple[float, float, float, float]:
+    start = as_seconds(raw_clip.get("start", 0.0), f"{label}.start")
+    source_in = as_seconds(raw_clip.get("in", 0.0), f"{label}.in")
+    has_duration = raw_clip.get("duration") is not None
+    has_out = raw_clip.get("out") is not None
+
+    if has_duration and not has_out:
+        clip_dur = as_seconds(raw_clip.get("duration"), f"{label}.duration")
+        if clip_dur <= 0:
+            raise ValueError(f"{label}.duration debe ser mayor que cero.")
+        source_out = source_in + clip_dur
+    elif has_out:
+        source_out = as_seconds(raw_clip.get("out"), f"{label}.out")
+    elif not is_still and max_duration is not None:
+        source_out = float(max_duration)
+    else:
+        raise ValueError(f"{label} debe declarar 'out' o 'duration'.")
+
+    if source_out <= source_in:
+        raise ValueError(f"{label} tiene out <= in ({source_in} >= {source_out}).")
+    if not is_still and max_duration is not None and source_out > max_duration + 0.05:
+        raise ValueError(f"{label} pide hasta {source_out:.3f}s, pero la fuente dura {max_duration:.3f}s.")
+
+    clip_duration = source_out - source_in
+    end = start + clip_duration
+    return start, source_in, source_out, end
+
+
+def _validate_motion(raw_motion, label: str) -> dict | None:
+    if raw_motion is None:
+        return None
+    if not isinstance(raw_motion, dict):
+        raise ValueError(f"{label}.motion debe ser un objeto JSON.")
+    cleaned: dict = {}
+    if "position" in raw_motion:
+        pos = raw_motion["position"]
+        if not (isinstance(pos, list) and len(pos) == 2):
+            raise ValueError(f"{label}.motion.position debe ser [x, y].")
+        cleaned["position"] = [float(pos[0]), float(pos[1])]
+    if "scale" in raw_motion:
+        cleaned["scale"] = float(raw_motion["scale"])
+    if "rotation" in raw_motion:
+        cleaned["rotation"] = float(raw_motion["rotation"])
+    if "opacity" in raw_motion:
+        cleaned["opacity"] = float(raw_motion["opacity"])
+    return cleaned
+
+
 def validate_plan(plan: dict, plan_path: Path, project: Path, repo_root: Path) -> dict:
-    if str(plan.get("schema_version", "1.0.0")) not in {"1.0.0", "1.1.0"}:
-        raise ValueError(f"schema_version no soportada: {plan.get('schema_version')}")
+    schema_ver = str(plan.get("schema_version", "1.0.0"))
+    if schema_ver not in SUPPORTED_SCHEMAS:
+        raise ValueError(f"schema_version no soportada: {schema_ver}")
 
     declared_project = plan.get("project")
     if declared_project:
@@ -307,6 +401,63 @@ def validate_plan(plan: dict, plan_path: Path, project: Path, repo_root: Path) -
         for idx, raw_clip in enumerate(raw_clips):
             if not isinstance(raw_clip, dict):
                 raise ValueError(f"Clip invalido en {track_name}[{idx}].")
+            clip_label = f"{track_name}[{idx}]"
+            clip_type = str(raw_clip.get("type", "media")).strip().lower()
+            motion_cfg = _validate_motion(raw_clip.get("motion"), clip_label)
+
+            if clip_type == "color_matte":
+                if not is_video:
+                    raise ValueError(f"{clip_label}: color_matte solo puede ir en pistas de video.")
+                color = str(raw_clip.get("color", "")).strip()
+                if not re.match(r"^#[0-9A-Fa-f]{6}$", color):
+                    raise ValueError(f"{clip_label}: color_matte requiere color hex #RRGGBB.")
+                start, source_in, source_out, end = _parse_clip_timing(raw_clip, clip_label, None, True)
+                clip_duration = source_out - source_in
+                if end > duration + 0.01:
+                    raise ValueError(f"{clip_label} termina en {end:.3f}s y supera la duracion ({duration:.3f}s).")
+                item_name = str(raw_clip.get("name") or f"ColorMatte_{track_name}_{idx}").strip()
+                normalized_tracks[track_name].append({
+                    "clip_type": "color_matte",
+                    "item_name": item_name,
+                    "color": color,
+                    "start": start,
+                    "in": 0.0,
+                    "out": clip_duration,
+                    "duration": clip_duration,
+                    "end": end,
+                    "motion": motion_cfg,
+                })
+                continue
+
+            if clip_type == "essential_graphics":
+                if not is_video:
+                    raise ValueError(f"{clip_label}: essential_graphics solo puede ir en pistas de video.")
+                shapes = raw_clip.get("shapes") or []
+                texts = raw_clip.get("texts") or []
+                if not isinstance(shapes, list) or not isinstance(texts, list) or (not shapes and not texts):
+                    raise ValueError(f"{clip_label}: essential_graphics requiere al menos una capa en shapes o texts.")
+                start, source_in, source_out, end = _parse_clip_timing(raw_clip, clip_label, None, True)
+                clip_duration = source_out - source_in
+                if end > duration + 0.01:
+                    raise ValueError(f"{clip_label} termina en {end:.3f}s y supera la duracion ({duration:.3f}s).")
+                item_name = str(raw_clip.get("name") or f"Graphic_{track_name}_{idx}").strip()
+                normalized_tracks[track_name].append({
+                    "clip_type": "essential_graphics",
+                    "item_name": item_name,
+                    "shapes": shapes,
+                    "texts": texts,
+                    "start": start,
+                    "in": 0.0,
+                    "out": clip_duration,
+                    "duration": clip_duration,
+                    "end": end,
+                    "motion": motion_cfg,
+                })
+                continue
+
+            if clip_type != "media":
+                raise ValueError(f"{clip_label}: type invalido '{clip_type}'.")
+
             source_info = resolve_source(raw_clip, project, repo_root)
             source_path = source_info["path"]
             media = source_info["media"]
@@ -324,40 +475,46 @@ def validate_plan(plan: dict, plan_path: Path, project: Path, repo_root: Path) -
                 )
             seen_item_names[item_name] = source_path
 
-            start = as_seconds(raw_clip.get("start", 0.0), f"{track_name}[{idx}].start")
-            source_in = as_seconds(raw_clip.get("in", 0.0), f"{track_name}[{idx}].in")
-            if raw_clip.get("out") is None:
-                source_out = float(media["duration"])
-            else:
-                source_out = as_seconds(raw_clip.get("out"), f"{track_name}[{idx}].out")
-            if source_out <= source_in:
-                raise ValueError(
-                    f"{track_name}[{idx}] tiene out <= in ({source_in} >= {source_out})."
-                )
-            if source_out > media["duration"] + 0.05:
-                raise ValueError(
-                    f"{track_name}[{idx}] pide hasta {source_out:.3f}s, pero "
-                    f"{source_info['project_rel']} dura {media['duration']:.3f}s."
-                )
+            start, source_in, source_out, end = _parse_clip_timing(
+                raw_clip, clip_label, media["duration"], bool(media.get("is_still"))
+            )
             clip_duration = source_out - source_in
-            end = start + clip_duration
             if end > duration + 0.01:
                 raise ValueError(
-                    f"{track_name}[{idx}] termina en {end:.3f}s y supera la duracion "
+                    f"{clip_label} termina en {end:.3f}s y supera la duracion "
                     f"del plan ({duration:.3f}s)."
                 )
 
+            gain_db = raw_clip.get("gain_db")
+            if gain_db is not None:
+                if is_video:
+                    raise ValueError(f"{clip_label}: gain_db solo aplica a pistas de audio.")
+                gain_db = float(gain_db)
+
+            ess_sound = raw_clip.get("essential_sound")
+            if ess_sound is not None:
+                if is_video:
+                    raise ValueError(f"{clip_label}: essential_sound solo aplica a pistas de audio.")
+                ess_sound = str(ess_sound).strip().lower()
+                if ess_sound not in VALID_ESSENTIAL_SOUND:
+                    raise ValueError(f"{clip_label}: essential_sound invalido '{ess_sound}'.")
+
             normalized_tracks[track_name].append({
+                "clip_type": "media",
                 "source": source_info["project_rel"],
                 "source_path": source_path,
                 "origin": source_info["origin"],
                 "license": source_info["license"],
                 "item_name": item_name,
+                "is_still": bool(media.get("is_still")),
                 "start": start,
                 "in": source_in,
                 "out": source_out,
                 "duration": clip_duration,
                 "end": end,
+                "motion": motion_cfg,
+                "gain_db": gain_db,
+                "essential_sound": ess_sound,
             })
 
             if source_info["project_rel"] not in sources:
@@ -390,7 +547,50 @@ def validate_plan(plan: dict, plan_path: Path, project: Path, repo_root: Path) -
                 f"V1 termina en {cursor:.3f}s, pero la duracion del plan es {duration:.3f}s."
             )
 
+    captions_cfg = None
+    raw_captions = plan.get("captions")
+    if raw_captions is not None:
+        if not isinstance(raw_captions, dict):
+            raise ValueError("'captions' debe ser un objeto JSON.")
+        cap_path, cap_rel = resolve_caption_source(raw_captions.get("source", ""), project)
+        captions_cfg = {
+            "path": cap_path,
+            "rel": cap_rel,
+            "name": str(raw_captions.get("name") or "C1").strip(),
+            "language": str(raw_captions.get("language") or "es").strip(),
+            "style": raw_captions.get("style") or {},
+        }
+        sources[cap_rel] = {
+            "path": cap_path,
+            "project_rel": cap_rel,
+            "origin": "project",
+            "license": None,
+            "item_name": cap_path.name,
+            "media": {},
+        }
+
+    markers_cfg = []
+    raw_markers = plan.get("markers") or []
+    if not isinstance(raw_markers, list):
+        raise ValueError("'markers' debe ser una lista JSON.")
+    for idx, rm in enumerate(raw_markers):
+        if not isinstance(rm, dict):
+            raise ValueError(f"markers[{idx}] debe ser un objeto JSON.")
+        sec = as_seconds(rm.get("seconds"), f"markers[{idx}].seconds")
+        if sec > duration + 0.05:
+            raise ValueError(f"markers[{idx}] ({sec}s) excede duracion de secuencia ({duration}s).")
+        m_name = str(rm.get("name", "")).strip()
+        if not m_name:
+            raise ValueError(f"markers[{idx}] requiere 'name'.")
+        markers_cfg.append({
+            "seconds": sec,
+            "name": m_name,
+            "comment": str(rm.get("comment") or ""),
+            "color": str(rm.get("color") or "#F7DD16"),
+        })
+
     return {
+        "schema_version": schema_ver,
         "plan": plan,
         "plan_path": plan_path,
         "project": project,
@@ -405,6 +605,8 @@ def validate_plan(plan: dict, plan_path: Path, project: Path, repo_root: Path) -
         "sequence_name": str(sequence.get("name", "Principal")),
         "tracks": normalized_tracks,
         "sources": sources,
+        "captions": captions_cfg,
+        "markers": markers_cfg,
     }
 
 
@@ -470,22 +672,155 @@ def build_sequence(cli: Path, fcproj: Path, data: dict) -> None:
     )
 
 
-def place_clips(cli: Path, fcproj: Path, data: dict) -> None:
-    source_paths = [info["path"] for info in data["sources"].values()]
-    if not source_paths:
-        raise RuntimeError("No hay fuentes que importar.")
+def _apply_clip_motion(cli: Path, fcproj: Path, clip_id: int, motion: dict | None) -> None:
+    if not motion:
+        return
+    for param_key in ("position", "scale", "rotation"):
+        if param_key in motion:
+            run_cli(
+                cli,
+                [
+                    "--project", str(fcproj), "--save", "exec", "effects.setParam",
+                    json.dumps({"clip": clip_id, "effect": "motion", "param": param_key, "value": motion[param_key]}),
+                ],
+            )
+    if "opacity" in motion:
+        run_cli(
+            cli,
+            [
+                "--project", str(fcproj), "--save", "exec", "effects.setParam",
+                json.dumps({"clip": clip_id, "effect": "opacity", "param": "opacity", "value": motion["opacity"]}),
+            ],
+        )
+
+
+def _place_essential_graphic(cli: Path, fcproj: Path, track_name: str, clip: dict) -> int:
+    # En FilmCraft CLI graphics.newShape / graphics.newText el índice track es 0-based (V1=0, V2=1...).
+    track_idx = int(track_name[1:]) - 1
+    time_ticks = int(round(clip["start"] * TICKS_PER_SECOND))
+    layers: list[tuple[str, dict]] = [("shape", s) for s in clip["shapes"]] + [("text", t) for t in clip["texts"]]
+
+    clip_id: int | None = None
+    for kind, spec in layers:
+        if kind == "shape":
+            params = {
+                "shape": spec.get("shape", "rectangle"),
+                "seconds": clip["duration"],
+            }
+            if spec.get("position") is not None:
+                params["position"] = spec["position"]
+            if spec.get("size") is not None:
+                params["size"] = spec["size"]
+            if spec.get("points") is not None:
+                params["points"] = spec["points"]
+            cmd_name = "graphics.newShape"
+        else:
+            params = {
+                "text": str(spec.get("text", "")),
+                "seconds": clip["duration"],
+                "vertical": bool(spec.get("vertical", False)),
+            }
+            for opt in ("position", "box", "size", "font", "fontStyle"):
+                if spec.get(opt) is not None:
+                    params[opt] = spec[opt]
+            cmd_name = "graphics.newText"
+
+        if clip_id is None:
+            params["track"] = track_idx
+            params["time"] = time_ticks
+        else:
+            params["clip"] = clip_id
+
+        res = run_cli(
+            cli,
+            ["--project", str(fcproj), "--save", "exec", cmd_name, json.dumps(params)],
+            parse_json=True,
+        )
+        clip_id = int(res["clip"])
+        layer_id = int(res["layer"])
+
+        if spec.get("props"):
+            run_cli(
+                cli,
+                [
+                    "--project", str(fcproj), "--save", "exec", "graphics.set",
+                    json.dumps({"clip": clip_id, "layer": layer_id, "props": spec["props"]}),
+                ],
+            )
+
+    assert clip_id is not None
     run_cli(
         cli,
-        ["--project", str(fcproj), "--save", "import", *[str(p) for p in source_paths]],
+        [
+            "--project", str(fcproj), "--save", "exec", "clip.rename",
+            json.dumps({"clip": clip_id, "name": clip["item_name"]}),
+        ],
     )
+    _apply_clip_motion(cli, fcproj, clip_id, clip.get("motion"))
+    return clip_id
 
-    item_ids = inspect_project_items(cli, fcproj)
-    missing = [p.name for p in source_paths if p.name not in item_ids]
-    if missing:
-        raise RuntimeError(f"FilmCraft no importo estos medios: {', '.join(missing)}")
+
+def place_clips(cli: Path, fcproj: Path, data: dict) -> None:
+    media_paths = [
+        info["path"]
+        for info in data["sources"].values()
+        if info.get("media")
+    ]
+    item_ids: dict[str, int] = {}
+    if media_paths:
+        run_cli(
+            cli,
+            ["--project", str(fcproj), "--save", "import", *[str(p) for p in media_paths]],
+        )
+        item_ids = inspect_project_items(cli, fcproj)
+        missing = [p.name for p in media_paths if p.name not in item_ids]
+        if missing:
+            raise RuntimeError(f"FilmCraft no importo estos medios: {', '.join(missing)}")
 
     for track_name, clips in data["tracks"].items():
         for clip in clips:
+            ctype = clip["clip_type"]
+            if ctype == "color_matte":
+                res_cm = run_cli(
+                    cli,
+                    [
+                        "--project", str(fcproj), "--save", "exec", "file.newColorMatte",
+                        json.dumps({"color": clip["color"], "seconds": clip["duration"]}),
+                    ],
+                    parse_json=True,
+                )
+                matte_item_id = int(res_cm["item"])
+                run_cli(
+                    cli,
+                    [
+                        "--project", str(fcproj), "--save", "exec", "clip.rename",
+                        json.dumps({"item": matte_item_id, "name": clip["item_name"]}),
+                    ],
+                )
+                res_pl = run_cli(
+                    cli,
+                    [
+                        "--project", str(fcproj), "--save", "exec", "timeline.place",
+                        json.dumps({
+                            "item": matte_item_id,
+                            "track": track_name,
+                            "seconds": clip["start"],
+                            "insert": False,
+                            "sourceIn": 0,
+                            "duration": int(round(clip["duration"] * TICKS_PER_SECOND)),
+                            "video": True,
+                            "audio": False,
+                        }),
+                    ],
+                    parse_json=True,
+                )
+                _apply_clip_motion(cli, fcproj, int(res_pl["clips"][0]), clip.get("motion"))
+                continue
+
+            if ctype == "essential_graphics":
+                _place_essential_graphic(cli, fcproj, track_name, clip)
+                continue
+
             place_params = {
                 "item": item_ids[clip["item_name"]],
                 "track": track_name,
@@ -496,10 +831,61 @@ def place_clips(cli: Path, fcproj: Path, data: dict) -> None:
                 "video": track_name.startswith("V"),
                 "audio": track_name.startswith("A"),
             }
-            run_cli(
+            res_pl = run_cli(
                 cli,
                 ["--project", str(fcproj), "--save", "exec", "timeline.place", json.dumps(place_params)],
+                parse_json=True,
             )
+            placed_clip_id = int(res_pl["clips"][0])
+            _apply_clip_motion(cli, fcproj, placed_clip_id, clip.get("motion"))
+
+            if clip.get("gain_db") is not None:
+                run_cli(
+                    cli,
+                    [
+                        "--project", str(fcproj), "--save", "exec", "clip.audioGain",
+                        json.dumps({"clips": [placed_clip_id], "mode": "set", "db": clip["gain_db"]}),
+                    ],
+                )
+            if clip.get("essential_sound") is not None:
+                run_cli(
+                    cli,
+                    [
+                        "--project", str(fcproj), "--save", "exec", "essentialSound.setType",
+                        json.dumps({"clips": [placed_clip_id], "type": clip["essential_sound"]}),
+                    ],
+                )
+
+    if data.get("captions"):
+        cap = data["captions"]
+        run_cli(
+            cli,
+            [
+                "--project", str(fcproj), "--save", "exec", "captions.import",
+                json.dumps({"path": str(cap["path"]), "name": cap["name"], "language": cap["language"]}),
+            ],
+        )
+        if cap.get("style"):
+            style_params = {"track": cap["name"], **cap["style"]}
+            run_cli(
+                cli,
+                ["--project", str(fcproj), "--save", "exec", "captions.setStyle", json.dumps(style_params)],
+            )
+
+    for marker in data.get("markers") or []:
+        run_cli(
+            cli,
+            [
+                "--project", str(fcproj), "--save", "exec", "markers.add",
+                json.dumps({
+                    "target": "program",
+                    "time": int(round(marker["seconds"] * TICKS_PER_SECOND)),
+                    "name": marker["name"],
+                    "comment": marker.get("comment", ""),
+                    "color": marker.get("color", "#F7DD16"),
+                }),
+            ],
+        )
 
 
 def verify_timeline(cli: Path, fcproj: Path, data: dict) -> dict:
@@ -542,27 +928,59 @@ def verify_timeline(cli: Path, fcproj: Path, data: dict) -> dict:
             )
         actual_normalized = []
         for item in actual_items:
+            effects_names = {e.get("effect") for e in (item.get("effects") or []) if isinstance(e, dict)}
             actual_normalized.append({
                 "name": item.get("name"),
                 "start": float(item.get("start", 0)) / TICKS_PER_SECOND,
                 "sourceIn": float(item.get("sourceIn", 0)) / TICKS_PER_SECOND,
                 "duration": float(item.get("duration", 0)) / TICKS_PER_SECOND,
+                "effects": effects_names,
             })
         actual_normalized.sort(key=lambda x: x["start"])
         for expected_clip, actual_clip in zip(expected, actual_normalized):
-            if expected_clip["item_name"] != actual_clip["name"]:
+            ctype = expected_clip["clip_type"]
+            if ctype == "essential_graphics":
+                has_graphic_fx = bool({"graphic_shape", "graphic_text"} & actual_clip["effects"])
+                if expected_clip["item_name"] != actual_clip["name"] and not has_graphic_fx:
+                    raise RuntimeError(
+                        f"{track_name}: se esperaba grafico '{expected_clip['item_name']}' y hay '{actual_clip['name']}'."
+                    )
+            elif expected_clip["item_name"] != actual_clip["name"]:
                 raise RuntimeError(
                     f"{track_name}: se esperaba '{expected_clip['item_name']}' y hay "
                     f"'{actual_clip['name']}'."
                 )
             if abs(expected_clip["start"] - actual_clip["start"]) > tolerance:
                 raise RuntimeError(f"{track_name}: inicio distinto para '{actual_clip['name']}'.")
-            if abs(expected_clip["in"] - actual_clip["sourceIn"]) > tolerance:
+            if ctype == "media" and not expected_clip.get("is_still") and abs(expected_clip["in"] - actual_clip["sourceIn"]) > tolerance:
                 raise RuntimeError(f"{track_name}: sourceIn distinto para '{actual_clip['name']}'.")
             if abs(expected_clip["duration"] - actual_clip["duration"]) > tolerance:
                 raise RuntimeError(f"{track_name}: duracion distinta para '{actual_clip['name']}'.")
+            actual_clip.pop("effects", None)
             actual_clip["source_in"] = actual_clip.pop("sourceIn")
+            actual_clip["clip_type"] = ctype
             verified_tracks.setdefault(track_name, []).append(actual_clip)
+
+    seq_markers = seq.get("markers") or []
+    expected_markers = data.get("markers") or []
+    if len(seq_markers) < len(expected_markers):
+        raise RuntimeError(
+            f"FilmCraft registro {len(seq_markers)} marcadores, pero el plan exige {len(expected_markers)}."
+        )
+
+    captions_ok = False
+    if data.get("captions"):
+        cap_name = data["captions"]["name"]
+        cap_out = run_cli(
+            cli,
+            ["--project", str(fcproj), "exec", "captions.list", json.dumps({"track": cap_name})],
+            parse_json=True,
+        )
+        cap_tracks = cap_out.get("tracks") if isinstance(cap_out, dict) else []
+        cap_items = [c for t in (cap_tracks or []) for c in (t.get("captions") or [])]
+        if not cap_items:
+            raise RuntimeError(f"La pista de subtitulos '{cap_name}' esta vacia tras captions.import.")
+        captions_ok = True
 
     return {
         "sequence": {
@@ -574,15 +992,30 @@ def verify_timeline(cli: Path, fcproj: Path, data: dict) -> dict:
             "duration_seconds": round(duration, 3),
         },
         "tracks": verified_tracks,
+        "captions_imported": captions_ok,
+        "markers_count": len(seq_markers),
     }
 
 
 def export_timeline(cli: Path, fcproj: Path, raw_export: Path, master: Path,
                     repo_root: Path, data: dict) -> None:
-    run_cli(
-        cli,
-        ["--project", str(fcproj), "export", str(raw_export), "--format", "h264", "--quality", "85"],
-    )
+    if data.get("captions"):
+        export_params = {
+            "path": str(raw_export),
+            "format": "h264",
+            "quality": 85,
+            "burnCaptions": True,
+            "wait": True,
+        }
+        run_cli(
+            cli,
+            ["--project", str(fcproj), "exec", "file.exportMedia", json.dumps(export_params, ensure_ascii=False)],
+        )
+    else:
+        run_cli(
+            cli,
+            ["--project", str(fcproj), "export", str(raw_export), "--format", "h264", "--quality", "85"],
+        )
     if not raw_export.exists():
         raise RuntimeError(f"FilmCraft no genero el export de timeline: {raw_export}")
 
@@ -603,9 +1036,6 @@ def export_timeline(cli: Path, fcproj: Path, raw_export: Path, master: Path,
             f"{audio.get('sample_rate')} Hz, {audio.get('channels')} canales."
         )
 
-    # No se declara un master valido solo porque el archivo exista: el mismo
-    # Quality Gate que usa el pipeline se ejecuta aqui antes de firmar el
-    # edit-manifest. Si el audio no alcanza EBU R128, el montaje falla.
     quality_gate = repo_root / "HERRAMIENTAS" / "auditar-calidad.py"
     if not quality_gate.exists():
         raise FileNotFoundError(f"No existe {quality_gate}")
@@ -636,10 +1066,11 @@ def build_manifest(data: dict, fcproj: Path, raw_export: Path | None, master: Pa
             "sha256": sha256_file(info["path"]),
         })
 
+    manifest_schema = "1.2.0" if data.get("schema_version") == "1.2.0" else "1.1.0"
     manifest = {
-        "schema_version": "1.1.0",
+        "schema_version": manifest_schema,
         "status": "ok",
-        "engine": "FilmCraft CLI 0.9.0",
+        "engine": get_engine_label(),
         "created_utc": now_utc(),
         "project": project.name,
         "version": version,
@@ -655,6 +1086,8 @@ def build_manifest(data: dict, fcproj: Path, raw_export: Path | None, master: Pa
         "duration_seconds": data["duration"],
         "sequence": verified["sequence"],
         "tracks": verified["tracks"],
+        "captions_imported": bool(verified.get("captions_imported")),
+        "markers_count": int(verified.get("markers_count", 0)),
         "sources": source_entries,
         "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
         "validation": {
@@ -769,9 +1202,9 @@ def main() -> int:
         if plan_path and plan_path.exists():
             try:
                 failure = {
-                    "schema_version": "1.1.0",
+                    "schema_version": "1.2.0",
                     "status": "failed",
-                    "engine": "FilmCraft CLI 0.9.0",
+                    "engine": get_engine_label(),
                     "created_utc": now_utc(),
                     "project": project.name,
                     "plan_file": posix_rel_or_abs(plan_path, project),

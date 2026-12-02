@@ -1,0 +1,1384 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Orgullo Qorilazo — Temporada 1 Parte 2 (Capítulos 09 al 16 en película continua 9:16, 100% ArtCraft/FilmCraft, 0 créditos Flow)",
+  "sequence": {
+    "name": "T1_Parte2_Caps09_al_16_FINAL",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 544.0,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 0.0,
+        "in": 0.1,
+        "out": 2.95,
+        "motion": {
+          "scale": 105.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip01_choque.mp4",
+        "start": 2.85,
+        "in": 0.6,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip02_humildad.mp4",
+        "start": 12.15,
+        "in": 0.45,
+        "out": 11.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip03_comedia_jacinto.mp4",
+        "start": 23.55,
+        "in": 0.7,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip04_alerta.mp4",
+        "start": 32.85,
+        "in": 0.25,
+        "out": 11.45,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip05_sabotaje.mp4",
+        "start": 44.05,
+        "in": 0.4,
+        "out": 9.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip06_reglas.mp4",
+        "start": 53.25,
+        "in": 0.9,
+        "out": 9.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip07_cliffhanger.mp4",
+        "start": 62.05,
+        "in": 0.4,
+        "out": 8.9,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip01_diagnostico.mp4",
+        "start": 70.55,
+        "in": 1.0,
+        "out": 9.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip02_saco.mp4",
+        "start": 79.25,
+        "in": 1.0,
+        "out": 11.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip03_complicidad.mp4",
+        "start": 90.05,
+        "in": 0.55,
+        "out": 9.25,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip04_comedia_vigia.mp4",
+        "start": 98.75,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip05_cerrojo.mp4",
+        "start": 110.35,
+        "in": 0.45,
+        "out": 9.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip06_irrupcion_aurelio.mp4",
+        "start": 119.65,
+        "in": 0.15,
+        "out": 11.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip07_cliffhanger_s1.mp4",
+        "start": 131.15,
+        "in": 0.45,
+        "out": 9.85,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip01_fuego_cruzado.mp4",
+        "start": 140.55,
+        "in": 0.45,
+        "out": 9.05,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip02_prueba_saco.mp4",
+        "start": 149.15,
+        "in": 0.05,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip03_negacion_ramiro.mp4",
+        "start": 160.85,
+        "in": 0.55,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip04_comedia_viento.mp4",
+        "start": 170.15,
+        "in": 0.7,
+        "out": 9.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip05_cara_a_cara.mp4",
+        "start": 179.05,
+        "in": 0.55,
+        "out": 9.45,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 187.95,
+        "in": 0.05,
+        "out": 9.35,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip07_cliffhanger.mp4",
+        "start": 197.25,
+        "in": 0.6,
+        "out": 9.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 205.65,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 214.65,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 226.25,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 235.25,
+        "in": 0.55,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 246.65,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 255.75,
+        "in": 0.8,
+        "out": 9.5,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 264.45,
+        "in": 0.7,
+        "out": 9.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip01_plan_nocturno.mp4",
+        "start": 272.75,
+        "in": 0.65,
+        "out": 9.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip02_comedia_jeringa.mp4",
+        "start": 281.75,
+        "in": 0.7,
+        "out": 11.4,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip03_silbido_lindero.mp4",
+        "start": 292.45,
+        "in": 0.7,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip04_valeria_lindero.mp4",
+        "start": 301.6,
+        "in": 0.45,
+        "out": 10.35,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip05_confianza_noche.mp4",
+        "start": 311.5,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip06_relincho_relampago.mp4",
+        "start": 320.7,
+        "in": 1.3,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip07_cliffhanger_herradura.mp4",
+        "start": 329.4,
+        "in": 0.9,
+        "out": 8.95,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 337.45,
+        "in": 0.8,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 346.65,
+        "in": 0.45,
+        "out": 10.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 356.95,
+        "in": 0.95,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 366.0,
+        "in": 0.65,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 377.1,
+        "in": 0.8,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 386.15,
+        "in": 0.35,
+        "out": 10.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 396.45,
+        "in": 0.65,
+        "out": 8.95,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip01_presion_mayoristas.mp4",
+        "start": 404.75,
+        "in": 0.45,
+        "out": 9.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip02_entrada_valeria.mp4",
+        "start": 413.95,
+        "in": 0.25,
+        "out": 11.35,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip03_autoriza_puja.mp4",
+        "start": 425.05,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip04_comedia_subasta.mp4",
+        "start": 434.25,
+        "in": 0.1,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip05_triunfo_cuota.mp4",
+        "start": 446.1,
+        "in": 0.45,
+        "out": 9.55,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip06_contraataque_ramiro.mp4",
+        "start": 455.2,
+        "in": 0.8,
+        "out": 9.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 464.05,
+        "in": 0.75,
+        "out": 8.95,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip01_frente_ramiro.mp4",
+        "start": 472.25,
+        "in": 0.65,
+        "out": 9.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip02_reconocimiento_abuelo.mp4",
+        "start": 481.35,
+        "in": 0.2,
+        "out": 11.25,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip03_pacto_poncho.mp4",
+        "start": 492.4,
+        "in": 0.05,
+        "out": 9.55,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip04_comedia_trabalenguas.mp4",
+        "start": 501.9,
+        "in": 0.05,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip05_gratitud_valeria.mp4",
+        "start": 513.8,
+        "in": 0.25,
+        "out": 9.45,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip06_irrupcion_jacinto.mp4",
+        "start": 523.0,
+        "in": 0.1,
+        "out": 11.2,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 534.1,
+        "in": 0.05,
+        "out": 9.95,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 544.0,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Pelicula_T1_Parte2",
+        "start": 0.0,
+        "duration": 3.2,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              940,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              940,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "TEMPORADA 1 • PARTE 2 (FINAL CAPS 9–16)",
+            "position": [
+              540,
+              165
+            ],
+            "size": 38,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "LOS ATRAPÓ DÁNDOSE LA MANO EN LA FERIA",
+            "position": [
+              540,
+              212
+            ],
+            "size": 28,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 0.0,
+        "in": 0.1,
+        "out": 2.95,
+        "gain_db": -2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip01_choque.mp4",
+        "start": 2.85,
+        "in": 0.6,
+        "out": 9.9,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip02_humildad.mp4",
+        "start": 12.15,
+        "in": 0.45,
+        "out": 11.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip03_comedia_jacinto.mp4",
+        "start": 23.55,
+        "in": 0.7,
+        "out": 10.0,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip04_alerta.mp4",
+        "start": 32.85,
+        "in": 0.25,
+        "out": 11.45,
+        "gain_db": 1.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip05_sabotaje.mp4",
+        "start": 44.05,
+        "in": 0.4,
+        "out": 9.6,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip06_reglas.mp4",
+        "start": 53.25,
+        "in": 0.9,
+        "out": 9.7,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip07_cliffhanger.mp4",
+        "start": 62.05,
+        "in": 0.4,
+        "out": 8.9,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip01_diagnostico.mp4",
+        "start": 70.55,
+        "in": 1.0,
+        "out": 9.7,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip02_saco.mp4",
+        "start": 79.25,
+        "in": 1.0,
+        "out": 11.8,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip03_complicidad.mp4",
+        "start": 90.05,
+        "in": 0.55,
+        "out": 9.25,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip04_comedia_vigia.mp4",
+        "start": 98.75,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": -0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip05_cerrojo.mp4",
+        "start": 110.35,
+        "in": 0.45,
+        "out": 9.75,
+        "gain_db": 0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip06_irrupcion_aurelio.mp4",
+        "start": 119.65,
+        "in": 0.15,
+        "out": 11.65,
+        "gain_db": -0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip07_cliffhanger_s1.mp4",
+        "start": 131.15,
+        "in": 0.45,
+        "out": 9.85,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip01_fuego_cruzado.mp4",
+        "start": 140.55,
+        "in": 0.45,
+        "out": 9.05,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip02_prueba_saco.mp4",
+        "start": 149.15,
+        "in": 0.05,
+        "out": 11.75,
+        "gain_db": 0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip03_negacion_ramiro.mp4",
+        "start": 160.85,
+        "in": 0.55,
+        "out": 9.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip04_comedia_viento.mp4",
+        "start": 170.15,
+        "in": 0.7,
+        "out": 9.6,
+        "gain_db": 0.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip05_cara_a_cara.mp4",
+        "start": 179.05,
+        "in": 0.55,
+        "out": 9.45,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 187.95,
+        "in": 0.05,
+        "out": 9.35,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip07_cliffhanger.mp4",
+        "start": 197.25,
+        "in": 0.6,
+        "out": 9.0,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 205.65,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 214.65,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 226.25,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 235.25,
+        "in": 0.55,
+        "out": 11.95,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 246.65,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": 1.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 255.75,
+        "in": 0.8,
+        "out": 9.5,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 264.45,
+        "in": 0.7,
+        "out": 9.0,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip01_plan_nocturno.mp4",
+        "start": 272.75,
+        "in": 0.65,
+        "out": 9.65,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip02_comedia_jeringa.mp4",
+        "start": 281.75,
+        "in": 0.7,
+        "out": 11.4,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip03_silbido_lindero.mp4",
+        "start": 292.45,
+        "in": 0.7,
+        "out": 9.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip04_valeria_lindero.mp4",
+        "start": 301.6,
+        "in": 0.45,
+        "out": 10.35,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip05_confianza_noche.mp4",
+        "start": 311.5,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip06_relincho_relampago.mp4",
+        "start": 320.7,
+        "in": 1.3,
+        "out": 10.0,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip07_cliffhanger_herradura.mp4",
+        "start": 329.4,
+        "in": 0.9,
+        "out": 8.95,
+        "gain_db": 1.9
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 337.45,
+        "in": 0.8,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 346.65,
+        "in": 0.45,
+        "out": 10.75,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 356.95,
+        "in": 0.95,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 366.0,
+        "in": 0.65,
+        "out": 11.75,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 377.1,
+        "in": 0.8,
+        "out": 9.85,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 386.15,
+        "in": 0.35,
+        "out": 10.65,
+        "gain_db": -1.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 396.45,
+        "in": 0.65,
+        "out": 8.95,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip01_presion_mayoristas.mp4",
+        "start": 404.75,
+        "in": 0.45,
+        "out": 9.65,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip02_entrada_valeria.mp4",
+        "start": 413.95,
+        "in": 0.25,
+        "out": 11.35,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip03_autoriza_puja.mp4",
+        "start": 425.05,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip04_comedia_subasta.mp4",
+        "start": 434.25,
+        "in": 0.1,
+        "out": 11.95,
+        "gain_db": -1.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip05_triunfo_cuota.mp4",
+        "start": 446.1,
+        "in": 0.45,
+        "out": 9.55,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip06_contraataque_ramiro.mp4",
+        "start": 455.2,
+        "in": 0.8,
+        "out": 9.65,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_15_up/cap15_clip07_cliffhanger_carta.mp4",
+        "start": 464.05,
+        "in": 0.75,
+        "out": 8.95,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip01_frente_ramiro.mp4",
+        "start": 472.25,
+        "in": 0.65,
+        "out": 9.75,
+        "gain_db": 0.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip02_reconocimiento_abuelo.mp4",
+        "start": 481.35,
+        "in": 0.2,
+        "out": 11.25,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip03_pacto_poncho.mp4",
+        "start": 492.4,
+        "in": 0.05,
+        "out": 9.55,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip04_comedia_trabalenguas.mp4",
+        "start": 501.9,
+        "in": 0.05,
+        "out": 11.95,
+        "gain_db": 0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip05_gratitud_valeria.mp4",
+        "start": 513.8,
+        "in": 0.25,
+        "out": 9.45,
+        "gain_db": 2.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip06_irrupcion_jacinto.mp4",
+        "start": 523.0,
+        "in": 0.1,
+        "out": 11.2,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_16_up/cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 534.1,
+        "in": 0.05,
+        "out": 9.95,
+        "gain_db": -2.0
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 14.85,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 2.85,
+        "in": 24.0,
+        "out": 54.0,
+        "gain_db": -9.7
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 32.85,
+        "in": 20.0,
+        "out": 57.7,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 70.55,
+        "in": 30.0,
+        "out": 69.8,
+        "gain_db": -9.7
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 110.35,
+        "in": 18.0,
+        "out": 48.2,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 140.55,
+        "in": 24.0,
+        "out": 62.5,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 179.05,
+        "in": 22.0,
+        "out": 48.6,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 205.65,
+        "in": 26.0,
+        "out": 55.6,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 235.25,
+        "in": 36.0,
+        "out": 73.5,
+        "gain_db": -9.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 272.75,
+        "in": 14.0,
+        "out": 61.95,
+        "gain_db": -9.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 320.7,
+        "in": 22.0,
+        "out": 38.75,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 337.45,
+        "in": 12.0,
+        "out": 51.65,
+        "gain_db": -6.3
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 377.1,
+        "in": 18.0,
+        "out": 45.65,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 404.75,
+        "in": 16.0,
+        "out": 66.45,
+        "gain_db": -6.3
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 455.2,
+        "in": 20.0,
+        "out": 37.05,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 472.25,
+        "in": 18.0,
+        "out": 72.4,
+        "gain_db": -9.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 526.65,
+        "in": 20.0,
+        "out": 37.35,
+        "gain_db": -6.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/t1_parte2_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpen",
+      "comment": "TEMPORADA 1 • PARTE 2 (FINAL CAPS 9–16) — LOS ATRAPÓ DÁNDOSE LA MANO EN LA FERIA",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 2.85,
+      "name": "Cap09",
+      "comment": "Cap 09 — Orgullo en la Puerta Rival",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 70.55,
+      "name": "Cap10",
+      "comment": "Cap 10 — Trampa al Amanecer",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 140.55,
+      "name": "Cap11",
+      "comment": "Cap 11 — Fuego Cruzado en el Corral",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 205.65,
+      "name": "Cap12",
+      "comment": "Cap 12 — La Defensa de Doña Carmen",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 272.75,
+      "name": "Cap13",
+      "comment": "Cap 13 — La Noche de los Remedios",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 337.45,
+      "name": "Cap14",
+      "comment": "Cap 14 — Rumbo al Campo Ferial",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 404.75,
+      "name": "Cap15",
+      "comment": "Cap 15 — Puja de Honor",
+      "color": "#FACC15"
+    },
+    {
+      "seconds": 472.25,
+      "name": "Cap16",
+      "comment": "Cap 16 — El Pacto Bajo el Poncho (Final T1)",
+      "color": "#FACC15"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-T1-Parte2-Caps09-16",
+    "version": 1
+  }
+}

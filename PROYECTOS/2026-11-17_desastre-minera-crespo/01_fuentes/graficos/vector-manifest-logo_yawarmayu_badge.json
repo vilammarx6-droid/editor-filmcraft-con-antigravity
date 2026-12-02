@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "VectorCraft CLI 0.24.1",
+  "created_utc": "2026-11-18T00:20:40Z",
+  "input_file": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\svg\\logo_yawarmayu_badge.svg",
+  "commands_file": null,
+  "output_file": "logo_yawarmayu_badge.png",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\logo_yawarmayu_badge.png",
+  "size_bytes": 34711,
+  "sha256": "DA346A96995136F052E6923AB6CCDFCF54F653225F05873109BA3245F93D0B86",
+  "width": 512,
+  "height": 512,
+  "has_alpha": true
+}

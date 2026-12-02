@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "BSO_02_Emotiva_PampaBlanca_Wakawaqra_VocalPocket_mix.wav",
+  "output_file": "BSO_02_Emotiva_PampaBlanca_Wakawaqra_VocalPocket.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_orgullo_qorilazo\\BSO_02_Emotiva_PampaBlanca_Wakawaqra_VocalPocket.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 167.465,
+  "sample_format": "Int24",
+  "size_bytes": 48230024,
+  "sha256": "3E1B2A55EA30C83BA6C5C21C0273834F9E5A8BD9133203F3C659867D6390F18B",
+  "peak_normalized": false
+}

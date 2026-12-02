@@ -31,13 +31,28 @@ def get_soundcraft_cli():
         except Exception:
             pass
 
-    # 3. Rutas por defecto
+    # 3. Rutas por defecto (versión más reciente)
+    import re
+    from glob import glob
     user_home = os.environ.get("USERPROFILE", "")
-    cand = os.path.join(user_home, ".gemini", "antigravity", "scratch", "craft_tools", "soundcraft", "soundcraft-0.13.1-windows-x64-portable", "soundcraft-cli.exe")
-    if os.path.exists(cand):
-        return cand
+    cands = sorted(
+        glob(os.path.join(user_home, ".gemini", "antigravity", "scratch", "craft_tools", "soundcraft", "*", "soundcraft-cli.exe")),
+        key=lambda p: tuple(int(x) for x in m.groups()) if (m := re.search(r"(\d+)\.(\d+)\.(\d+)", p)) else (0, 0, 0),
+        reverse=True,
+    )
+    if cands:
+        return cands[0]
     
     return "soundcraft-cli.exe"
+
+def get_soundcraft_version(sc_cli):
+    try:
+        r = subprocess.run([sc_cli, "--version"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=5)
+        if r.returncode == 0 and r.stdout.strip():
+            return f"SoundCraft CLI {r.stdout.strip().split()[-1]}"
+    except Exception:
+        pass
+    return "SoundCraft CLI"
 
 def sha256_file(filepath):
     h = hashlib.sha256()
@@ -127,7 +142,7 @@ def process_audio(input_file, output_file=None, rate=48000, bit_depth=24, normal
 
     manifest = {
         "status": "ok",
-        "engine": "SoundCraft CLI 0.13.1",
+        "engine": get_soundcraft_version(sc_cli),
         "input_file": os.path.basename(abs_in),
         "output_file": os.path.basename(abs_out),
         "output_path": abs_out,

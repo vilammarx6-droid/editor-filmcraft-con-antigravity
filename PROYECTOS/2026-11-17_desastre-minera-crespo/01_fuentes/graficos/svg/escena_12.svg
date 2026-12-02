@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="36" y="108" width="1008" height="614" rx="22" />
+    </clipPath>
+    <linearGradient id="skyDawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E0403" />
+      <stop offset="55%" stop-color="#6A0B04" />
+      <stop offset="100%" stop-color="#C96A12" />
+    </linearGradient>
+    <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140303" />
+      <stop offset="65%" stop-color="#420704" />
+      <stop offset="100%" stop-color="#7C0A02" />
+    </linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0305" />
+      <stop offset="100%" stop-color="#28090B" />
+    </linearGradient>
+    <linearGradient id="skyHope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F0708" />
+      <stop offset="55%" stop-color="#6B140C" />
+      <stop offset="100%" stop-color="#D99B16" />
+    </linearGradient>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1080" fill="#120303" />
+
+  <rect x="36" y="30" width="14" height="52" rx="4" fill="#F7E017" />
+  <rect x="60" y="30" width="690" height="52" rx="10" fill="#1E0B0A" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="82" y="65" font-family="Impact, 'Arial Narrow', sans-serif" font-size="27" letter-spacing="1.2" fill="#F7E017">12 / 12</text>
+  <line x1="172" y1="40" x2="172" y2="72" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="190" y="63" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.6" fill="#FFFDF5">¿QUIÉN PROTEGE EL AGUA? · CIERRE</text>
+
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="#120303" />
+  <g clip-path="url(#stageClip)">
+    
+    <rect x="36" y="108" width="1008" height="614" fill="url(#skyHope)"/>
+    <circle cx="540" cy="365" r="145" fill="#F7E017"/>
+    <circle cx="540" cy="365" r="185" fill="#F7E017" opacity="0.22"/>
+    <circle cx="540" cy="365" r="225" fill="#F7E017" opacity="0.09"/>
+    
+    <path d="M 20,495 L 140,360 L 245,430 L 385,310 L 520,410 L 675,325 L 810,425 L 945,340 L 1060,495 Z" fill="#3E0A06" />
+    <path d="M 20,505 L 110,420 L 220,475 L 340,390 L 470,465 L 610,380 L 760,460 L 910,400 L 1060,505 Z" fill="#230504" />
+    
+    <path d="M 36,495 Q 540,468 1044,495 L 1044,722 L 36,722 Z" fill="#1C0C08"/>
+    <path d="M 540,492 C 510,545 605,585 520,635 C 455,675 410,695 365,722 L 505,722 C 565,675 660,615 585,540 C 565,520 555,505 552,492 Z" fill="#7DD3FC" stroke="#FFFDF5" stroke-width="4"/>
+    <path d="M 544,502 C 522,548 608,584 528,635 C 478,668 446,692 418,722" fill="none" stroke="#FFFDF5" stroke-width="4" stroke-linecap="round"/>
+
+    
+    <g transform="translate(520,622) rotate(-18) scale(0.65)">
+      <polygon points="-38,0 -56,-14 -52,0 -56,14" fill="#F7E017" stroke="#120303" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M -38,0 Q -8,-22 36,0 Q -8,22 -38,0 Z" fill="#F7E017" stroke="#120303" stroke-width="3.5"/>
+      <circle cx="22" cy="-2" r="3.5" fill="#120303"/>
+    </g>
+    
+    
+    <g transform="translate(468,682) rotate(-24) scale(0.68)">
+      <polygon points="-38,0 -56,-14 -52,0 -56,14" fill="#F7E017" stroke="#120303" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M -38,0 Q -8,-22 36,0 Q -8,22 -38,0 Z" fill="#F7E017" stroke="#120303" stroke-width="3.5"/>
+      <circle cx="22" cy="-2" r="3.5" fill="#120303"/>
+    </g>
+    
+
+    
+    <g transform="translate(245,650) scale(1.18,1.18)">
+      <rect x="-18" y="-28" width="11" height="28" rx="4" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+      <rect x="7" y="-28" width="11" height="28" rx="4" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+      <ellipse cx="-13" cy="2" rx="11" ry="5" fill="#120303"/>
+      <ellipse cx="13" cy="2" rx="11" ry="5" fill="#120303"/>
+
+      <path d="M -32,-78 L 32,-78 L 54,-22 L -54,-22 Z" fill="#7C0A02" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -49,-36 L 49,-36" stroke="#F7E017" stroke-width="5"/>
+      <path d="M -45,-45 L 45,-45" stroke="#FFFDF5" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+      
+        <path d="M -28,-118 L -42,-68" fill="none" stroke="#FFFDF5" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="-43" cy="-65" r="7.5" fill="#E6B89C" stroke="#120303" stroke-width="3"/>
+        <path d="M 28,-118 L 44,-68" fill="none" stroke="#FFFDF5" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="45" cy="-65" r="7.5" fill="#E6B89C" stroke="#120303" stroke-width="3"/>
+        
+
+      <path d="M -34,-128 L 34,-128 L 42,-74 L -42,-74 Z" fill="#FFFDF5" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -34,-128 L 34,-128 L 28,-88 L 0,-74 L -28,-88 Z" fill="#7C0A02" stroke="#120303" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M -26,-116 L -12,-104 L 0,-116 L 12,-104 L 26,-116" fill="none" stroke="#F7E017" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <path d="M -22,-158 Q -30,-130 -24,-104" fill="none" stroke="#120303" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 22,-158 Q 30,-130 24,-104" fill="none" stroke="#120303" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="-24" cy="-102" r="4" fill="#F7E017"/>
+      <circle cx="24" cy="-102" r="4" fill="#F7E017"/>
+
+      <circle cx="0" cy="-165" r="27" fill="#E6B89C" stroke="#120303" stroke-width="4"/>
+      <circle cx="-10" cy="-167" r="4.5" fill="#FFFDF5"/>
+      <circle cx="10" cy="-167" r="4.5" fill="#FFFDF5"/>
+      <circle cx="-10" cy="-167" r="2.6" fill="#120303"/>
+      <circle cx="10" cy="-167" r="2.6" fill="#120303"/>
+      <path d="M -17,-179 Q -10,-183 -3,-179 M 3,-179 Q 10,-183 17,-179" fill="none" stroke="#120303" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M -9,-149 Q 0,-141 9,-149" fill="none" stroke="#120303" stroke-width="3.5" stroke-linecap="round" />
+
+      <ellipse cx="0" cy="-191" rx="44" ry="8" fill="#120303" stroke="#F7E017" stroke-width="2"/>
+      <path d="M -24,-191 L -19,-219 Q 0,-225 19,-219 L 24,-191 Z" fill="#120303" stroke="#120303" stroke-width="3"/>
+      <rect x="-22" y="-199" width="44" height="7" rx="2" fill="#F7E017"/>
+    </g>
+    
+    
+    <g transform="translate(372,652) scale(-1.18,1.18)">
+      
+        <rect x="-20" y="-56" width="14" height="54" rx="5" fill="#2A1D1B" stroke="#120303" stroke-width="3.5"/>
+        <rect x="6" y="-56" width="14" height="54" rx="5" fill="#2A1D1B" stroke="#120303" stroke-width="3.5"/>
+        <ellipse cx="-13" cy="2" rx="12" ry="5.5" fill="#120303"/>
+        <ellipse cx="13" cy="2" rx="12" ry="5.5" fill="#120303"/>
+        
+      
+        <path d="M -32,-120 L -46,-70" fill="none" stroke="#D49B78" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="-47" cy="-66" r="8" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+        <path d="M 32,-120 L 52,-82" fill="none" stroke="#D49B78" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="54" cy="-78" r="8" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+        
+
+      <path d="M -32,-136 L 32,-136 L 52,-58 L 0,-42 L -52,-58 Z" fill="#1E0B0A" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -42,-78 L 0,-64 L 42,-78" fill="none" stroke="#7C0A02" stroke-width="9"/>
+      <path d="M -45,-66 L 0,-52 L 45,-66" fill="none" stroke="#F7E017" stroke-width="5"/>
+
+      <circle cx="0" cy="-167" r="27" fill="#D49B78" stroke="#120303" stroke-width="4"/>
+      <circle cx="-10" cy="-169" r="4.5" fill="#FFFDF5"/>
+      <circle cx="10" cy="-169" r="4.5" fill="#FFFDF5"/>
+      <circle cx="-10" cy="-169" r="2.6" fill="#120303"/>
+      <circle cx="10" cy="-169" r="2.6" fill="#120303"/>
+      <path d="M -17,-179 Q -10,-183 -3,-179 M 3,-179 Q 10,-183 17,-179" fill="none" stroke="#120303" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M -9,-153 Q 0,-145 9,-153" fill="none" stroke="#120303" stroke-width="3.5" stroke-linecap="round"/>
+      
+
+      <path d="M -27,-184 Q -26,-216 0,-222 Q 26,-216 27,-184 Z" fill="#7C0A02" stroke="#120303" stroke-width="3.5"/>
+      <path d="M -27,-184 L -30,-155 L -21,-158 L -20,-182 Z" fill="#7C0A02" stroke="#120303" stroke-width="2.5"/>
+      <path d="M 27,-184 L 30,-155 L 21,-158 L 20,-182 Z" fill="#7C0A02" stroke="#120303" stroke-width="2.5"/>
+      <rect x="-26" y="-190" width="52" height="7" fill="#F7E017"/>
+      <circle cx="0" cy="-224" r="6.5" fill="#F7E017" stroke="#120303" stroke-width="2.5"/>
+    </g>
+    
+    
+    <g transform="translate(835,658) scale(-1.05,1.05)">
+      <rect x="-26" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <rect x="-8" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <rect x="14" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <ellipse cx="0" cy="-46" rx="34" ry="22" fill="#FFFDF5" stroke="#120303" stroke-width="3.5"/>
+      <path d="M 18,-52 Q 26,-86 24,-104" fill="none" stroke="#FFFDF5" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 18,-52 Q 26,-86 24,-104" fill="none" stroke="#120303" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="28" cy="-108" rx="16" ry="13" fill="#FFFDF5" stroke="#120303" stroke-width="3.5"/>
+      <polygon points="18,-118 14,-138 25,-122" fill="#FFFDF5" stroke="#120303" stroke-width="3"/>
+      <polygon points="28,-119 32,-139 37,-120" fill="#FFFDF5" stroke="#120303" stroke-width="3"/>
+      <circle cx="33" cy="-110" r="3" fill="#120303"/>
+      <ellipse cx="40" cy="-104" rx="6" ry="4.5" fill="#D49B78"/>
+      <circle cx="19" cy="-120" r="4" fill="#7C0A02"/>
+    </g>
+    
+
+    <rect x="115" y="136" width="850" height="64" rx="14" fill="#120303" opacity="0.90" stroke="#F7E017" stroke-width="3.5"/>
+    <text x="540" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#F7E017">¿QUIÉN PROTEGE REALMENTE EL AGUA?</text>
+    
+  </g>
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="none" stroke="#7C0A02" stroke-width="4" />
+
+  <line x1="36" y1="734" x2="1044" y2="734" stroke="#7C0A02" stroke-width="3" />
+  <rect x="36" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+  <rect x="954" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+</svg>

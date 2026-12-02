@@ -1,0 +1,35 @@
+﻿{
+    "chapter":  15,
+    "title":  "Puja de Honor",
+    "formula":  "Viral v2 (Cold-Open 0:00-0:02.75 + V3 Top Hook 3.1s)",
+    "timestamp":  "2026-11-26T12:46:05.5729540-05:00",
+    "flow_credits_spent":  77,
+    "flow_credits_remaining":  745,
+    "deliverables":  {
+                         "master_mp4":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap15_v01_master.mp4",
+                                            "bytes":  149534833,
+                                            "sha256":  "09E3C6451AE4CC06B83302DBEC55A04835305FA28F3D5D4A0F9EE5ECF0DED042"
+                                        },
+                         "fcproj":  {
+                                        "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap15_v01.fcproj",
+                                        "bytes":  43331,
+                                        "sha256":  "479B163A0166011D83A02FEFBFBBEE3ADA426E55780399E3DC69545B3E67E2B0"
+                                    },
+                         "cover_jpg":  {
+                                           "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap15.jpg",
+                                           "bytes":  307025,
+                                           "sha256":  "6E1F054225F0F5A307CA034F8D34D1F56F688756A905CAFB4AACB84702EDF921"
+                                       },
+                         "collage_qc":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap15.png",
+                                            "bytes":  733509,
+                                            "sha256":  "F672BC68F30C382FD20B1E56F56F4AF3EC28454952BC18412C33067F66206D3D"
+                                        }
+                     },
+    "downloads_copies":  [
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP15_Puja_de_Honor_v01_master.mp4",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP15_Puja_de_Honor_v01.fcproj",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP15_Puja_de_Honor_portada.jpg"
+                         ]
+}

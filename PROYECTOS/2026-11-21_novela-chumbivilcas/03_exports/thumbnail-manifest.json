@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "engine": "PhotoCraft CLI 2026-11-12)",
+  "thumbnail_file": "thumbnail_t1_parte2.jpg",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_t1_parte2.jpg",
+  "width": 1080,
+  "height": 1920,
+  "aspect": "9:16",
+  "size_bytes": 343863,
+  "sha256": "ED5FE68854F7F027565E99682AF2D03F515DB02623C2460F9588DD6C8FA3BE3F",
+  "source_image": "hero_t1_parte2.png",
+  "source_sha256": "E4BD6D740CA38AB29188E1B5CAFF41B651E05335B85F625CCDA30D188E8FD7AF"
+}

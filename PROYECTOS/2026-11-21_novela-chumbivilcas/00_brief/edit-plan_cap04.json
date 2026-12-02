@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 4 — La Cuenta de los Mendoza (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Fonda->Plaza y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_04_La_Cuenta_de_los_Mendoza",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 66.5,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip01_recibo.mp4",
+        "start": 0.0,
+        "in": 1.0,
+        "out": 8.9,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip02_mate_hirviendo.mp4",
+        "start": 7.9,
+        "in": 0.6,
+        "out": 11.4,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip03_orgullo.mp4",
+        "start": 18.7,
+        "in": 0.6,
+        "out": 9.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip04_salida_fonda.mp4",
+        "start": 27.8,
+        "in": 0.8,
+        "out": 11.9,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip05_cruce_plaza.mp4",
+        "start": 38.9,
+        "in": 0.7,
+        "out": 9.2,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip06_advertencia.mp4",
+        "start": 47.4,
+        "in": 0.3,
+        "out": 9.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip07_cliffhanger.mp4",
+        "start": 56.8,
+        "in": 0.3,
+        "out": 10.0,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 66.5,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip01_recibo.mp4",
+        "start": 0.0,
+        "in": 1.0,
+        "out": 8.9,
+        "gain_db": 2.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip02_mate_hirviendo.mp4",
+        "start": 7.9,
+        "in": 0.6,
+        "out": 11.4,
+        "gain_db": 5.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip03_orgullo.mp4",
+        "start": 18.7,
+        "in": 0.6,
+        "out": 9.7,
+        "gain_db": 5.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip04_salida_fonda.mp4",
+        "start": 27.8,
+        "in": 0.8,
+        "out": 11.9,
+        "gain_db": 3.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip05_cruce_plaza.mp4",
+        "start": 38.9,
+        "in": 0.7,
+        "out": 9.2,
+        "gain_db": 2.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip06_advertencia.mp4",
+        "start": 47.4,
+        "in": 0.3,
+        "out": 9.7,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_04/cap04_clip07_cliffhanger.mp4",
+        "start": 56.8,
+        "in": 0.3,
+        "out": 10.0,
+        "gain_db": 0.8
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Comedia_Secret_Garden_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 6.0,
+        "out": 44.9,
+        "gain_db": -11.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 38.9,
+        "in": 10.0,
+        "out": 37.6,
+        "gain_db": -8.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_04/cap04_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Recibo", "comment": "Mateo revisa recibo de Valeria en fonda", "color": "#F59E0B" },
+    { "seconds": 7.9, "name": "MateHirviendo", "comment": "Truco de Doña Carmen con el mate hirviendo", "color": "#22C55E" },
+    { "seconds": 18.7, "name": "Orgullo", "comment": "Promesa qorilazo de Mateo", "color": "#38BDF8" },
+    { "seconds": 27.8, "name": "SalidaFonda", "comment": "Valeria sale y Mateo la sigue", "color": "#A855F7" },
+    { "seconds": 38.9, "name": "PlazaSantoTomas", "comment": "Cruce bajo los arcos coloniales + Suspenso Mixkit", "color": "#38BDF8" },
+    { "seconds": 47.4, "name": "Advertencia", "comment": "Valeria advierte a Mateo + Lucas al fondo", "color": "#EF4444" },
+    { "seconds": 56.8, "name": "Cliffhanger", "comment": "Pista de Ramiro + Lucas llega con foto del contrato", "color": "#EF4444" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap04",
+    "version": 1
+  }
+}

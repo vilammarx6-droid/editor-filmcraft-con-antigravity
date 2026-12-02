@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  11,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:54:11.3071884-05:00",
+    "lufs":  "-14.2 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "68.50s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap11_v02_master.mp4",
+                       "bytes":  139183880,
+                       "sha256":  "D46E5322F2A9AE8B2226407A30EA96DAF07E13FBBDBF3428E82B8E0605378A07"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap11_v02.fcproj",
+                   "bytes":  43233,
+                   "sha256":  "6420DD2C1368F4AB82CA4B9383864FE5B887C727D6647FC7C0F6AF09FEF95E63"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP11_Fuego_Cruzado_en_el_Corral_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP11_Fuego_Cruzado_en_el_Corral_v02_VIRAL.fcproj"
+                  ]
+}

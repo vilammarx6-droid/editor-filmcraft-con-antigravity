@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 7 — Palabra de Nieto (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Suspenso->Emotiva y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_07_Palabra_de_Nieto",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 66.2,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 0.0,
+        "in": 0.7,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 9.3,
+        "in": 0.65,
+        "out": 9.95,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 18.6,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 27.8,
+        "in": 0.7,
+        "out": 11.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 38.8,
+        "in": 0.8,
+        "out": 9.7,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 47.7,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 56.7,
+        "in": 0.3,
+        "out": 9.8,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 66.2,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 0.0,
+        "in": 0.7,
+        "out": 10.0,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 9.3,
+        "in": 0.65,
+        "out": 9.95,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 18.6,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 27.8,
+        "in": 0.7,
+        "out": 11.7,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 38.8,
+        "in": 0.8,
+        "out": 9.7,
+        "gain_db": 2.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 47.7,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 56.7,
+        "in": 0.3,
+        "out": 9.8,
+        "gain_db": 2.6
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 61.7,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 47.7,
+        "in": 18.0,
+        "out": 36.5,
+        "gain_db": -9.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_07/cap07_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Irrupcion", "comment": "Mateo frena la firma de Don Aurelio a las 4:55 p.m.", "color": "#EF4444" },
+    { "seconds": 9.3, "name": "Defensa", "comment": "Mateo abre la página del contrato", "color": "#F59E0B" },
+    { "seconds": 18.6, "name": "Revelacion", "comment": "Don Aurelio descubre el plazo oculto de 15 días", "color": "#EF4444" },
+    { "seconds": 27.8, "name": "PruebaLucas", "comment": "Comedia de Lucas con la hoja del pulgar gigante", "color": "#22C55E" },
+    { "seconds": 38.8, "name": "Excusa", "comment": "Ramiro desafía a Mateo", "color": "#A855F7" },
+    { "seconds": 47.7, "name": "Duelo", "comment": "Don Aurelio impone silencio + Piano Mixkit", "color": "#38BDF8" },
+    { "seconds": 56.7, "name": "Ultimatum", "comment": "Ultimátum hasta la feria del domingo (corte seco)", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap07",
+    "version": 1
+  }
+}

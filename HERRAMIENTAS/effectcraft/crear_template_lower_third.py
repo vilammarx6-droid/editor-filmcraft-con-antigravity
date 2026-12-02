@@ -10,7 +10,13 @@ Constructor del template limpio 'lower-third' para EffectCraft.
 import os
 import sys
 import json
+import re
 import subprocess
+from glob import glob
+
+def _semver_key(path):
+    m = re.search(r"(\d+)\.(\d+)\.(\d+)", path)
+    return tuple(int(x) for x in m.groups()) if m else (0, 0, 0)
 
 def get_effectcraft_cli():
     # 1. Variable de entorno
@@ -26,10 +32,10 @@ def get_effectcraft_cli():
             if cfg.get("effectcraft_cli") and os.path.exists(cfg["effectcraft_cli"]):
                 return cfg["effectcraft_cli"]
 
-    # 3. Fallback
-    cand = os.path.expanduser(r"~/.gemini/antigravity/scratch/craft_tools/effectcraft/effectcraft-0.11.1-windows-x64-portable/effectcraft-cli.exe")
-    if os.path.exists(cand):
-        return cand
+    # 3. Fallback dinámico (versión más reciente)
+    cands = sorted(glob(os.path.expanduser(r"~/.gemini/antigravity/scratch/craft_tools/effectcraft/*/effectcraft-cli.exe")), key=_semver_key, reverse=True)
+    if cands:
+        return cands[0]
         
     raise FileNotFoundError("No se encontró effectcraft-cli.exe. Ejecuta setup-entorno.ps1")
 

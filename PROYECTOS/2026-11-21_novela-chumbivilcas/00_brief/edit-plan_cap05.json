@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 5 — La Cláusula Oculta (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Suspenso->Clímax y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_05_La_Clausula_Oculta",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 70.2,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 0.0,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 9.1,
+        "in": 0.55,
+        "out": 11.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 20.2,
+        "in": 0.3,
+        "out": 9.9,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 29.8,
+        "in": 0.6,
+        "out": 11.4,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 40.6,
+        "in": 0.6,
+        "out": 9.7,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 49.7,
+        "in": 0.9,
+        "out": 11.6,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 60.4,
+        "in": 0.2,
+        "out": 10.0,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 70.2,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip01_foto_espia.mp4",
+        "start": 0.0,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": -1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip02_clausula.mp4",
+        "start": 9.1,
+        "in": 0.55,
+        "out": 11.65,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip03_explicacion.mp4",
+        "start": 20.2,
+        "in": 0.3,
+        "out": 9.9,
+        "gain_db": 1.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip04_urgencia.mp4",
+        "start": 29.8,
+        "in": 0.6,
+        "out": 11.4,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip05_emboscada.mp4",
+        "start": 40.6,
+        "in": 0.6,
+        "out": 9.7,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip06_manotazo.mp4",
+        "start": 49.7,
+        "in": 0.9,
+        "out": 11.6,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_05/cap05_clip07_cliffhanger.mp4",
+        "start": 60.4,
+        "in": 0.2,
+        "out": 10.0,
+        "gain_db": -1.1
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 6.0,
+        "out": 46.6,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 40.6,
+        "in": 12.0,
+        "out": 41.6,
+        "gain_db": -4.2
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_05/cap05_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "FotoEspia", "comment": "Comedia del dedo gordo de Lucas en la banca", "color": "#22C55E" },
+    { "seconds": 9.1, "name": "Clausula3", "comment": "Mateo descubre la cláusula de transferencia automática", "color": "#F59E0B" },
+    { "seconds": 20.2, "name": "Plazo15Dias", "comment": "Explicación de la trampa de 15 días", "color": "#38BDF8" },
+    { "seconds": 29.8, "name": "Urgencia", "comment": "Pánico cómico de Lucas y salida a Pampa Blanca", "color": "#22C55E" },
+    { "seconds": 40.6, "name": "Emboscada", "comment": "Ramiro les cierra el paso bajo los portales", "color": "#EF4444" },
+    { "seconds": 49.7, "name": "CelularRojo", "comment": "Ramiro arrebata el celular rojo de Lucas", "color": "#EF4444" },
+    { "seconds": 60.4, "name": "FirmaLasCinco", "comment": "Cliffhanger: tu abuelo firma hoy a las cinco", "color": "#EF4444" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap05",
+    "version": 1
+  }
+}

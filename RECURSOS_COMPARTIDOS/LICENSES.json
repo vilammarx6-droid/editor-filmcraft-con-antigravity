@@ -72,6 +72,84 @@
       "attribution_required": false,
       "commercial_use": false,
       "warning": "Grabaciones protegidas por derechos comerciales. Solo para pruebas internas o uso satírico. No comercial."
+    },
+    {
+      "path": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Silent Descent - Eugenio Mininni",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Drama / Telenovela Tension)"
+    },
+    {
+      "path": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Piano Reflections - Ahjay Stelino",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Emotional / Heartfelt)"
+    },
+    {
+      "path": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Tapis - Eugenio Mininni",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Suspense / Intrigue)"
+    },
+    {
+      "path": "01_musica/novela_mixkit/Comedia_Secret_Garden_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Secret Garden - Eugenio Mininni",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Playful / Light Comedy)"
+    },
+    {
+      "path": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Forever in My Heart - Michael Ramir C.",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Warm Acoustic Folk)"
+    },
+    {
+      "path": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+      "license": "Mixkit-Free",
+      "source": "https://mixkit.co/free-stock-music/",
+      "author": "Epical Drums 05 - Grigoriy Nuzhny",
+      "attribution_required": false,
+      "notes": "Instrumental soundtrack (Epic Climax / Cliffhanger)"
+    },
+    {
+      "file": "01_musica/bso_moderna_qorilazo/MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+      "title": "Trap Andino Accion 116 BPM (BSO Moderna Orgullo Qorilazo)",
+      "author": "Generacion Original Google Flow Music (Lyria 3.5) + SoundCraft 48kHz/24-bit",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "attribution_required": false,
+      "source_url": "https://www.flowmusic.app/",
+      "commercial_use": true,
+      "notes": "Instrumental moderno 116 BPM (trap andino + charango + bajo 808) para confrontacion y accion."
+    },
+    {
+      "file": "01_musica/bso_moderna_qorilazo/MODERNA_02_Urbano_Feria_NeoHuayno_120bpm.wav",
+      "title": "Urbano Feria Neo-Huayno 120 BPM (BSO Moderna Orgullo Qorilazo)",
+      "author": "Generacion Original Google Flow Music (Lyria 3.5) + SoundCraft 48kHz/24-bit",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "attribution_required": false,
+      "source_url": "https://www.flowmusic.app/",
+      "commercial_use": true,
+      "notes": "Instrumental moderno 120 BPM (neo-huayno urbano + percusion moderna + arpa/charango) para ferias y galopes."
+    },
+    {
+      "file": "01_musica/bso_moderna_qorilazo/MODERNA_03_Pop_Drama_Andino_105bpm.wav",
+      "title": "Pop Drama Andino 105 BPM (BSO Moderna Orgullo Qorilazo)",
+      "author": "Generacion Original Google Flow Music (Lyria 3.5) + SoundCraft 48kHz/24-bit",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "attribution_required": false,
+      "source_url": "https://www.flowmusic.app/",
+      "commercial_use": true,
+      "notes": "Instrumental moderno 105 BPM (pop drama andino + cuerdas cinematograficas + groove moderno) para romance y drama."
     }
   ]
 }

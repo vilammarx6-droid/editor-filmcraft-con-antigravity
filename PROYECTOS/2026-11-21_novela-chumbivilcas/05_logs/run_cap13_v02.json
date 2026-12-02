@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  13,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T18:00:09.8354539-05:00",
+    "lufs":  "-14.3 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "67.20s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap13_v02_master.mp4",
+                       "bytes":  143519744,
+                       "sha256":  "18A28901E2F3B3DEE17C9A124C5D453984CDFC4BBD13A0A342E0A71E54247E05"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap13_v02.fcproj",
+                   "bytes":  42537,
+                   "sha256":  "A5817CC8ABD8936D7ADD94300377394D97FFA1603712B0A9EC95328600346B6A"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP13_La_Noche_de_los_Remedios_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP13_La_Noche_de_los_Remedios_v02_VIRAL.fcproj"
+                  ]
+}

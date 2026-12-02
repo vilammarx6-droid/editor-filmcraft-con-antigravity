@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  9,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:43:34.6244133-05:00",
+    "lufs":  "-14.2 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "70.40s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap09_v02_master.mp4",
+                       "bytes":  139794439,
+                       "sha256":  "A63806AF82ED2077B86550F2F8EB1A383EEECC2C237DF1CD8B4457E837B3E42D"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap09_v02.fcproj",
+                   "bytes":  42174,
+                   "sha256":  "B66E2B5970EA42DB7AE76AE326E921F547A880EBA9F421B25A2AF2D1D9DD79BE"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP09_Orgullo_en_la_Puerta_Rival_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP09_Orgullo_en_la_Puerta_Rival_v02_VIRAL.fcproj"
+                  ]
+}

@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  14,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T18:03:34.0943219-05:00",
+    "lufs":  "-14.1 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "70.00s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap14_v02_master.mp4",
+                       "bytes":  141424032,
+                       "sha256":  "1BAF630C1F9B5BB4FB1AE403E30799C9293B189F0735F4FD92700B657DCAD622"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap14_v02.fcproj",
+                   "bytes":  43301,
+                   "sha256":  "11A11FE27ED0FC8EFA902B38DEFA523F86FF66DB2813D64AB930A3CE75C554CD"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP14_Rumbo_al_Campo_Ferial_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP14_Rumbo_al_Campo_Ferial_v02_VIRAL.fcproj"
+                  ]
+}

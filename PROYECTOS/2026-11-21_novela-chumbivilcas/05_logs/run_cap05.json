@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_05",
+  "title": "La Cláusula Oculta",
+  "version": "v01",
+  "timestamp": "2026-11-22T15:44:24.833769",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Suspenso -> Climax), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 82,
+  "google_flow_points_remaining": 427,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap05_v01_master.mp4",
+      "sha256": "F48C0D357F9BB48B2920D386E87EA770E7B81C385749571DA63917C359726F88",
+      "bytes": 163651189
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap05_v01.fcproj",
+      "sha256": "C5AF694C972AA2D20E1845919DFBD5E4964AE28327D1EE41E48FBAADF8F7558D",
+      "bytes": 31111
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap05.jpg",
+      "sha256": "2D62792D03CDA3A2572B0A0E945BA04C5B4DBD5D48132C1124CB1EFA6BDA697C",
+      "bytes": 306660
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap05.png",
+      "sha256": "DED5C6BC05ADE66789A28A9AA51C733E8370B57DC9B6649720B87094E848E052",
+      "bytes": 713430
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap05.json",
+      "sha256": "7159379475A25D2DA1730FE1DBDA35A4F69EA4D185351B77FC6CF184C32586F1",
+      "bytes": 5685
+    }
+  }
+}

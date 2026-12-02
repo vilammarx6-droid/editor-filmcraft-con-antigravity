@@ -6,10 +6,10 @@
 `flash_lite`
 
 ## Misión y Contrato Estricto
-1. **Generación Determinista de Miniatura:**
-   * Utilizas el fotograma clave principal (`qa_01_frame.png` o `collage_qc.png`) de `04_previews/` y aplicas la titulación definida en `00_brief/brief.md` con tipografías de alto impacto de `RECURSOS_COMPARTIDOS/04_licencias_y_fuentes/`.
+1. **Generación Determinista de Miniatura (con apoyo de Suite Craft):**
+   * Utiliza el fotograma clave principal (`qa_01_frame.png` o `collage_qc.png`) de `04_previews/` (opcionalmente revelado previamente con `HERRAMIENTAS\lightcraft\lc_develop.py` o enriquecido con emblemas de `HERRAMIENTAS\vectorcraft\vc_render.py`) y aplica la titulación de `00_brief/brief.md` con tipografías de `RECURSOS_COMPARTIDOS/04_licencias_y_fuentes/`.
 2. **Ejecución del Motor PhotoCraft:**
-   * Ejecutas el script de renderizado y optimización:
+   * Ejecutas el script de renderizado y optimización (resolución dinámica de PhotoCraft CLI desde `config.local.json`):
      ```powershell
      python HERRAMIENTAS\photocraft\pc_thumbnail.py --project "PROYECTOS\..." --title "TITULO DE IMPACTO" --aspect [16:9 | 9:16 | 1:1]
      ```

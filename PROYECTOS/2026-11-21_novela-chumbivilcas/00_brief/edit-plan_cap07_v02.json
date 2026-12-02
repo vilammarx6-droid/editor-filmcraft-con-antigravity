@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 07 v02 — Fórmula Viral v2 (Cold-Open 3.7s + Titular Gancho Superior 3.8s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_07_Palabra_de_Nieto_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 69.9,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 0.45,
+        "out": 4.15,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 3.7,
+        "in": 0.7,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 13.0,
+        "in": 0.65,
+        "out": 9.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 22.3,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 31.5,
+        "in": 0.7,
+        "out": 11.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 42.5,
+        "in": 0.8,
+        "out": 9.7,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 51.4,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 60.4,
+        "in": 0.3,
+        "out": 9.8,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 69.9,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap07",
+        "start": 0.0,
+        "duration": 3.8,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "ULTIMÁTUM DEL ABUELO",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "SI FALLA EL DOMINGO PIERDE LA ESTANCIA",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 0.45,
+        "out": 4.15,
+        "gain_db": 2.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip01_irrupcion.mp4",
+        "start": 3.7,
+        "in": 0.7,
+        "out": 10.0,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip02_defensa.mp4",
+        "start": 13.0,
+        "in": 0.65,
+        "out": 9.95,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip03_revelacion.mp4",
+        "start": 22.3,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip04_comedia_lucas.mp4",
+        "start": 31.5,
+        "in": 0.7,
+        "out": 11.7,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip05_excusa.mp4",
+        "start": 42.5,
+        "in": 0.8,
+        "out": 9.7,
+        "gain_db": 2.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip06_duelo.mp4",
+        "start": 51.4,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_07/cap07_clip07_cliffhanger.mp4",
+        "start": 60.4,
+        "in": 0.3,
+        "out": 9.8,
+        "gain_db": 2.6
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 15.7,
+        "gain_db": -4.2
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 3.7,
+        "in": 14.0,
+        "out": 61.7,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 51.4,
+        "in": 18.0,
+        "out": 36.5,
+        "gain_db": -9.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_07/cap07_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (3.7s) + Titular Superior (3.8s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 3.7,
+      "name": "Irrupcion",
+      "comment": "Mateo frena la firma de Don Aurelio a las 4:55 p.m.",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 13.0,
+      "name": "Defensa",
+      "comment": "Mateo abre la página del contrato",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 22.3,
+      "name": "Revelacion",
+      "comment": "Don Aurelio descubre el plazo oculto de 15 días",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 31.5,
+      "name": "PruebaLucas",
+      "comment": "Comedia de Lucas con la hoja del pulgar gigante",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 42.5,
+      "name": "Excusa",
+      "comment": "Ramiro desafía a Mateo",
+      "color": "#A855F7"
+    },
+    {
+      "seconds": 51.4,
+      "name": "Duelo",
+      "comment": "Don Aurelio impone silencio + Piano Mixkit",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 60.4,
+      "name": "Ultimatum",
+      "comment": "Ultimátum hasta la feria del domingo (corte seco)",
+      "color": "#EAB308"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap07",
+    "version": 2
+  }
+}

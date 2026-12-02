@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI 0.13.1",
+  "input_file": "locucion_raw.wav",
+  "output_file": "locucion_48k.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\audio\\locucion_48k.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 427.89733333333334,
+  "sample_format": "Int24",
+  "size_bytes": 123234536,
+  "sha256": "35989834D902F93915DEC9B0FC0907AA9EFAC79C86CCDF4DCB98E08E573111EB",
+  "peak_normalized": false
+}

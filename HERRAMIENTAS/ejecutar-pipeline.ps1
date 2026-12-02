@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Orquestador Determinista de Produccion y Quality Gate para FilmCraft.
 
@@ -166,10 +166,11 @@ if ($LASTEXITCODE -ne 0) {
     throw "FALLO CRITICO: La linea de tiempo de FilmCraft en $($fcprojFile.Name) esta corrupta o no pudo ser leida."
 }
 
-# 4. Validacion de Manifiestos de Motion Graphics (EffectCraft)
-Write-Host "`n[Fase 3/6] Validacion de Activos y Manifiestos de EffectCraft..." -ForegroundColor Yellow
+# 4. Validacion de Manifiestos de Motion Graphics y Suite Craft Extendida
+Write-Host "`n[Fase 3/6] Validacion de Activos y Manifiestos de Suite Craft..." -ForegroundColor Yellow
 $gfxDir = Join-Path $Proyecto "01_fuentes\graficos"
 $disenoFiles = Get-ChildItem -LiteralPath $gfxDir -Filter "*diseno*.json" -File -ErrorAction SilentlyContinue
+$craftManifestCount = 0
 if ($disenoFiles) {
     foreach ($df in $disenoFiles) {
         $baseName = $df.BaseName
@@ -191,9 +192,44 @@ if ($disenoFiles) {
             throw "FALLO DE CONTRATO GRAFICO: El manifiesto '$((Split-Path -Leaf $targetManifest))' reporta status='$($gm.status)'. El auditor rechaza assets fallidos."
         }
         Write-Host "  -> Manifiesto de EffectCraft verificado para $($df.Name): $($gm.output_file) (SHA256: $($gm.sha256.Substring(0,16))..., Alfa: $($gm.has_alpha))" -ForegroundColor Green
+        $craftManifestCount++
     }
-} else {
-    Write-Host "  -> No se detectaron especificaciones de diseno EffectCraft en este proyecto." -ForegroundColor Gray
+}
+
+$extraCraftPatterns = @(
+    "vector-manifest*.json",
+    "anim-manifest*.json",
+    "card-manifest*.json",
+    "lightcraft-manifest*.json",
+    "pdf-manifest*.json"
+)
+if (Test-Path -LiteralPath $gfxDir) {
+    $extraManifests = foreach ($pat in $extraCraftPatterns) {
+        Get-ChildItem -LiteralPath $gfxDir -Filter $pat -Recurse -File -ErrorAction SilentlyContinue
+    }
+    foreach ($em in ($extraManifests | Sort-Object FullName -Unique)) {
+        $emData = Get-Content -LiteralPath $em.FullName -Raw -Encoding UTF8 | ConvertFrom-Json
+        if ($emData.status -ne "ok") {
+            throw "FALLO DE CONTRATO CRAFT: El manifiesto '$($em.Name)' reporta status='$($emData.status)'."
+        }
+        if (-not $emData.output_file -or -not $emData.sha256) {
+            throw "FALLO DE CONTRATO CRAFT: El manifiesto '$($em.Name)' no declara output_file o sha256."
+        }
+        $outRel = ($emData.output_file -replace '/', '\')
+        $outTarget = Join-Path $em.DirectoryName $outRel
+        if (-not (Test-Path -LiteralPath $outTarget)) {
+            throw "FALLO DE CONTRATO CRAFT: El manifiesto '$($em.Name)' referencia '$($emData.output_file)' que no existe en disco."
+        }
+        $realCraftHash = (Get-FileHash -LiteralPath $outTarget -Algorithm SHA256).Hash.ToUpper()
+        if ($realCraftHash -ne $emData.sha256.ToUpper()) {
+            throw "MANIPULACION DE ACTIVO CRAFT: El SHA256 real de '$($emData.output_file)' ($realCraftHash) no coincide con '$($em.Name)' ($($emData.sha256))."
+        }
+        Write-Host "  -> Manifiesto Craft verificado ($($emData.engine)): $($emData.output_file) (SHA256: $($emData.sha256.Substring(0,16))...)" -ForegroundColor Green
+        $craftManifestCount++
+    }
+}
+if ($craftManifestCount -eq 0) {
+    Write-Host "  -> No se detectaron especificaciones ni manifiestos graficos Craft en este proyecto." -ForegroundColor Gray
 }
 
 # 4.1 Validacion de Manifiestos de Audio (SoundCraft)
@@ -358,10 +394,10 @@ foreach ($sub in @("01_fuentes\video", "01_fuentes\musica")) {
             ForEach-Object { $candidateFiles += $_.FullName }
     }
 }
-# Manifiestos, disenos y overlays.
+# Manifiestos, disenos y overlays (Suite ArtCraft completa).
 if (Test-Path $gfxDir) {
     Get-ChildItem -LiteralPath $gfxDir -File -Recurse |
-        Where-Object { $_.Extension -in @(".json", ".mov", ".png") } |
+        Where-Object { $_.Extension -in @(".json", ".mov", ".png", ".jpg", ".svg", ".gif", ".webp", ".pdf", ".anicraft", ".deckcraft", ".designcraft", ".figcraft", ".vectorcraft") } |
         ForEach-Object { $candidateFiles += $_.FullName }
 }
 if (Test-Path $audioDir) {

@@ -1,0 +1,36 @@
+﻿{
+    "part":  2,
+    "title":  "TEMPORADA 1 • PARTE 2 — GRAN FINAL • CAPS 9 AL 16",
+    "flow_credits_spent":  0,
+    "timestamp":  "2026-11-26T20:05:00.1796886-05:00",
+    "lufs":  "-14.2 LUFS",
+    "true_peak":  "-1.7 dBTP",
+    "duration":  "544.00s",
+    "deliverables":  {
+                         "master_mp4":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-T1-Parte2-Caps09-16_v01_master.mp4",
+                                            "bytes":  1148490860,
+                                            "sha256":  "56E8D29653F52A2E82FA5379B3E62E6D4D76B753F1DE1B41273C36465FB7FFEA"
+                                        },
+                         "fcproj":  {
+                                        "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-T1-Parte2-Caps09-16_v01.fcproj",
+                                        "bytes":  207928,
+                                        "sha256":  "C6B9A79A20891DE032DB825FA3B7A77385A7EC0F9F8BDDB86A8605BD7FEA929D"
+                                    },
+                         "cover_jpg":  {
+                                           "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_t1_parte2.jpg",
+                                           "bytes":  343863,
+                                           "sha256":  "ED5FE68854F7F027565E99682AF2D03F515DB02623C2460F9588DD6C8FA3BE3F"
+                                       },
+                         "collage_qc":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_t1_parte2.png",
+                                            "bytes":  767305,
+                                            "sha256":  "705382A57CCB21A5841ECF53C5D203451A66353928ABD9A5EC556EE4470B5697"
+                                        }
+                     },
+    "downloads_copies":  [
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_Temporada1_Parte2_Caps09_16_FINAL_v01_master.mp4",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_Temporada1_Parte2_Caps09_16_FINAL_v01.fcproj",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_Temporada1_Parte2_Caps09_16_FINAL_portada.jpg"
+                         ]
+}

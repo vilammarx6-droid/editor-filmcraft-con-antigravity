@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 14 v02 — Fórmula Viral v2 (Cold-Open 2.6s + Titular Gancho Superior 2.95s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_14_Rumbo_al_Campo_Ferial_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 69.9,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 0.0,
+        "in": 0.7,
+        "out": 3.3,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 2.6,
+        "in": 0.8,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 11.8,
+        "in": 0.45,
+        "out": 10.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 22.1,
+        "in": 0.95,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 31.15,
+        "in": 0.65,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 42.25,
+        "in": 0.8,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 51.3,
+        "in": 0.35,
+        "out": 10.65,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 61.6,
+        "in": 0.65,
+        "out": 8.95,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 69.9,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap14",
+        "start": 0.0,
+        "duration": 2.95,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "AMAÑÓ TODA LA FERIA...",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "PARA QUITARLE LA ESTANCIA A SU TÍO",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 0.0,
+        "in": 0.7,
+        "out": 3.3,
+        "gain_db": 0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip01_relampago_curado.mp4",
+        "start": 2.6,
+        "in": 0.8,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip02_sombrero_firme.mp4",
+        "start": 11.8,
+        "in": 0.45,
+        "out": 10.75,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip03_comedia_rosaura.mp4",
+        "start": 22.1,
+        "in": 0.95,
+        "out": 10.0,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip04_sorpresa_aurelio.mp4",
+        "start": 31.15,
+        "in": 0.65,
+        "out": 11.75,
+        "gain_db": 0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip05_ramiro_mercado.mp4",
+        "start": 42.25,
+        "in": 0.8,
+        "out": 9.85,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip06_oferta_ridicula.mp4",
+        "start": 51.3,
+        "in": 0.35,
+        "out": 10.65,
+        "gain_db": -1.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_14_up/cap14_clip07_cliffhanger_feria.mp4",
+        "start": 61.6,
+        "in": 0.65,
+        "out": 8.95,
+        "gain_db": 0.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 16.6,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 2.6,
+        "in": 12.0,
+        "out": 51.65,
+        "gain_db": -6.3
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 42.25,
+        "in": 18.0,
+        "out": 45.65,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_14/cap14_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (2.6s) + Titular Superior (2.95s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 2.6,
+      "name": "RelampagoSano",
+      "comment": "Relámpago recuperado y terneros comiendo",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 11.8,
+      "name": "PiedraPrueba",
+      "comment": "Mateo guarda la piedra y se cala el sombrero",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 22.1,
+      "name": "ApuestaRosaura",
+      "comment": "Doña Rosaura apuesta tres quesos en el Campo Ferial",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 31.15,
+      "name": "SorpresaAurelio",
+      "comment": "Don Aurelio ve los terneros sanos en el corral",
+      "color": "#A855F7"
+    },
+    {
+      "seconds": 42.25,
+      "name": "RamiroMercado",
+      "comment": "Ramiro anuncia malas ofertas + Drama Mixkit",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 51.3,
+      "name": "OfertaHumillante",
+      "comment": "Menos de la mitad por cabeza",
+      "color": "#F97316"
+    },
+    {
+      "seconds": 61.6,
+      "name": "NadieQuiereOfertar",
+      "comment": "Ramiro mira su reloj y Don Aurelio queda acorralado",
+      "color": "#EAB308"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap14",
+    "version": 2
+  }
+}

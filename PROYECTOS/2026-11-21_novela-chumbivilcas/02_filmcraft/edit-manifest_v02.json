@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-12-02T01:08:33Z",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "version": 2,
+  "plan_file": "00_brief/edit-plan_cap16_v02_BSO_IA.json",
+  "plan_sha256": "9977B02BD4EB79300734DFB7B80EF98852C412864B29D7DEF026212CB66FC646",
+  "timeline_file": "02_filmcraft/novela-chumbivilcas-cap16_v02.fcproj",
+  "timeline_sha256": "DC079C862D5BA4FDBFE447D17207DABC3C71762B8CAC88540E9AAD7EC4215EFB",
+  "exported": true,
+  "raw_export": "03_exports/novela-chumbivilcas-cap16_v02_timeline.mp4",
+  "raw_export_sha256": "3AE07E604B47E2CF83DFE33D7592B187DF111DA644DA4687B48CB5B83BC8A737",
+  "master_file": "03_exports/novela-chumbivilcas-cap16_v02_master.mp4",
+  "master_sha256": "69388C101E09978CE02E9DEF10B6BDC54D24EA9E5E1E0770C191C5CFC9DE392D",
+  "duration_seconds": 74.6,
+  "sequence": {
+    "name": "CAP_16_El_Pacto_Bajo_el_Poncho_v02_BSO_IA",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 74.6
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 0.0,
+        "duration": 2.8333333333333335,
+        "source_in": 0.1,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip01_frente_ramiro.mp4",
+        "start": 2.8333333333333335,
+        "duration": 9.1,
+        "source_in": 0.65,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip02_reconocimiento_abuelo.mp4",
+        "start": 11.933333333333334,
+        "duration": 11.066666666666666,
+        "source_in": 0.2,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip03_pacto_poncho.mp4",
+        "start": 23.0,
+        "duration": 9.5,
+        "source_in": 0.05,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip04_comedia_trabalenguas.mp4",
+        "start": 32.5,
+        "duration": 11.9,
+        "source_in": 0.05,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip05_gratitud_valeria.mp4",
+        "start": 44.4,
+        "duration": 9.2,
+        "source_in": 0.25,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip06_irrupcion_jacinto.mp4",
+        "start": 53.6,
+        "duration": 11.1,
+        "source_in": 0.1,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 64.7,
+        "duration": 9.9,
+        "source_in": 0.05,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "vineta_cinematica_vertical_720.png",
+        "start": 0.0,
+        "duration": 74.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V3": [
+      {
+        "name": "Hook_Superior_FinalT1_3s",
+        "start": 0.0,
+        "duration": 3.1,
+        "source_in": 0.0,
+        "clip_type": "essential_graphics"
+      }
+    ],
+    "A1": [
+      {
+        "name": "cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 0.0,
+        "duration": 2.8333333333333335,
+        "source_in": 0.1,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip01_frente_ramiro.mp4",
+        "start": 2.8333333333333335,
+        "duration": 9.1,
+        "source_in": 0.65,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip02_reconocimiento_abuelo.mp4",
+        "start": 11.933333333333334,
+        "duration": 11.066666666666666,
+        "source_in": 0.2,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip03_pacto_poncho.mp4",
+        "start": 23.0,
+        "duration": 9.5,
+        "source_in": 0.05,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip04_comedia_trabalenguas.mp4",
+        "start": 32.5,
+        "duration": 11.9,
+        "source_in": 0.05,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip05_gratitud_valeria.mp4",
+        "start": 44.4,
+        "duration": 9.2,
+        "source_in": 0.25,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip06_irrupcion_jacinto.mp4",
+        "start": 53.6,
+        "duration": 11.1,
+        "source_in": 0.1,
+        "clip_type": "media"
+      },
+      {
+        "name": "cap16_clip07_cliffhanger_fin_t1.mp4",
+        "start": 64.7,
+        "duration": 9.9,
+        "source_in": 0.05,
+        "clip_type": "media"
+      }
+    ],
+    "A2": [
+      {
+        "name": "BSO_03_Suspenso_Traicion_Wakawaqra_VocalPocket.wav",
+        "start": 0.0,
+        "duration": 2.8333333333333335,
+        "source_in": 2.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "BSO_02_Emotiva_PampaBlanca_Wakawaqra_VocalPocket.wav",
+        "start": 2.8333333333333335,
+        "duration": 54.4,
+        "source_in": 2.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "BSO_01_Drama_Qorilazo_Wakawaqra_VocalPocket.wav",
+        "start": 57.233333333333334,
+        "duration": 17.366666666666667,
+        "source_in": 4.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": true,
+  "markers_count": 8,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/cap_16/cap16_subs.srt",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2045,
+      "sha256": "85672C9A9CC45FE483140DE59E5571DFD8E244F8559A88F09E583D199234673E"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip01_frente_ramiro.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 15437757,
+      "sha256": "7C9068758391FA5BAFE6270304F26B4328B4006001F48D1562AB7BEFE9A86E9A"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip02_reconocimiento_abuelo.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 18512492,
+      "sha256": "A93E3FB423CBB887EDF42CB6D7D10F0B3E849778A28A0998F6756507A164C423"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip03_pacto_poncho.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 15347572,
+      "sha256": "9B7C17B7A06FC57C98482934AFB669E58021A0E05C1D4C52962C6AC0BB0D76A4"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip04_comedia_trabalenguas.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 19075274,
+      "sha256": "5E6539CD28E41BFF96E360F35C8FF379E0B69F56863E4C31C6BD88216D714F21"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip05_gratitud_valeria.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 14966969,
+      "sha256": "B3F715012061D3A7C27DA8AA07B90ABB04ADDBF168BFA04F3EC01DB4410546CB"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip06_irrupcion_jacinto.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 20022103,
+      "sha256": "2F2A03436EEB9A94E319645A28883386F9983467DD26D9F3F59BE428A262F573"
+    },
+    {
+      "path": "01_fuentes/video/cap_16_up/cap16_clip07_cliffhanger_fin_t1.mp4",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 17440355,
+      "sha256": "6FC1828187FEA62273B3C60E96C5D446F849783B7F46AE63F6106D68A32E5851"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/01_musica/bso_orgullo_qorilazo/BSO_01_Drama_Qorilazo_Wakawaqra_VocalPocket.wav",
+      "origin": "shared",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "size_bytes": 48185672,
+      "sha256": "0031BFB53CE594E458C7710606D037CDC2283628E0A6549E1EABBBA675ED6866"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/01_musica/bso_orgullo_qorilazo/BSO_02_Emotiva_PampaBlanca_Wakawaqra_VocalPocket.wav",
+      "origin": "shared",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "size_bytes": 48230024,
+      "sha256": "3E1B2A55EA30C83BA6C5C21C0273834F9E5A8BD9133203F3C659867D6390F18B"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/01_musica/bso_orgullo_qorilazo/BSO_03_Suspenso_Traicion_Wakawaqra_VocalPocket.wav",
+      "origin": "shared",
+      "license": "Google-Flow-Music-Lyria35-Original",
+      "size_bytes": 46337000,
+      "sha256": "8132CCAF2852FE0203B9A06BE098141DBC05B950392F335C7AD1B10826FCCB97"
+    },
+    {
+      "path": "RECURSOS_COMPARTIDOS/03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+      "origin": "shared",
+      "license": "MIT",
+      "size_bytes": 26675,
+      "sha256": "93F15C42A8A092F59631459CDF57D6B7368B2E4A5FCE54BF37A5C4E20A1083AC"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

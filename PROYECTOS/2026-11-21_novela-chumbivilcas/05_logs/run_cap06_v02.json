@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  6,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:29:33.5529415-05:00",
+    "lufs":  "-14.2 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "71.60s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap06_v02_master.mp4",
+                       "bytes":  148694142,
+                       "sha256":  "E46DD812C118A968E3F76544E505304AF7443AAC7C80EAF80E3C8383F6990D20"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap06_v02.fcproj",
+                   "bytes":  42374,
+                   "sha256":  "808D883753FDB2DFEE078513E42D11140C639A397222E12C23714942D26B8C9F"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP06_Carrera_Contra_las_Cinco_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP06_Carrera_Contra_las_Cinco_v02_VIRAL.fcproj"
+                  ]
+}

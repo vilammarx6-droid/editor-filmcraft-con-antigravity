@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 2 — Papeles de Ciudad (Estilo short-drama continuo sin PowerPoint ni pausa de moraleja: cierre seco en vivo sobre el cliffhanger, subtítulos C1 blancos con contorno negro sin caja, banda sonora Mixkit + SFX de Chumbivilcas)",
+  "sequence": {
+    "name": "CAP_02_Papeles_de_Ciudad",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 4
+  },
+  "duration": 68.6,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip01_carpeta.mp4",
+        "start": 0.0,
+        "in": 0.2,
+        "out": 7.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip02_dueno.mp4",
+        "start": 7.5,
+        "in": 0.6,
+        "out": 11.7,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip03_propuesta.mp4",
+        "start": 18.6,
+        "in": 0.6,
+        "out": 9.2,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip04_foto_lucas.mp4",
+        "start": 27.2,
+        "in": 0.25,
+        "out": 11.55,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip05_corazon.mp4",
+        "start": 38.5,
+        "in": 0.85,
+        "out": 9.95,
+        "motion": { "scale": 104.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip06_silencio_ramiro.mp4",
+        "start": 47.6,
+        "in": 0.05,
+        "out": 11.35,
+        "motion": { "scale": 103.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip07_compromiso.mp4",
+        "start": 58.9,
+        "in": 0.25,
+        "out": 9.95,
+        "motion": { "scale": 104.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 68.6,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 25.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip01_carpeta.mp4",
+        "start": 0.0,
+        "in": 0.2,
+        "out": 7.7,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip02_dueno.mp4",
+        "start": 7.5,
+        "in": 0.6,
+        "out": 11.7,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip03_propuesta.mp4",
+        "start": 18.6,
+        "in": 0.6,
+        "out": 9.2,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip04_foto_lucas.mp4",
+        "start": 27.2,
+        "in": 0.25,
+        "out": 11.55,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip05_corazon.mp4",
+        "start": 38.5,
+        "in": 0.85,
+        "out": 9.95,
+        "gain_db": 2.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip06_silencio_ramiro.mp4",
+        "start": 47.6,
+        "in": 0.05,
+        "out": 11.35,
+        "gain_db": 1.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_02/cap02_clip07_compromiso.mp4",
+        "start": 58.9,
+        "in": 0.25,
+        "out": 9.95,
+        "gain_db": 1.8
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 10.0,
+        "out": 28.6,
+        "gain_db": -5.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 18.6,
+        "in": 8.0,
+        "out": 16.6,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Comedia_Secret_Garden_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 27.2,
+        "in": 5.0,
+        "out": 16.3,
+        "gain_db": -10.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 38.5,
+        "in": 12.0,
+        "out": 21.1,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 47.6,
+        "in": 8.0,
+        "out": 29.0,
+        "gain_db": -3.0
+      }
+    ],
+    "A3": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_heavy.wav",
+        "license": "CC0-1.0",
+        "start": 7.25,
+        "in": 0.0,
+        "out": 0.65,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_cinematic.wav",
+        "license": "CC0-1.0",
+        "start": 18.35,
+        "in": 0.0,
+        "out": 0.85,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/pop_bubble.wav",
+        "license": "CC0-1.0",
+        "start": 27.1,
+        "in": 0.0,
+        "out": 0.14,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/camera_shutter.wav",
+        "license": "CC0-1.0",
+        "start": 31.8,
+        "in": 0.0,
+        "out": 0.32,
+        "gain_db": -4.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/whoosh_cinematic.wav",
+        "license": "CC0-1.0",
+        "start": 38.25,
+        "in": 0.0,
+        "out": 0.85,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 47.4,
+        "in": 0.0,
+        "out": 1.5,
+        "gain_db": -6.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/riser_tension_3s.wav",
+        "license": "CC0-1.0",
+        "start": 55.9,
+        "in": 0.0,
+        "out": 3.0,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/impact_bass_hit.wav",
+        "license": "CC0-1.0",
+        "start": 67.3,
+        "in": 0.0,
+        "out": 1.3,
+        "gain_db": -5.0
+      }
+    ],
+    "A4": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/cascabeles_espuelas_qorilazo.wav",
+        "license": "CC0-1.0",
+        "start": 7.5,
+        "in": 0.0,
+        "out": 1.6,
+        "gain_db": -3.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/charango_rasgueo_cuerdas.wav",
+        "license": "CC0-1.0",
+        "start": 38.5,
+        "in": 0.0,
+        "out": 4.5,
+        "gain_db": -9.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+        "license": "CC0-1.0",
+        "start": 47.6,
+        "in": 0.0,
+        "out": 6.0,
+        "gain_db": -8.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/tinya_bombo_andino_tradicional.wav",
+        "license": "CC0-1.0",
+        "start": 53.6,
+        "in": 0.0,
+        "out": 5.3,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "02_efectos_sonido/cultural_cusco_chumbivilcas/wakawaqra_llamada_corta.wav",
+        "license": "CC0-1.0",
+        "start": 66.8,
+        "in": 0.0,
+        "out": 1.8,
+        "gain_db": -6.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_02/cap02_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Carpeta", "comment": "Mateo encara a Ramiro por la venta + Drama Mixkit", "color": "#EF4444" },
+    { "seconds": 7.5, "name": "Dueno", "comment": "Don Aurelio impone autoridad + espuelas qorilazo", "color": "#F59E0B" },
+    { "seconds": 18.6, "name": "Propuesta", "comment": "Ramiro esquiva mostrar hojas + Suspenso Mixkit", "color": "#A855F7" },
+    { "seconds": 27.2, "name": "FotoLucas", "comment": "Lucas toma foto al contrato + Comedia Mixkit + shutter", "color": "#22C55E" },
+    { "seconds": 38.5, "name": "Corazon", "comment": "Mateo y Don Aurelio se sinceran + Piano Mixkit + charango", "color": "#38BDF8" },
+    { "seconds": 47.6, "name": "SilencioRamiro", "comment": "Don Aurelio calla a Ramiro + Climax Mixkit + tinya", "color": "#EF4444" },
+    { "seconds": 58.9, "name": "Compromiso", "comment": "Revelación del plazo de 60 días y corte seco final", "color": "#EF4444" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap02",
+    "version": 2
+  }
+}

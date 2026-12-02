@@ -1,6 +1,6 @@
-<#
+﻿<#
 .SYNOPSIS
-    Suite Integral de Pruebas y Verificacion de Integridad (9 pruebas herméticas)
+    Suite Integral de Pruebas y Verificacion de Integridad (11 pruebas herméticas)
 
 .DESCRIPTION
     El proyecto golden se construye en una carpeta temporal; no se reutiliza ni
@@ -17,6 +17,9 @@
            salida real verificada en 1920x1080.
     TEST 9 (Montador): edit-plan.json -> timeline V1/A1 -> export FilmCraft ->
            master normalizado y aprobado por el Quality Gate.
+    TEST 10 (Remotion): renderizado ProRes 4444 RGBA con alfa y SHA-256.
+    TEST 11 (Multi-Craft + edit-plan v1.2): VectorCraft + DeckCraft + Color Matte +
+            Essential Graphics + Motion + C1 Subtítulos + Marcadores.
 #>
 
 param(
@@ -503,7 +506,143 @@ if ($remOk -and $remNegFailed) {
     exit 1
 }
 
+# -------------------------------------------------------------
+# TEST 11: Orquestacion Multi-Craft + edit-plan.json v1.2 Nativo
+# -------------------------------------------------------------
+Write-Host "`n----------------------------------------------------------" -ForegroundColor Cyan
+Write-Host " TEST 11: Multi-Craft (VC+Deck) + edit-plan v1.2 Nativo   " -ForegroundColor Cyan
+Write-Host "----------------------------------------------------------" -ForegroundColor Cyan
+
+$tempV12 = Join-Path $env:TEMP "proj_multicraft_v12_test"
+if (Test-Path $tempV12) { Remove-Item -LiteralPath $tempV12 -Recurse -Force }
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "00_brief") -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "01_fuentes\graficos") -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "01_fuentes\audio") -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "02_filmcraft") -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "03_exports") -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $tempV12 "04_previews") -Force | Out-Null
+
+@"
+# Brief - Test MultiCraft v1.2
+
+- Formato: vertical_720
+- Duracion objetivo: 2.00s
+
+## Sin locucion hablada
+
+Prueba integral con VectorCraft, DeckCraft, Color Matte, Graficos Esenciales, C1 y Marcadores.
+"@ | Set-Content -Path (Join-Path $tempV12 "00_brief\brief.md") -Encoding UTF8
+
+# 1. Generar icono vectorial transparente con VectorCraft CLI
+$svgV12 = Join-Path $tempV12 "01_fuentes\graficos\emblema.svg"
+'<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240"><circle cx="120" cy="120" r="100" fill="#7D0300"/><circle cx="120" cy="120" r="56" fill="#F7DD16"/></svg>' | Set-Content -Path $svgV12 -Encoding UTF8
+$vcPngV12 = Join-Path $tempV12 "01_fuentes\graficos\logo_vc.png"
+& $pyCmd "$scriptDir\vectorcraft\vc_render.py" --svg $svgV12 --out $vcPngV12 2>&1 | Out-Null
+$vcOkV12 = ($LASTEXITCODE -eq 0) -and (Test-Path (Join-Path $tempV12 "01_fuentes\graficos\vector-manifest-logo_vc.json"))
+
+# 2. Generar tarjeta transparente con DeckCraft CLI
+$dkCmdFile = Join-Path $tempV12 "01_fuentes\graficos\deck_cmds.txt"
+@'
+slide.new={"layout":"blank"}
+shape.insert={"preset":"roundRect","rect":[120,160,720,180],"text":"TEST 11 CRAFT"}
+'@ | Set-Content -Path $dkCmdFile -Encoding UTF8
+$dkPngV12 = Join-Path $tempV12 "01_fuentes\graficos\card_dk.png"
+& $pyCmd "$scriptDir\craft_cards\card_render.py" --engine deckcraft --script $dkCmdFile --slide 1 --transparent --out $dkPngV12 2>&1 | Out-Null
+$dkOkV12 = ($LASTEXITCODE -eq 0) -and (Test-Path (Join-Path $tempV12 "01_fuentes\graficos\card-manifest-card_dk.json"))
+
+# 3. Generar audio 48kHz estereo y SRT
+$wavV12 = Join-Path $tempV12 "01_fuentes\audio\voz.wav"
+& ffmpeg -y -nostats -loglevel error -f lavfi -i "sine=frequency=440:sample_rate=48000:duration=2.0" -ac 2 -c:a pcm_s16le $wavV12
+$srtV12 = Join-Path $tempV12 "01_fuentes\audio\subs.srt"
+"1`n00:00:00,000 --> 00:00:01,800`nMULTI CRAFT TEST 11`n" | Set-Content -Path $srtV12 -Encoding UTF8
+
+# 4. Plan v1.2.0 nativo
+$planV12 = @{
+    schema_version = "1.2.0"
+    project = (Split-Path -Leaf $tempV12)
+    sequence = @{ name = "Principal"; width = 720; height = 1280; fps = 30; sample_rate = 48000; video_tracks = 4; audio_tracks = 1 }
+    duration = 2.0
+    allow_gaps = $false
+    tracks = @{
+        V1 = @(
+            @{ type = "color_matte"; name = "Fondo_Brand"; color = "#1C0302"; start = 0.0; duration = 2.0 }
+        )
+        V2 = @(
+            @{
+                type = "essential_graphics"
+                name = "Placa_Intro"
+                start = 0.1
+                duration = 1.8
+                shapes = @(
+                    @{ shape = "rectangle"; position = @(360, 640); size = @(560, 220); props = @{ fill_color = "#7D0300"; corner_radius = 20 } }
+                )
+                texts = @(
+                    @{ text = "EDICION NATIVA"; position = @(360, 640); size = 54; font = "Montserrat"; fontStyle = "Bold"; props = @{ fill_color = "#F7DD16"; align = "center" } }
+                )
+            }
+        )
+        V3 = @(
+            @{ source = "graficos/logo_vc.png"; start = 0.0; duration = 2.0; motion = @{ position = @(140, 140); scale = 40.0 } }
+        )
+        V4 = @(
+            @{ source = "graficos/card_dk.png"; start = 0.2; duration = 1.5; motion = @{ position = @(360, 400); scale = 55.0 } }
+        )
+        A1 = @(
+            @{ source = "audio/voz.wav"; start = 0.0; in = 0.0; out = 2.0; gain_db = -1.0; essential_sound = "dialogue" }
+        )
+    }
+    captions = @{
+        source = "audio/subs.srt"
+        name = "C1"
+        language = "es"
+        style = @{ font = "Montserrat"; fontStyle = "Bold"; size = 48; color = "#FFFFFF"; background = $true; backgroundColor = "#1C0302E6"; align = "center"; anchor = "bottom"; margin = 0.22 }
+    }
+    markers = @(
+        @{ seconds = 0.3; name = "Hook"; comment = "Entrada placa"; color = "#F7DD16" },
+        @{ seconds = 1.2; name = "Cierre"; comment = "Subtitulo C1"; color = "#7D0300" }
+    )
+    output = @{ slug = "multicraft-v12" }
+}
+$planV12 | ConvertTo-Json -Depth 12 | Set-Content -Path (Join-Path $tempV12 "00_brief\edit-plan.json") -Encoding UTF8
+
+$v12Failed = $false
+try {
+    & "$scriptDir\ejecutar-pipeline.ps1" -Proyecto $tempV12 2>&1 | Out-Null
+    if ($LASTEXITCODE -ne 0) { $v12Failed = $true }
+} catch {
+    $v12Failed = $true
+}
+
+$v12EditPath = Join-Path $tempV12 "02_filmcraft\edit-manifest.json"
+$v12RunPath  = Join-Path $tempV12 "05_logs\run.json"
+$v12Ok = $false
+if ($vcOkV12 -and $dkOkV12 -and -not $v12Failed -and (Test-Path $v12EditPath) -and (Test-Path $v12RunPath)) {
+    $v12Edit = Get-Content $v12EditPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    $v12Run  = Get-Content $v12RunPath  -Raw -Encoding UTF8 | ConvertFrom-Json
+    $v12ArtFiles = @($v12Run.artifacts | ForEach-Object { $_.file })
+    if ($v12Edit.status -eq "ok" -and $v12Edit.exported -and
+        $v12Edit.captions_imported -and $v12Edit.markers_count -eq 2 -and
+        $v12Edit.schema_version -eq "1.2.0" -and
+        $v12Run.pipeline_status -eq "SUCCESS" -and $v12Run.quality_gate -eq "PASSED" -and
+        ($v12ArtFiles -contains "vector-manifest-logo_vc.json") -and
+        ($v12ArtFiles -contains "card-manifest-card_dk.json") -and
+        ($v12ArtFiles -contains "logo_vc.png") -and
+        ($v12ArtFiles -contains "card_dk.png") -and
+        ($v12ArtFiles -contains "collage_qc.png")) {
+        $v12Ok = $true
+    }
+}
+
+if (-not $KeepArtifacts) { Remove-Item -LiteralPath $tempV12 -Recurse -Force -ErrorAction SilentlyContinue }
+
+if ($v12Ok) {
+    Write-Host "[TEST 11 PASADO] Multi-Craft (VectorCraft + DeckCraft) + edit-plan v1.2 (Color Matte, Graficos Esenciales, Motion, C1, Marcadores) + Quality Gate aprobados." -ForegroundColor Green
+} else {
+    Write-Host "[FALLO] TEST 11 Multi-Craft + v1.2 fallo (vcOk=$vcOkV12 dkOk=$dkOkV12 failed=$v12Failed)." -ForegroundColor Red
+    exit 1
+}
+
 Write-Host "`n==========================================================" -ForegroundColor Cyan
-Write-Host " [SUITE EXITOSA] Las 10 pruebas rigurosas pasaron al 100% " -ForegroundColor Green
+Write-Host " [SUITE EXITOSA] Las 11 pruebas rigurosas pasaron al 100% " -ForegroundColor Green
 Write-Host "==========================================================" -ForegroundColor Cyan
 if (-not $KeepArtifacts) { Remove-Item -LiteralPath $testDir -Recurse -Force -ErrorAction SilentlyContinue }

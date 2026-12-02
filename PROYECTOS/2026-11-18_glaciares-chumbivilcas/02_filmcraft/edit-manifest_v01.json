@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-11-19T00:51:09Z",
+  "project": "2026-11-18_glaciares-chumbivilcas",
+  "version": 1,
+  "plan_file": "00_brief/edit-plan.json",
+  "plan_sha256": "ABA98C07012B18C50147D15B70DA247470C5BBD7DB756ACD1E4D4172B1E33634",
+  "timeline_file": "02_filmcraft/glaciares-chumbivilcas_v01.fcproj",
+  "timeline_sha256": "834438962BF17438FB7E778CDB54F7D56A916179D22AB41F68707A39F3120D07",
+  "exported": true,
+  "raw_export": "03_exports/glaciares-chumbivilcas_v01_timeline.mp4",
+  "raw_export_sha256": "C3EE5937C4AC444E836237E59A30DCED0E3D39A5347B8421C92904331FF52424",
+  "master_file": "03_exports/glaciares-chumbivilcas_v01_master.mp4",
+  "master_sha256": "2AA0BF827CA22B93E0A33B3E4F864850A7BB59A24A1CF1A1469043BDD078CC22",
+  "duration_seconds": 57.0,
+  "sequence": {
+    "name": "Principal",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 57.0
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "escena_01.png",
+        "start": 0.0,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 5.7,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 11.4,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 17.1,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 22.8,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 28.5,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 34.2,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 39.9,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 45.6,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 51.3,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "overlay_debate.mov",
+        "start": 0.0,
+        "duration": 57.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V3": [
+      {
+        "name": "logo_yawarmayu.png",
+        "start": 0.0,
+        "duration": 57.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A1": [
+      {
+        "name": "debate_master_48k.wav",
+        "start": 0.0,
+        "duration": 57.0,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": false,
+  "markers_count": 9,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/debate_master_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 16416102,
+      "sha256": "BF2387A8353514B53BDAF8DE82E32779C1AC06D87F67B7F5C9DB4F053B6B3570"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_01.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2978819,
+      "sha256": "25B691D59579A3F37C66EFF60E482A78DB8D6192CF2A829578C8DC5C78F8531D"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_02.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3099606,
+      "sha256": "6D14451B146140B8C6294366B4194DAE462E82BE5DAB7A152B9A2AA9A99D5591"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_03.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2721057,
+      "sha256": "695FDB7D502274F7E1878773B37DC0DC13A61A23739FFE267478C506EB876ADB"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_04.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4114189,
+      "sha256": "A3CB3AF58E989EBFFC840EEA5B01650E6184374297CD369911E01428336B344F"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_05.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3420254,
+      "sha256": "2C8FA86DC1B797CB35358D31F0D752889A9D8D27C601F2C258810DE272A4F1B5"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_06.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3181652,
+      "sha256": "497B8FB653463DFDFB1984D969937178E42BCDD741BA08E13ADDD472E5AC6B10"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_07.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2972311,
+      "sha256": "F9CBBEBB7EDEA5FA365700DD1B08250C13D324299523EBFFFF37FCEF149E6121"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_08.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2989256,
+      "sha256": "0ADD12B66F0F579087A2D270213ACCF2208446CB77D7271719C58D73A66118CF"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_09.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3469822,
+      "sha256": "4545F599C37F6775B3E555DE6101D606DC2E3276084987537FCFCA99017F0A84"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_10.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3201974,
+      "sha256": "C414FB783E58BAB5DF5FEFCA7F227A1F43433017CEE6C2D8F43A0917AC43315B"
+    },
+    {
+      "path": "01_fuentes/graficos/logo_yawarmayu.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 12360,
+      "sha256": "6DDCEE0E05A5881BEA3A15244EB236CEF9A783A2F97D1DE0C231619B08EBC538"
+    },
+    {
+      "path": "01_fuentes/graficos/overlay_debate.mov",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 270183468,
+      "sha256": "E1DBEFC95F3520B2019676B5E7D538762AB0A06F4DE5422CBC2514786DA10AD1"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

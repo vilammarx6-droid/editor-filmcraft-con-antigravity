@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "MODERNA_02_Urbano_Feria_NeoHuayno_120bpm_proc.wav",
+  "output_file": "MODERNA_02_Urbano_Feria_NeoHuayno_120bpm.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_moderna_qorilazo\\MODERNA_02_Urbano_Feria_NeoHuayno_120bpm.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 178.09066666666666,
+  "sample_format": "Int24",
+  "size_bytes": 51290216,
+  "sha256": "DADC9C326A119C896FDFD3AB8B8A1B2AB3B55A32B3512F2F8263F0957F055F1B",
+  "peak_normalized": false
+}

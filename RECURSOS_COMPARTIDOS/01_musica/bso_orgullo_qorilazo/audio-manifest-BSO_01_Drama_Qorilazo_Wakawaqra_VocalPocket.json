@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "BSO_01_Drama_Qorilazo_Wakawaqra_VocalPocket_mix.wav",
+  "output_file": "BSO_01_Drama_Qorilazo_Wakawaqra_VocalPocket.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_orgullo_qorilazo\\BSO_01_Drama_Qorilazo_Wakawaqra_VocalPocket.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 167.311,
+  "sample_format": "Int24",
+  "size_bytes": 48185672,
+  "sha256": "0031BFB53CE594E458C7710606D037CDC2283628E0A6549E1EABBBA675ED6866",
+  "peak_normalized": false
+}

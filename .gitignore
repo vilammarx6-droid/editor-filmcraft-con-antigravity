@@ -43,22 +43,35 @@ PROYECTOS/**/03_exports/*
 !PROYECTOS/**/03_exports/*.json
 PROYECTOS/**/02_filmcraft/*.mp4
 
-# Videos y audios pesados generados de trabajo en demos (>50MB)
-PROYECTOS/2026-10-24_mediflow-demo/01_fuentes/audio/*.wav
-PROYECTOS/2026-10-24_mediflow-demo/01_fuentes/musica/
-PROYECTOS/2026-10-24_mediflow-demo/01_fuentes/video/
-PROYECTOS/2026-10-26_accesibilidad-rural/01_fuentes/audio/*.wav
-PROYECTOS/2026-10-26_accesibilidad-rural/01_fuentes/musica/*.wav
-PROYECTOS/2026-10-26_accesibilidad-rural/01_fuentes/musica/*.mp3
-PROYECTOS/2026-10-26_accesibilidad-rural/01_fuentes/video/
-PROYECTOS/2026-10-26_accesibilidad-rural/01_fuentes/graficos/*.mov
+# Videos y audios pesados generados de trabajo en demos y proyectos (>20MB)
+# Se conservan guiones, edit-plan*.json, .srt, .fcproj, collages QA, scripts y manifiestos JSON
+PROYECTOS/**/01_fuentes/video/
+PROYECTOS/**/01_fuentes/musica/
+PROYECTOS/**/01_fuentes/audio/*.wav
+PROYECTOS/**/01_fuentes/audio/**/*.wav
+PROYECTOS/**/01_fuentes/audio/*.mp3
+PROYECTOS/**/01_fuentes/audio/**/*.mp3
+PROYECTOS/**/01_fuentes/audio/*.m4a
+PROYECTOS/**/01_fuentes/audio/**/*.m4a
+PROYECTOS/**/01_fuentes/graficos/*.mov
+PROYECTOS/**/01_fuentes/graficos/*.mp4
+PROYECTOS/**/04_previews/*
+!PROYECTOS/**/04_previews/.gitkeep
+!PROYECTOS/**/04_previews/collage_qc*.png
+PROYECTOS/**/05_logs/*.mp3
 PROYECTOS/2026-10-26_aniversario-ccollana-condes/01_fuentes/
 PROYECTOS/2026-10-26_cumbia-tecnologia-rural/01_fuentes/
+PROYECTOS/2026-11-17_desastre-minera-crespo/01_fuentes/graficos/anim_alerta/frame_*.png
+PROYECTOS/2026-11-18_glaciares-chumbivilcas/01_fuentes/
+RECURSOS_COMPARTIDOS/01_musica/bso_*/**/*.wav
+RECURSOS_COMPARTIDOS/01_musica/bso_*/*.wav
+RECURSOS_COMPARTIDOS/01_musica/bso_*/raw/
 INGESTA/
 
-# FilmCraft temporales / autosave
+# FilmCraft temporales / autosave / locks
 *.fcproj.backup
 *.fcproj.tmp
+*.fcproj.lock
 **/Auto-Save/
 **/02_filmcraft/Auto-Save/
 **/02_filmcraft/*.mp4

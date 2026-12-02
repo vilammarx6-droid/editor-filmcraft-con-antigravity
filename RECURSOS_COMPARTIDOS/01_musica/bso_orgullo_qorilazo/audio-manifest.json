@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "BSO_03_Suspenso_Traicion_Wakawaqra_Full_e.wav",
+  "output_file": "BSO_03_Suspenso_Traicion_Wakawaqra_Full.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_orgullo_qorilazo\\BSO_03_Suspenso_Traicion_Wakawaqra_Full.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 162.092,
+  "sample_format": "Int24",
+  "size_bytes": 46682600,
+  "sha256": "380A69C54A44ED039ABFDC07CFB497F8DDDA5119F4E9CC382BAC6763AC0C7528",
+  "peak_normalized": false
+}

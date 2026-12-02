@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "MODERNA_01_Trap_Andino_Accion_116bpm_proc.wav",
+  "output_file": "MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_moderna_qorilazo\\MODERNA_01_Trap_Andino_Accion_116bpm.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 163.69066666666666,
+  "sample_format": "Int24",
+  "size_bytes": 47143016,
+  "sha256": "9A51EBF14345F25C991CB83CDCB3A4FB7F090DC161B898A6C4515D9828535CAA",
+  "peak_normalized": false
+}

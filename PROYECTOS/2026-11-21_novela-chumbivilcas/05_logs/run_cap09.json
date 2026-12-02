@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_09",
+  "title": "Orgullo en la Puerta Rival",
+  "version": "v01",
+  "timestamp": "2026-11-22T21:43:08.202236",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Emotiva -> Suspenso), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 77,
+  "google_flow_points_remaining": 105,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap09_v01_master.mp4",
+      "sha256": "F6C4C5DC4EB4CACE8E25929114151C49D9E034095777E7A63B8E129C53CF71F1",
+      "bytes": 134115865
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap09_v01.fcproj",
+      "sha256": "B5E79E03D62B6B27EA5D115ECE6EF72D4A602653CB6C2CD034A552149C1EDEE1",
+      "bytes": 30713
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap09.jpg",
+      "sha256": "8ADBACB5F23760701EE68A5136E47FC8D62A95539AA78F05542C1510E4E72464",
+      "bytes": 316834
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap09.png",
+      "sha256": "D9203BD8F9BB3149817FDB268B10767A7B50DFEBFF0860487431C6C1D2C9E7B3",
+      "bytes": 717168
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap09.json",
+      "sha256": "BDBB2815FE02A8D397E067499B32CF58545DC6228D899A531090A58A63964F33",
+      "bytes": 5656
+    }
+  }
+}

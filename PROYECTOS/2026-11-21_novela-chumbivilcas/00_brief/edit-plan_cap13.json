@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 13 — La Noche de los Remedios (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Emotiva->Suspenso y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_13_La_Noche_de_los_Remedios",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 64.7,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip01_plan_nocturno.mp4",
+        "start": 0.0,
+        "in": 0.65,
+        "out": 9.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip02_comedia_jeringa.mp4",
+        "start": 9.0,
+        "in": 0.7,
+        "out": 11.4,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip03_silbido_lindero.mp4",
+        "start": 19.7,
+        "in": 0.7,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip04_valeria_lindero.mp4",
+        "start": 28.85,
+        "in": 0.45,
+        "out": 10.35,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip05_confianza_noche.mp4",
+        "start": 38.75,
+        "in": 0.65,
+        "out": 9.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip06_relincho_relampago.mp4",
+        "start": 47.95,
+        "in": 1.3,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip07_cliffhanger_herradura.mp4",
+        "start": 56.65,
+        "in": 0.9,
+        "out": 8.95,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 64.7,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip01_plan_nocturno.mp4",
+        "start": 0.0,
+        "in": 0.65,
+        "out": 9.65,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip02_comedia_jeringa.mp4",
+        "start": 9.0,
+        "in": 0.7,
+        "out": 11.4,
+        "gain_db": 2.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip03_silbido_lindero.mp4",
+        "start": 19.7,
+        "in": 0.7,
+        "out": 9.85,
+        "gain_db": 3.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip04_valeria_lindero.mp4",
+        "start": 28.85,
+        "in": 0.45,
+        "out": 10.35,
+        "gain_db": 4.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip05_confianza_noche.mp4",
+        "start": 38.75,
+        "in": 0.65,
+        "out": 9.85,
+        "gain_db": 3.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip06_relincho_relampago.mp4",
+        "start": 47.95,
+        "in": 1.3,
+        "out": 10.0,
+        "gain_db": -0.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_13_up/cap13_clip07_cliffhanger_herradura.mp4",
+        "start": 56.65,
+        "in": 0.9,
+        "out": 8.95,
+        "gain_db": 1.9
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 61.95,
+        "gain_db": -9.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 47.95,
+        "in": 22.0,
+        "out": 38.75,
+        "gain_db": -7.8
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_13/cap13_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "PlanNocturno", "comment": "Mateo y Lucas inician el tratamiento nocturno", "color": "#38BDF8" },
+    { "seconds": 9.0, "name": "ComediaJeringa", "comment": "Lucas bombea la jeringa como inflador de pelota", "color": "#22C55E" },
+    { "seconds": 19.7, "name": "SilbidoLindero", "comment": "Falta el suero y suena un silbido desde el cerco", "color": "#F59E0B" },
+    { "seconds": 28.85, "name": "LlegaValeria", "comment": "Valeria aparece en el lindero con el suero", "color": "#A855F7" },
+    { "seconds": 38.75, "name": "ConfianzaNoche", "comment": "Mateo agradece sinceramente a Valeria bajo el farol", "color": "#EC4899" },
+    { "seconds": 47.95, "name": "RelinchoRelampago", "comment": "Valeria se va y Relámpago relincha adolorido + Suspenso Mixkit", "color": "#EF4444" },
+    { "seconds": 56.65, "name": "SabotajeHerradura", "comment": "Mateo saca la piedra filosa de la herradura de Relámpago", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap13",
+    "version": 1
+  }
+}

@@ -1,0 +1,941 @@
+{
+  "project_slug": "2026-11-18_glaciares-chumbivilcas",
+  "title": "Permiso minero sobre glaciares en Chumbivilcas — El Cruce del Debate",
+  "format": "vertical_1080",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_sec": 57.0,
+  "duration": 57.0,
+  "source_cut": {
+    "source_file": "01_fuentes/audio/debate_original.m4a",
+    "cut_start_sec": 45.0,
+    "cut_end_sec": 102.0
+  },
+  "audio_file": "audio/debate_master_48k.wav",
+  "project_audio_file": "01_fuentes/audio/debate_master_48k.wav",
+  "safe_zones": {
+    "top_px": 220,
+    "bottom_px": 320,
+    "left_px": 80,
+    "right_px": 140,
+    "safe_rect": {
+      "x_min": 80,
+      "x_max": 940,
+      "y_min": 220,
+      "y_max": 1600
+    }
+  },
+  "speaker_turns": [
+    {
+      "start": 0.0,
+      "end": 11.42,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 11.42,
+      "end": 22.6,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 22.6,
+      "end": 27.22,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 27.22,
+      "end": 41.8,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 41.8,
+      "end": 46.2,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 46.2,
+      "end": 53.3,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 53.3,
+      "end": 57.0,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    }
+  ],
+  "speakers": [
+    {
+      "start": 0.0,
+      "end": 11.42,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 11.42,
+      "end": 22.6,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 22.6,
+      "end": 27.22,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 27.22,
+      "end": 41.8,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 41.8,
+      "end": 46.2,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "start": 46.2,
+      "end": 53.3,
+      "speaker_id": "VOZ_2",
+      "speaker_label": "VOZ 2 • CONTRAPUNTO CRÍTICO",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "start": 53.3,
+      "end": 57.0,
+      "speaker_id": "VOZ_1",
+      "speaker_label": "VOZ 1 • ANÁLISIS DEL CONFLICTO",
+      "accent_color": "#38BDF8"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "escena_01",
+      "start": 0.0,
+      "end": 5.7,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_01.png",
+      "source_file": "01_fuentes/graficos/escena_01.png",
+      "prompt_fotografico": "Fotografía documental National Geographic vertical 9:16 de un glaciar altoandino y glaciar de roca en Chumbivilcas, Cusco, al amanecer, hielo milenario y roca volcánica, luz fría dramática."
+    },
+    {
+      "scene_id": "escena_02",
+      "start": 5.7,
+      "end": 11.4,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_02.png",
+      "source_file": "01_fuentes/graficos/escena_02.png",
+      "prompt_fotografico": "Fotoperiodismo editorial vertical 9:16 de maquinaria pesada minera de excavación operando cerca de un glaciar nevado en los Andes de Cusco."
+    },
+    {
+      "scene_id": "escena_03",
+      "start": 11.4,
+      "end": 17.1,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_03.png",
+      "source_file": "01_fuentes/graficos/escena_03.png",
+      "prompt_fotografico": "Fotografía editorial fotorrealista vertical 9:16 en primer plano de expediente y resolución ambiental minera sobre mesa oscura con luz dramática."
+    },
+    {
+      "scene_id": "escena_04",
+      "start": 17.1,
+      "end": 22.8,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_04.png",
+      "source_file": "01_fuentes/graficos/escena_04.png",
+      "prompt_fotografico": "Fotografía científica documental vertical 9:16 de hielo azul milenario de un glaciar subterráneo expuesto bajo estratos de roca andina."
+    },
+    {
+      "scene_id": "escena_05",
+      "start": 22.8,
+      "end": 28.5,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_05.png",
+      "source_file": "01_fuentes/graficos/escena_05.png",
+      "prompt_fotografico": "Fotografía documental vertical 9:16 de cabecera de cuenca altoandina con arroyo cristalino de deshielo glaciar y bofedales en Chumbivilcas."
+    },
+    {
+      "scene_id": "escena_06",
+      "start": 28.5,
+      "end": 34.2,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_06.png",
+      "source_file": "01_fuentes/graficos/escena_06.png",
+      "prompt_fotografico": "Fotoperiodismo documental vertical 9:16 de comuneros andinos de Chumbivilcas con vestimenta tradicional observando su río y montañas al atardecer."
+    },
+    {
+      "scene_id": "escena_07",
+      "start": 34.2,
+      "end": 39.9,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_07.png",
+      "source_file": "01_fuentes/graficos/escena_07.png",
+      "prompt_fotografico": "Vista aérea documental vertical 9:16 del contraste entre operación minera de alta montaña y lagunas glaciares andinas."
+    },
+    {
+      "scene_id": "escena_08",
+      "start": 39.9,
+      "end": 45.6,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_08.png",
+      "source_file": "01_fuentes/graficos/escena_08.png",
+      "prompt_fotografico": "Fotografía documental vertical 9:16 de monitoreo científico de calidad del agua en río altoandino de Cusco bajo cielo dramático."
+    },
+    {
+      "scene_id": "escena_09",
+      "start": 45.6,
+      "end": 51.3,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_09.png",
+      "source_file": "01_fuentes/graficos/escena_09.png",
+      "prompt_fotografico": "Fotografía documental vertical 9:16 de río caudaloso atravesando cañón rocoso altoandino en Chumbivilcas al crepúsculo."
+    },
+    {
+      "scene_id": "escena_10",
+      "start": 51.3,
+      "end": 57.0,
+      "duration": 5.7,
+      "image": "images/glaciares_debate/escena_10.png",
+      "source_file": "01_fuentes/graficos/escena_10.png",
+      "prompt_fotografico": "Fotografía documental épica vertical 9:16 de imponentes cumbres nevadas (Apus) de Chumbivilcas al atardecer con contraste oscuro limpio para la pregunta de cierre."
+    }
+  ],
+  "stat_callout": {
+    "start": 37.2,
+    "end": 41.6,
+    "number_text": "6",
+    "figure": "6",
+    "context_words": "GLACIARES ROCOSOS OFICIALES",
+    "label": "GLACIARES ROCOSOS OFICIALES",
+    "accent_color": "#38BDF8"
+  },
+  "stat_callouts": [
+    {
+      "start": 37.2,
+      "end": 41.6,
+      "number_text": "6",
+      "figure": "6",
+      "context_words": "GLACIARES ROCOSOS OFICIALES",
+      "label": "GLACIARES ROCOSOS OFICIALES",
+      "accent_color": "#38BDF8"
+    }
+  ],
+  "closing_question": {
+    "start": 53.3,
+    "end": 57.0,
+    "question": "¿MINERÍA O GLACIARES EN CHUMBIVILCAS?",
+    "cta_subtext": "COMENTA TU POSTURA",
+    "accent_color": "#F7E017"
+  },
+  "closing": {
+    "start": 53.3,
+    "end": 57.0,
+    "question": "¿MINERÍA O GLACIARES EN CHUMBIVILCAS?",
+    "cta_subtext": "COMENTA TU POSTURA",
+    "accent_color": "#F7E017"
+  },
+  "subtitles": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.18,
+      "text": "El verdadero problema es que",
+      "highlight_word": "problema",
+      "keyword": "problema",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 2,
+      "start": 2.18,
+      "end": 3.34,
+      "text": "el Estado peruano acaba de",
+      "highlight_word": "Estado",
+      "keyword": "Estado",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 3,
+      "start": 3.34,
+      "end": 5.6,
+      "text": "firmar documentos oficiales garantizando",
+      "highlight_word": "documentos",
+      "keyword": "documentos",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 4,
+      "start": 5.6,
+      "end": 7.04,
+      "text": "que ambos bandos tienen razón",
+      "highlight_word": "bandos",
+      "keyword": "bandos",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 5,
+      "start": 7.04,
+      "end": 9.24,
+      "text": "absoluta, y eso está a",
+      "highlight_word": "absoluta",
+      "keyword": "absoluta",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 6,
+      "start": 9.24,
+      "end": 10.08,
+      "text": "punto de hacer estallar",
+      "highlight_word": "estallar",
+      "keyword": "estallar",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 7,
+      "start": 10.08,
+      "end": 11.1,
+      "text": "a toda una provincia.",
+      "highlight_word": "provincia",
+      "keyword": "provincia",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 8,
+      "start": 11.42,
+      "end": 12.26,
+      "text": "Es que es un escenario",
+      "highlight_word": "escenario",
+      "keyword": "escenario",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 9,
+      "start": 12.26,
+      "end": 14.46,
+      "text": "de contradicción burocrática extrema,",
+      "highlight_word": "contradicción",
+      "keyword": "contradicción",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 10,
+      "start": 14.52,
+      "end": 16.2,
+      "text": "raya en lo absurdo.",
+      "highlight_word": "absurdo",
+      "keyword": "absurdo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 11,
+      "start": 16.54,
+      "end": 17.46,
+      "text": "Y es justo el núcleo",
+      "highlight_word": "núcleo",
+      "keyword": "núcleo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 12,
+      "start": 17.46,
+      "end": 18.4,
+      "text": "de lo que está pasando",
+      "highlight_word": "pasando",
+      "keyword": "pasando",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 13,
+      "start": 18.4,
+      "end": 19.8,
+      "text": "a fines de 2026",
+      "highlight_word": "2026",
+      "keyword": "2026",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 14,
+      "start": 19.8,
+      "end": 21.5,
+      "text": "con el proyecto minero Crespo.",
+      "highlight_word": "Crespo",
+      "keyword": "Crespo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 15,
+      "start": 22.6,
+      "end": 24.4,
+      "text": "Estamos viendo, digamos,",
+      "highlight_word": "viendo",
+      "keyword": "viendo",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 16,
+      "start": 24.4,
+      "end": 25.6,
+      "text": "el colapso en tiempo real",
+      "highlight_word": "colapso",
+      "keyword": "colapso",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 17,
+      "start": 25.6,
+      "end": 27.22,
+      "text": "capacidad del Estado para mediar.",
+      "highlight_word": "Estado",
+      "keyword": "Estado",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 18,
+      "start": 27.22,
+      "end": 28.94,
+      "text": "Por eso tenemos la misión",
+      "highlight_word": "misión",
+      "keyword": "misión",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 19,
+      "start": 28.94,
+      "end": 30.7,
+      "text": "de desenredar este conflicto.",
+      "highlight_word": "conflicto",
+      "keyword": "conflicto",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 20,
+      "start": 31.12,
+      "end": 32.02,
+      "text": "Vamos a entrar de lleno",
+      "highlight_word": "lleno",
+      "keyword": "lleno",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 21,
+      "start": 32.02,
+      "end": 33.46,
+      "text": "en este análisis para entender",
+      "highlight_word": "análisis",
+      "keyword": "análisis",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 22,
+      "start": 33.46,
+      "end": 35.14,
+      "text": "la viabilidad ambiental de este",
+      "highlight_word": "viabilidad",
+      "keyword": "viabilidad",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 23,
+      "start": 35.14,
+      "end": 36.66,
+      "text": "proyecto minero frente a la",
+      "highlight_word": "minero",
+      "keyword": "minero",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 24,
+      "start": 36.66,
+      "end": 38.46,
+      "text": "existencia ya documentada de manera",
+      "highlight_word": "documentada",
+      "keyword": "documentada",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 25,
+      "start": 38.46,
+      "end": 40.06,
+      "text": "oficial de glaciares",
+      "highlight_word": "glaciares",
+      "keyword": "glaciares",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 26,
+      "start": 40.06,
+      "end": 41.2,
+      "text": "rocosos en la zona.",
+      "highlight_word": "rocosos",
+      "keyword": "rocosos",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 27,
+      "start": 41.8,
+      "end": 42.76,
+      "text": "Y vamos a estructurar esto",
+      "highlight_word": "estructurar",
+      "keyword": "estructurar",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 28,
+      "start": 42.76,
+      "end": 44.5,
+      "text": "como un choque técnico,",
+      "highlight_word": "choque",
+      "keyword": "choque",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 29,
+      "start": 44.5,
+      "end": 46.05,
+      "text": "político y social tremendo.",
+      "highlight_word": "político",
+      "keyword": "político",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 30,
+      "start": 46.2,
+      "end": 48.36,
+      "text": "De un lado tenemos",
+      "highlight_word": "lado",
+      "keyword": "lado",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 31,
+      "start": 48.36,
+      "end": 49.3,
+      "text": "a los comuneros afectados,",
+      "highlight_word": "comuneros",
+      "keyword": "comuneros",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 32,
+      "start": 49.3,
+      "end": 50.3,
+      "text": "levantando la voz,",
+      "highlight_word": "voz",
+      "keyword": "voz",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 33,
+      "start": 50.48,
+      "end": 51.96,
+      "text": "del otro, intereses corporativos",
+      "highlight_word": "corporativos",
+      "keyword": "corporativos",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 34,
+      "start": 51.96,
+      "end": 53.26,
+      "text": "amparados en la ley.",
+      "highlight_word": "ley",
+      "keyword": "ley",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    }
+  ],
+  "captions": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.18,
+      "text": "El verdadero problema es que",
+      "highlight_word": "problema",
+      "keyword": "problema",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 2,
+      "start": 2.18,
+      "end": 3.34,
+      "text": "el Estado peruano acaba de",
+      "highlight_word": "Estado",
+      "keyword": "Estado",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 3,
+      "start": 3.34,
+      "end": 5.6,
+      "text": "firmar documentos oficiales garantizando",
+      "highlight_word": "documentos",
+      "keyword": "documentos",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 4,
+      "start": 5.6,
+      "end": 7.04,
+      "text": "que ambos bandos tienen razón",
+      "highlight_word": "bandos",
+      "keyword": "bandos",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 5,
+      "start": 7.04,
+      "end": 9.24,
+      "text": "absoluta, y eso está a",
+      "highlight_word": "absoluta",
+      "keyword": "absoluta",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 6,
+      "start": 9.24,
+      "end": 10.08,
+      "text": "punto de hacer estallar",
+      "highlight_word": "estallar",
+      "keyword": "estallar",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 7,
+      "start": 10.08,
+      "end": 11.1,
+      "text": "a toda una provincia.",
+      "highlight_word": "provincia",
+      "keyword": "provincia",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 8,
+      "start": 11.42,
+      "end": 12.26,
+      "text": "Es que es un escenario",
+      "highlight_word": "escenario",
+      "keyword": "escenario",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 9,
+      "start": 12.26,
+      "end": 14.46,
+      "text": "de contradicción burocrática extrema,",
+      "highlight_word": "contradicción",
+      "keyword": "contradicción",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 10,
+      "start": 14.52,
+      "end": 16.2,
+      "text": "raya en lo absurdo.",
+      "highlight_word": "absurdo",
+      "keyword": "absurdo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 11,
+      "start": 16.54,
+      "end": 17.46,
+      "text": "Y es justo el núcleo",
+      "highlight_word": "núcleo",
+      "keyword": "núcleo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 12,
+      "start": 17.46,
+      "end": 18.4,
+      "text": "de lo que está pasando",
+      "highlight_word": "pasando",
+      "keyword": "pasando",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 13,
+      "start": 18.4,
+      "end": 19.8,
+      "text": "a fines de 2026",
+      "highlight_word": "2026",
+      "keyword": "2026",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 14,
+      "start": 19.8,
+      "end": 21.5,
+      "text": "con el proyecto minero Crespo.",
+      "highlight_word": "Crespo",
+      "keyword": "Crespo",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 15,
+      "start": 22.6,
+      "end": 24.4,
+      "text": "Estamos viendo, digamos,",
+      "highlight_word": "viendo",
+      "keyword": "viendo",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 16,
+      "start": 24.4,
+      "end": 25.6,
+      "text": "el colapso en tiempo real",
+      "highlight_word": "colapso",
+      "keyword": "colapso",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 17,
+      "start": 25.6,
+      "end": 27.22,
+      "text": "capacidad del Estado para mediar.",
+      "highlight_word": "Estado",
+      "keyword": "Estado",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 18,
+      "start": 27.22,
+      "end": 28.94,
+      "text": "Por eso tenemos la misión",
+      "highlight_word": "misión",
+      "keyword": "misión",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 19,
+      "start": 28.94,
+      "end": 30.7,
+      "text": "de desenredar este conflicto.",
+      "highlight_word": "conflicto",
+      "keyword": "conflicto",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 20,
+      "start": 31.12,
+      "end": 32.02,
+      "text": "Vamos a entrar de lleno",
+      "highlight_word": "lleno",
+      "keyword": "lleno",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 21,
+      "start": 32.02,
+      "end": 33.46,
+      "text": "en este análisis para entender",
+      "highlight_word": "análisis",
+      "keyword": "análisis",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 22,
+      "start": 33.46,
+      "end": 35.14,
+      "text": "la viabilidad ambiental de este",
+      "highlight_word": "viabilidad",
+      "keyword": "viabilidad",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 23,
+      "start": 35.14,
+      "end": 36.66,
+      "text": "proyecto minero frente a la",
+      "highlight_word": "minero",
+      "keyword": "minero",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 24,
+      "start": 36.66,
+      "end": 38.46,
+      "text": "existencia ya documentada de manera",
+      "highlight_word": "documentada",
+      "keyword": "documentada",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 25,
+      "start": 38.46,
+      "end": 40.06,
+      "text": "oficial de glaciares",
+      "highlight_word": "glaciares",
+      "keyword": "glaciares",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 26,
+      "start": 40.06,
+      "end": 41.2,
+      "text": "rocosos en la zona.",
+      "highlight_word": "rocosos",
+      "keyword": "rocosos",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 27,
+      "start": 41.8,
+      "end": 42.76,
+      "text": "Y vamos a estructurar esto",
+      "highlight_word": "estructurar",
+      "keyword": "estructurar",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 28,
+      "start": 42.76,
+      "end": 44.5,
+      "text": "como un choque técnico,",
+      "highlight_word": "choque",
+      "keyword": "choque",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 29,
+      "start": 44.5,
+      "end": 46.05,
+      "text": "político y social tremendo.",
+      "highlight_word": "político",
+      "keyword": "político",
+      "speaker_id": "VOZ_1",
+      "accent_color": "#38BDF8"
+    },
+    {
+      "id": 30,
+      "start": 46.2,
+      "end": 48.36,
+      "text": "De un lado tenemos",
+      "highlight_word": "lado",
+      "keyword": "lado",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 31,
+      "start": 48.36,
+      "end": 49.3,
+      "text": "a los comuneros afectados,",
+      "highlight_word": "comuneros",
+      "keyword": "comuneros",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 32,
+      "start": 49.3,
+      "end": 50.3,
+      "text": "levantando la voz,",
+      "highlight_word": "voz",
+      "keyword": "voz",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 33,
+      "start": 50.48,
+      "end": 51.96,
+      "text": "del otro, intereses corporativos",
+      "highlight_word": "corporativos",
+      "keyword": "corporativos",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    },
+    {
+      "id": 34,
+      "start": 51.96,
+      "end": 53.26,
+      "text": "amparados en la ley.",
+      "highlight_word": "ley",
+      "keyword": "ley",
+      "speaker_id": "VOZ_2",
+      "accent_color": "#F59E0B"
+    }
+  ]
+}

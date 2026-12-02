@@ -1,4 +1,4 @@
-param(
+﻿param(
   [Parameter(Mandatory=$true)]
   [string]$Nombre,
 
@@ -27,8 +27,13 @@ if (-not $Cli -or -not (Test-Path $Cli)) {
     if ($env:FILMCRAFT_HOME -and (Test-Path (Join-Path $env:FILMCRAFT_HOME "filmcraft-cli.exe"))) {
         $Cli = Join-Path $env:FILMCRAFT_HOME "filmcraft-cli.exe"
     } else {
-        $cand = Join-Path $env:USERPROFILE ".gemini\antigravity\scratch\craft_tools\filmcraft\filmcraft-0.9.0-windows-x64-portable\filmcraft-cli.exe"
-        if (Test-Path $cand) { $Cli = $cand }
+        $fcRoot = Join-Path $env:USERPROFILE ".gemini\antigravity\scratch\craft_tools\filmcraft"
+        if (Test-Path $fcRoot) {
+            $cand = Get-ChildItem -Path $fcRoot -Filter "filmcraft-cli.exe" -Recurse -ErrorAction SilentlyContinue |
+                Sort-Object { if ($_.Directory.Name -match '(\d+)\.(\d+)\.(\d+)') { ([int]$matches[1]*1000000)+([int]$matches[2]*1000)+[int]$matches[3] } else { 0 } } -Descending |
+                Select-Object -First 1
+            if ($cand) { $Cli = $cand.FullName }
+        }
     }
 }
 

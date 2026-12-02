@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  7,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:32:49.6790308-05:00",
+    "lufs":  "-14.3 LUFS",
+    "true_peak":  "-1.9 dBTP",
+    "duration":  "70.00s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap07_v02_master.mp4",
+                       "bytes":  154174141,
+                       "sha256":  "03CF9BCE7869C734206D3C9DC02AE984D6A6390FA574D1D8D857F06C5216B49C"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap07_v02.fcproj",
+                   "bytes":  42890,
+                   "sha256":  "3F21BAFF0F8EAC2219F3AD29188D9B17F8D29B8E3F58B25BECA36E7C99EADD5A"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP07_Palabra_de_Nieto_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP07_Palabra_de_Nieto_v02_VIRAL.fcproj"
+                  ]
+}

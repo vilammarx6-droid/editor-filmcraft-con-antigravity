@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_10",
+  "title": "Trampa al Amanecer (Final Semana 1)",
+  "version": "v01",
+  "timestamp": "2026-11-22T22:30:59.823804",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Emotiva -> Climax), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 82,
+  "google_flow_points_remaining": 23,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap10_v01_master.mp4",
+      "sha256": "C913086E38CD83A52A0EE34DC007AF60B2511E946DE96C3D7DF9587711E19738",
+      "bytes": 140583360
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap10_v01.fcproj",
+      "sha256": "6F3DA20C455F721361A9A6E16A033854827E0E355281F25DAD5702B0C5BEA544",
+      "bytes": 30902
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap10.jpg",
+      "sha256": "79BBC190184E998BB798A2589262AB5F0F9D2FCB16B2E21A9CBBB8F56F0E520A",
+      "bytes": 290247
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap10.png",
+      "sha256": "BC1911A17D403303C6F1DBDA9B4AEB887B2514BBD680A82D9E7EC51B9CC9F9D0",
+      "bytes": 714125
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap10.json",
+      "sha256": "2B2512C34B5A14EA84E134A2BCF0A074C33A6B897A7C3843E45BA0B8AF58D3CA",
+      "bytes": 5736
+    }
+  }
+}

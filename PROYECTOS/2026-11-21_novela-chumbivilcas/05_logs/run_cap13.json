@@ -1,0 +1,34 @@
+﻿{
+    "chapter":  13,
+    "title":  "La Noche de los Remedios",
+    "timestamp":  "2026-11-25T21:35:01.1593560-05:00",
+    "flow_credits_spent":  75,
+    "flow_credits_remaining":  849,
+    "deliverables":  {
+                         "master_mp4":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap13_v01_master.mp4",
+                                            "bytes":  139620304,
+                                            "sha256":  "2A532737D606BF27F8667C349261B1FAF19A17B7F06B8DF9D58E3D5E99AC3C54"
+                                        },
+                         "fcproj":  {
+                                        "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap13_v01.fcproj",
+                                        "bytes":  31037,
+                                        "sha256":  "269AEB33A64EA702486D881A7681599745E59A7C2DBF29990A03B3137F3EAD24"
+                                    },
+                         "cover_jpg":  {
+                                           "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap13.jpg",
+                                           "bytes":  320202,
+                                           "sha256":  "D58D02D097020D553B58408509B42D5E06993EA5452C1755171225F74E263EC7"
+                                       },
+                         "collage_qc":  {
+                                            "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap13.png",
+                                            "bytes":  681177,
+                                            "sha256":  "18075ACC261C1D290A2350868FEE3F04F1068199F66A8C1401236BEA1BB80510"
+                                        }
+                     },
+    "downloads_copies":  [
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP13_La_Noche_de_los_Remedios_v01_master.mp4",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP13_La_Noche_de_los_Remedios_v01.fcproj",
+                             "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP13_La_Noche_de_los_Remedios_portada.jpg"
+                         ]
+}

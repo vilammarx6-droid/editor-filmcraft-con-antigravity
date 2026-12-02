@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 12 v02 — Fórmula Viral v2 (Cold-Open 3.7s + Titular Gancho Superior 3.8s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_12_La_Defensa_de_Dona_Carmen_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 70.8,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 0.0,
+        "in": 8.2,
+        "out": 11.9,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 3.7,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 12.7,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 24.3,
+        "in": 0.85,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 33.3,
+        "in": 0.55,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 44.7,
+        "in": 0.9,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 53.8,
+        "in": 0.8,
+        "out": 9.5,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 62.5,
+        "in": 0.7,
+        "out": 9.0,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 70.8,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap12",
+        "start": 0.0,
+        "duration": 3.8,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "POR PRIMERA VEZ EN SU VIDA...",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "LE ALZÓ LA VOZ A SU PROPIO PADRE",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 0.0,
+        "in": 8.2,
+        "out": 11.9,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip01_tormenta_fonda.mp4",
+        "start": 3.7,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip02_prohibicion.mp4",
+        "start": 12.7,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip03_comedia_comensales.mp4",
+        "start": 24.3,
+        "in": 0.85,
+        "out": 9.85,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip04_defensa_carmen.mp4",
+        "start": 33.3,
+        "in": 0.55,
+        "out": 11.95,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip05_carmen_frena_ramiro.mp4",
+        "start": 44.7,
+        "in": 0.9,
+        "out": 10.0,
+        "gain_db": 1.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip06_orgullo_aurelio.mp4",
+        "start": 53.8,
+        "in": 0.8,
+        "out": 9.5,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_12/cap12_clip07_cliffhanger.mp4",
+        "start": 62.5,
+        "in": 0.7,
+        "out": 9.0,
+        "gain_db": 0.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 15.7,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 3.7,
+        "in": 26.0,
+        "out": 55.6,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 33.3,
+        "in": 36.0,
+        "out": 73.5,
+        "gain_db": -9.5
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_12/cap12_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (3.7s) + Titular Superior (3.8s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 3.7,
+      "name": "TormentaFonda",
+      "comment": "Don Aurelio reclama a Carmen en la fonda",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 12.7,
+      "name": "Prohibicion",
+      "comment": "Aurelio prohíbe a Mateo ver a Valeria",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 24.3,
+      "name": "Comensales",
+      "comment": "Rosaura y Lucas congelados comiendo",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 33.3,
+      "name": "DefensaCarmen",
+      "comment": "Doña Carmen le alza la voz a su papá + Emotiva Mixkit",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 44.7,
+      "name": "FrenaRamiro",
+      "comment": "Carmen corta en seco los cuentos de Ramiro",
+      "color": "#A855F7"
+    },
+    {
+      "seconds": 53.8,
+      "name": "OrgulloAurelio",
+      "comment": "Don Aurelio se levanta herido",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 62.5,
+      "name": "SoloALaFeria",
+      "comment": "Un qorilazo no mendiga favores (corte seco)",
+      "color": "#EAB308"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap12",
+    "version": 2
+  }
+}

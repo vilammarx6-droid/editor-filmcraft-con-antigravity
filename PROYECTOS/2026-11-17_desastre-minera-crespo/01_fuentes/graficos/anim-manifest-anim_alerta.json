@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "AniCraft CLI 0.2.1",
+  "created_utc": "2026-11-18T00:30:56Z",
+  "format": "seq",
+  "source_project": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\anim_alerta\\animacion.anicraft",
+  "output_file": "anim_alerta/frame_00001.png",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\anim_alerta",
+  "size_bytes": 23742,
+  "sha256": "EDEFB7A8231CD7AC4ADAEC4B55C7A0D398C56CD9E22C793F4A5CE39BB6E3F2F9",
+  "width": 360,
+  "height": 360,
+  "has_alpha": true,
+  "frames_count": 30,
+  "frames": [
+    {
+      "file": "frame_00001.png",
+      "sha256": "EDEFB7A8231CD7AC4ADAEC4B55C7A0D398C56CD9E22C793F4A5CE39BB6E3F2F9",
+      "size_bytes": 23742
+    },
+    {
+      "file": "frame_00002.png",
+      "sha256": "8FE182CF6D54B2AEF9AA59223F16415E15B1B4EAD7A03C803B5C7F81B213DF88",
+      "size_bytes": 23767
+    },
+    {
+      "file": "frame_00003.png",
+      "sha256": "D656B16C1A092E0102CC815A8A3A0BC9B73939D0D7701FFDFB40C107D3495E66",
+      "size_bytes": 24026
+    },
+    {
+      "file": "frame_00004.png",
+      "sha256": "E6505A7E927868AC6BDEE529643803EC03D4B63DADE27A7C0BAD3018C9B50FE8",
+      "size_bytes": 24447
+    },
+    {
+      "file": "frame_00005.png",
+      "sha256": "7C859E2B9FDCD86A1C375FA83776FB7CE038FBE0DF93EE176FFA84061AD1C0E7",
+      "size_bytes": 24598
+    },
+    {
+      "file": "frame_00006.png",
+      "sha256": "6390F95D2B309D8651DE3C19F150E9C2BAFA5866D45AD32B74D0CBEE21B5D967",
+      "size_bytes": 25224
+    },
+    {
+      "file": "frame_00007.png",
+      "sha256": "7C3F6522F4A0CCCA887A93D7E8F60F7520BD508C26A9E91D5BD383AC0ADFABC1",
+      "size_bytes": 25681
+    },
+    {
+      "file": "frame_00008.png",
+      "sha256": "052A98040800A9C1C49AF0F1AC93D060C3F066D85E10605BF876D4F15CA46134",
+      "size_bytes": 25814
+    },
+    {
+      "file": "frame_00009.png",
+      "sha256": "1654AF7746F6F2DAE9EF465E3BCBEB3C4F73395B9F42BB081D6C8622B89DBA86",
+      "size_bytes": 26528
+    },
+    {
+      "file": "frame_00010.png",
+      "sha256": "57EC80EDAD9BB9312717F78F96CA5CCEB6D189CC9C6A01733F149130431E9EA5",
+      "size_bytes": 27069
+    },
+    {
+      "file": "frame_00011.png",
+      "sha256": "4299907B9D12FBE979BF15786DDEB69F2B54FF78058A7A38C6235FEC17FD8197",
+      "size_bytes": 27158
+    },
+    {
+      "file": "frame_00012.png",
+      "sha256": "7A752ECF9122F71CA8AAEFB2B9FCBDDFDADC84C3C1E381FAEBA8EB83533D68D8",
+      "size_bytes": 26882
+    },
+    {
+      "file": "frame_00013.png",
+      "sha256": "EEF3226F766E48941E6ABAB27C537E67D19228EB4692AAFE45E9B7B8600EF28A",
+      "size_bytes": 26915
+    },
+    {
+      "file": "frame_00014.png",
+      "sha256": "0F9E1623994AE3CD32252A0E39C0A96E5F51622D0752F0F1A39948A1305782D6",
+      "size_bytes": 26939
+    },
+    {
+      "file": "frame_00015.png",
+      "sha256": "48E18E63984084B15F891A577AF1DF6E143634F4DB4DBFEF391898F059BC841D",
+      "size_bytes": 26571
+    },
+    {
+      "file": "frame_00016.png",
+      "sha256": "DED7AEBEFFDEF05C92F459EF50AE0D96A1DF9FD6B70F0A8B0CD6B569422EB67E",
+      "size_bytes": 26958
+    },
+    {
+      "file": "frame_00017.png",
+      "sha256": "FD6462605F066D400EECE3FC58D9263F98649F456706263A682EA90DFABE2020",
+      "size_bytes": 26757
+    },
+    {
+      "file": "frame_00018.png",
+      "sha256": "3256E5095F4283EA3ABE8091F1D8746AC177F50F28F57FC766DEE0A803A0A02A",
+      "size_bytes": 26883
+    },
+    {
+      "file": "frame_00019.png",
+      "sha256": "1557BFD965FF18E935E58418D195F12273A3ABEDF383E4E75E424EB363E0819A",
+      "size_bytes": 26955
+    },
+    {
+      "file": "frame_00020.png",
+      "sha256": "F7FFE245EB4FC3075FD7243344AB8551F5359411B2EE1196B855845E6EFC6234",
+      "size_bytes": 26963
+    },
+    {
+      "file": "frame_00021.png",
+      "sha256": "D2318852CE53BA84AA8EA07AF6DD0F0CCD199911B409871E0D70A1FC3CF3CB44",
+      "size_bytes": 26748
+    },
+    {
+      "file": "frame_00022.png",
+      "sha256": "F6B414018980CA16C0ED7FCEB7F613D3C30A97A0C136A6DCCA3E06A16542520F",
+      "size_bytes": 26393
+    },
+    {
+      "file": "frame_00023.png",
+      "sha256": "E0DB1E40902346EEA199E5CDACC58DF9325B68C25292C084B50C2BD000F9D2FD",
+      "size_bytes": 25958
+    },
+    {
+      "file": "frame_00024.png",
+      "sha256": "FC9F457EFEDF4A8D18255954776E47F2063498565903EE9E66C1DD17FFE32593",
+      "size_bytes": 25077
+    },
+    {
+      "file": "frame_00025.png",
+      "sha256": "1D9C8F4180BF932FEB50B2C4E96862BBB8FC5923535183859BDEAEFF40F0543A",
+      "size_bytes": 25077
+    },
+    {
+      "file": "frame_00026.png",
+      "sha256": "F7D12EB0FE8BC7C058D276ADA574D78366220B472F48863F7C4DBD080BD3F5FB",
+      "size_bytes": 24821
+    },
+    {
+      "file": "frame_00027.png",
+      "sha256": "2F9E6FD6A03B9E4042E4C8E08AD5FBAC38B0264EC9D139A25066381E02B843B9",
+      "size_bytes": 24232
+    },
+    {
+      "file": "frame_00028.png",
+      "sha256": "766FB0652101F16693F406317F591E8738B004745EB5D766831C78105F3465BF",
+      "size_bytes": 23735
+    },
+    {
+      "file": "frame_00029.png",
+      "sha256": "0795AD8B395042E5B3835427EB1E28B7D26F1EDC212F3581FD71FB2E979B43CD",
+      "size_bytes": 23913
+    },
+    {
+      "file": "frame_00030.png",
+      "sha256": "445E72C0116EDD8FC3BAAC6CA61E474FFC25F441FFF6ED6951477AF2AE1C2FF7",
+      "size_bytes": 23721
+    }
+  ]
+}

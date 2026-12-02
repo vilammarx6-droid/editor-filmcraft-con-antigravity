@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_12",
+  "title": "La Defensa de Doña Carmen",
+  "version": "v01",
+  "timestamp": "2026-11-25T20:40:38.096595",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Drama -> Emotiva), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 77,
+  "google_flow_points_remaining": 924,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap12_v01_master.mp4",
+      "sha256": "6128A4A6140EDC4DEAF21056FED2434AFCC1902311F94E9BD8693DC827D9AA0A",
+      "bytes": 153387591
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap12_v01.fcproj",
+      "sha256": "4C0195B040C227BD766CCE536ED17411B3D01314134C3ECC638F2C8E685D5394",
+      "bytes": 30869
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap12.jpg",
+      "sha256": "8719E78685FFA6D8E558D1860CB98C12B3E3D34FE631D21BF0C6E85EBADCE8C9",
+      "bytes": 333295
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap12.png",
+      "sha256": "BD6BE2FEDBE56A87CA10789B1278518CFD06096E528DB373AE0E356897D41F21",
+      "bytes": 744787
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap12.json",
+      "sha256": "D89D6163B5AB5E07BD2DBC9DFBE55C436BB75C5BF7F16DFC92F726992BACBBFB",
+      "bytes": 5767
+    }
+  }
+}

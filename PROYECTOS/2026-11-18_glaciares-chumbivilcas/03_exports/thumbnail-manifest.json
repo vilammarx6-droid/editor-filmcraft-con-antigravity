@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "engine": "PhotoCraft CLI 2026-11-12)",
+  "thumbnail_file": "thumbnail.jpg",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-18_glaciares-chumbivilcas\\03_exports\\thumbnail.jpg",
+  "width": 1080,
+  "height": 1920,
+  "aspect": "9:16",
+  "size_bytes": 410100,
+  "sha256": "DB56DEFBB32CB48B56E341C56353C59435D385BC08F67B08720B2E43523E31B4",
+  "source_image": "escena_07.png",
+  "source_sha256": "F9CBBEBB7EDEA5FA365700DD1B08250C13D324299523EBFFFF37FCEF149E6121"
+}

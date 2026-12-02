@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_03",
+  "title": "Café Amargo en la Plaza",
+  "version": "v01",
+  "timestamp": "2026-11-22T12:02:07.411410",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks, burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 80,
+  "google_flow_points_remaining": 596,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap03_v01_master.mp4",
+      "sha256": "6BEAC4B85C658B8415E6C364645BE1B8AF1741A10FBA60B0B835356DEA9CD482",
+      "bytes": 146668662
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap03_v01.fcproj",
+      "sha256": "16FDD9DED3AA6BB81A2321A7CFCA4A253B1AAA9100DA634E524255C3BF49D9D5",
+      "bytes": 30780
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap03.jpg",
+      "sha256": "E112B3AF044CE800DD308A0C3E2CDD92D8CE2196B277943512CC8E6CBA83E619",
+      "bytes": 347158
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap03.png",
+      "sha256": "D43AE65E312BD749117A31D5D0CF3050B1281A55FB22FDB68D9A16EBC7798501",
+      "bytes": 735982
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap03.json",
+      "sha256": "E4EEB81776236ACA76A2926B3EB68FBE397E77E695E359D6B76B755C52115F06",
+      "bytes": 5711
+    }
+  }
+}

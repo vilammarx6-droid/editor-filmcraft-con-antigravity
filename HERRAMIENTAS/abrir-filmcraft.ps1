@@ -1,4 +1,4 @@
-param(
+﻿param(
   [Parameter(Mandatory = $true)]
   [string]$Proyecto,
 
@@ -24,14 +24,19 @@ if (Test-Path $configFile) {
     } catch {}
 }
 
-# Fallbacks dinámicos
-if (-not $Gui -or -not (Test-Path $Gui)) {
-    $candGui = Join-Path $env:USERPROFILE ".gemini\antigravity\scratch\craft_tools\filmcraft\filmcraft-0.9.0-windows-x64-portable\filmcraft.exe"
-    if (Test-Path $candGui) { $Gui = $candGui }
+# Fallbacks dinámicos (prioriza la versión semántica más reciente en craft_tools)
+$fcRoot = Join-Path $env:USERPROFILE ".gemini\antigravity\scratch\craft_tools\filmcraft"
+if ((-not $Gui -or -not (Test-Path $Gui)) -and (Test-Path $fcRoot)) {
+    $candGui = Get-ChildItem -Path $fcRoot -Filter "filmcraft.exe" -Recurse -ErrorAction SilentlyContinue |
+        Sort-Object { if ($_.Directory.Name -match '(\d+)\.(\d+)\.(\d+)') { ([int]$matches[1]*1000000)+([int]$matches[2]*1000)+[int]$matches[3] } else { 0 } } -Descending |
+        Select-Object -First 1
+    if ($candGui) { $Gui = $candGui.FullName }
 }
-if (-not $Cli -or -not (Test-Path $Cli)) {
-    $candCli = Join-Path $env:USERPROFILE ".gemini\antigravity\scratch\craft_tools\filmcraft\filmcraft-0.9.0-windows-x64-portable\filmcraft-cli.exe"
-    if (Test-Path $candCli) { $Cli = $candCli }
+if ((-not $Cli -or -not (Test-Path $Cli)) -and (Test-Path $fcRoot)) {
+    $candCli = Get-ChildItem -Path $fcRoot -Filter "filmcraft-cli.exe" -Recurse -ErrorAction SilentlyContinue |
+        Sort-Object { if ($_.Directory.Name -match '(\d+)\.(\d+)\.(\d+)') { ([int]$matches[1]*1000000)+([int]$matches[2]*1000)+[int]$matches[3] } else { 0 } } -Descending |
+        Select-Object -First 1
+    if ($candCli) { $Cli = $candCli.FullName }
 }
 
 if (-not (Test-Path -LiteralPath $Gui)) { throw "No existe FilmCraft GUI en: $Gui. Ejecuta .\HERRAMIENTAS\setup-entorno.ps1" }

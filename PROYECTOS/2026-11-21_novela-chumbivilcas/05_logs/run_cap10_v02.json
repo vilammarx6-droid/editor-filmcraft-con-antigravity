@@ -1,0 +1,23 @@
+﻿{
+    "chapter":  10,
+    "version":  "v02_VIRAL",
+    "formula":  "Viral v2 (Cold-Open + V3 Top Hook 3s, 0 Flow credits)",
+    "timestamp":  "2026-11-26T17:47:01.8320127-05:00",
+    "lufs":  "-14.3 LUFS",
+    "true_peak":  "-1.8 dBTP",
+    "duration":  "73.50s",
+    "master_mp4":  {
+                       "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap10_v02_master.mp4",
+                       "bytes":  148582265,
+                       "sha256":  "5959768B0EA57D9824D209DE9EF776C9CF634E3D36AEF951BE85AD5F17D144DB"
+                   },
+    "fcproj":  {
+                   "path":  "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap10_v02.fcproj",
+                   "bytes":  42497,
+                   "sha256":  "D55888B032366335FECC3BE5F2611FD859CED5B4956C237B27AFD5F447E0A204"
+               },
+    "downloads":  [
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP10_Trampa_al_Amanecer_v02_VIRAL_master.mp4",
+                      "C:\\Users\\marx_\\Downloads\\Orgullo_Qorilazo_CAP10_Trampa_al_Amanecer_v02_VIRAL.fcproj"
+                  ]
+}

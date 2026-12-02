@@ -1,0 +1,1665 @@
+{
+  "schema_version": "1.2.0",
+  "status": "ok",
+  "engine": "FilmCraft CLI 0.20.1",
+  "created_utc": "2026-11-19T03:42:34Z",
+  "project": "2026-11-18_glaciares-chumbivilcas",
+  "version": 2,
+  "plan_file": "00_brief/edit-plan.json",
+  "plan_sha256": "9680286BB3D8371D6A93209ACADF0AF3ABFBAFD85A5BC410CB4FA0B1EA3DC7CD",
+  "timeline_file": "02_filmcraft/glaciares-chumbivilcas_v02.fcproj",
+  "timeline_sha256": "F2FDC848E34A16B94BC3843F2B4EC167EBBFA301663D361F882A55809493D50A",
+  "exported": true,
+  "raw_export": "03_exports/glaciares-chumbivilcas_v02_timeline.mp4",
+  "raw_export_sha256": "968804B3D1E6EE79C40D64F64D340E3D93541BE863A29D054E81217234A7DCE6",
+  "master_file": "03_exports/glaciares-chumbivilcas_v02_master.mp4",
+  "master_sha256": "77654644E067C93E70D8ABEAEC65686B3A512619BAA1EBB1DD7E788B63D51BD5",
+  "duration_seconds": 1220.696,
+  "sequence": {
+    "name": "Principal_20m",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "sample_rate": 48000,
+    "duration_seconds": 1220.7
+  },
+  "tracks": {
+    "V1": [
+      {
+        "name": "escena_01.png",
+        "start": 0.0,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 6.266666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 12.533333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 18.766666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 25.033333333333335,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 31.3,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 37.56666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 43.833333333333336,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 50.06666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 56.333333333333336,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 62.6,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 68.86666666666666,
+        "duration": 6.1,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 74.96666666666667,
+        "duration": 6.4,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 81.36666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 87.63333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 93.9,
+        "duration": 6.066666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 99.96666666666667,
+        "duration": 6.466666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 106.43333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 112.66666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 118.93333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 125.2,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 131.46666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 137.73333333333332,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 143.96666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 150.23333333333332,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 156.5,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 162.76666666666668,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 169.03333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 175.26666666666668,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 181.53333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 187.8,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 194.06666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 200.33333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 206.56666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 212.83333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 219.1,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 225.36666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 231.63333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 237.86666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 244.13333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 250.4,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 256.6666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 262.93333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 269.1666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 275.43333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 281.7,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 287.96666666666664,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 294.23333333333335,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 300.46666666666664,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 306.73333333333335,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 313.0,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 319.26666666666665,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 325.53333333333336,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 331.76666666666665,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 338.03333333333336,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 344.3,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 350.56666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 356.8333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 363.06666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 369.3333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 375.6,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 381.8666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 388.1333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 394.3666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 400.6333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 406.9,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 413.1666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 419.43333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 425.6666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 431.93333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 438.2,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 444.46666666666664,
+        "duration": 6.433333333333334,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 450.9,
+        "duration": 6.066666666666666,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 456.96666666666664,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 463.23333333333335,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 469.5,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 475.76666666666665,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 482.03333333333336,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 488.26666666666665,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 494.53333333333336,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 500.8,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 507.06666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 513.3333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 519.5666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 525.8333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 532.1,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 538.3666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 544.6333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 550.8666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 557.1333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 563.4,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 569.6666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 575.9333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 582.1666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 588.4333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 594.7,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 600.9666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 607.2333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 613.4666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 619.7333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 626.0,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 632.2666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 638.5333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 644.7666666666667,
+        "duration": 6.333333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 651.1,
+        "duration": 6.2,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 657.3,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 663.5666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 669.8333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 676.0666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 682.3333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 688.6,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 694.8666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 701.1333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 707.3666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 713.6333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 719.9,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 726.1666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 732.4333333333333,
+        "duration": 6.766666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 739.2,
+        "duration": 5.733333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 744.9333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 751.2,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 757.4666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 763.7333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 769.9666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 776.2333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 782.5,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 788.7666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 795.0333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 801.2666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 807.5333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 813.8,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 820.0666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 826.3333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 832.5666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 838.8333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 845.1,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 851.3666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 857.6333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 863.8666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 870.1333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 876.4,
+        "duration": 6.4,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 882.8,
+        "duration": 6.133333333333334,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 888.9333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 895.1666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 901.4333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 907.7,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 913.9666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 920.2333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 926.4666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 932.7333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 939.0,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 945.2666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 951.5333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_02.png",
+        "start": 957.7666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 964.0333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 970.3,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 976.5666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 982.8333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_23.png",
+        "start": 989.0666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 995.3333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_13.png",
+        "start": 1001.6,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 1007.8666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 1014.1333333333333,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 1020.3666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_22.png",
+        "start": 1026.6333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 1032.9,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 1039.1666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_01.png",
+        "start": 1045.4333333333334,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_30.png",
+        "start": 1051.6666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_24.png",
+        "start": 1057.9333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_18.png",
+        "start": 1064.2,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_03.png",
+        "start": 1070.4666666666667,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_27.png",
+        "start": 1076.7,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 1082.9666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_15.png",
+        "start": 1089.2333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 1095.5,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_29.png",
+        "start": 1101.7666666666667,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_11.png",
+        "start": 1108.0,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_06.png",
+        "start": 1114.2666666666667,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_16.png",
+        "start": 1120.5333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_17.png",
+        "start": 1126.8,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_05.png",
+        "start": 1133.0666666666666,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_12.png",
+        "start": 1139.3,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_07.png",
+        "start": 1145.5666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_26.png",
+        "start": 1151.8333333333333,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_25.png",
+        "start": 1158.1,
+        "duration": 6.6,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_08.png",
+        "start": 1164.7,
+        "duration": 5.9,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_19.png",
+        "start": 1170.6,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_28.png",
+        "start": 1176.8666666666666,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_09.png",
+        "start": 1183.1333333333334,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_14.png",
+        "start": 1189.4,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_04.png",
+        "start": 1195.6666666666667,
+        "duration": 6.233333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_21.png",
+        "start": 1201.9,
+        "duration": 6.266666666666667,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_20.png",
+        "start": 1208.1666666666667,
+        "duration": 6.833333333333333,
+        "source_in": 0.0,
+        "clip_type": "media"
+      },
+      {
+        "name": "escena_10.png",
+        "start": 1215.0,
+        "duration": 5.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V2": [
+      {
+        "name": "overlay_debate_full_20m.mov",
+        "start": 0.0,
+        "duration": 1220.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "V3": [
+      {
+        "name": "logo_yawarmayu.png",
+        "start": 0.0,
+        "duration": 1220.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ],
+    "A1": [
+      {
+        "name": "debate_full_48k.wav",
+        "start": 0.0,
+        "duration": 1220.7,
+        "source_in": 0.0,
+        "clip_type": "media"
+      }
+    ]
+  },
+  "captions_imported": false,
+  "markers_count": 22,
+  "sources": [
+    {
+      "path": "01_fuentes/audio/debate_full_48k.wav",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 351560622,
+      "sha256": "5CB4EA742FB60585D954EAD12B08774131CA649B48741389568BE8C28CFD7EC3"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_01.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2978819,
+      "sha256": "25B691D59579A3F37C66EFF60E482A78DB8D6192CF2A829578C8DC5C78F8531D"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_02.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3099606,
+      "sha256": "6D14451B146140B8C6294366B4194DAE462E82BE5DAB7A152B9A2AA9A99D5591"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_03.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2721057,
+      "sha256": "695FDB7D502274F7E1878773B37DC0DC13A61A23739FFE267478C506EB876ADB"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_04.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 4114189,
+      "sha256": "A3CB3AF58E989EBFFC840EEA5B01650E6184374297CD369911E01428336B344F"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_05.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3420254,
+      "sha256": "2C8FA86DC1B797CB35358D31F0D752889A9D8D27C601F2C258810DE272A4F1B5"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_06.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3181652,
+      "sha256": "497B8FB653463DFDFB1984D969937178E42BCDD741BA08E13ADDD472E5AC6B10"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_07.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2972311,
+      "sha256": "F9CBBEBB7EDEA5FA365700DD1B08250C13D324299523EBFFFF37FCEF149E6121"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_08.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2989256,
+      "sha256": "0ADD12B66F0F579087A2D270213ACCF2208446CB77D7271719C58D73A66118CF"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_09.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3469822,
+      "sha256": "4545F599C37F6775B3E555DE6101D606DC2E3276084987537FCFCA99017F0A84"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_10.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3201974,
+      "sha256": "C414FB783E58BAB5DF5FEFCA7F227A1F43433017CEE6C2D8F43A0917AC43315B"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_11.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2330265,
+      "sha256": "D29941DF318CC3C1C8EF36A85FA1F5056F73FF861FD0F318E7B57816D4447BC6"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_12.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3063132,
+      "sha256": "2E62AFDAE781E84652D9BC406CE4BFBFE1EA471A9C6F08AEF99AB465FAEC1DD2"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_13.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2535829,
+      "sha256": "ACEE5EE1699753062024914274ACCB279D1E6F62657A779951E6A768329602B3"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_14.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2205459,
+      "sha256": "1A471DC458EF8EB18DCE301C4A69DCCC7F61271E71DC1AD831C20FF16AD12FB1"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_15.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3404411,
+      "sha256": "BE186D9703245BC693C76239862ABAC1B4C31E4F5F34BC30D22D1A8C3E9F486F"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_16.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2941752,
+      "sha256": "FB78AAB8103C94A0C6263C5F90EE9E0CD8011DDC6AB88599E2CB2C3DF24A4273"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_17.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2386351,
+      "sha256": "CA88EFDEE4324D57600A332476831A0D9EECBE8DEB7F4F9A4D5518F64537E64F"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_18.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2516247,
+      "sha256": "F504769C982422BEEAA2A7F1329BF4346182EE8AB71ABD4C20181E263967822E"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_19.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2280455,
+      "sha256": "184E802C1AC24B096B1CCCDEDB9B34379FCBB2879D07508E0DFF04FBF8B65ED7"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_20.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2714524,
+      "sha256": "157D57B11387E3072F656E433474C1221DD3E94ED5CCC36F44509E083DE1C357"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_21.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2514161,
+      "sha256": "4A4DE0C6010B7467F9C64E1426FD904605A3598992B33D32DB2D17DC00943ADD"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_22.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2874257,
+      "sha256": "3F50DA8AD2EE6BED66E256C070B5614F3C7F5EE6883FDE06AF0DBF1E08108FAA"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_23.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2314808,
+      "sha256": "9F62D75D350F1C4B9EBB06EAC2608B83AB5E59E1DCC43250D1941000C66ECD45"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_24.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3598479,
+      "sha256": "D1F25A935E1A35DE2084838D3B98FFBB5332056573E592D23F6D61033AE39F96"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_25.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2882165,
+      "sha256": "7C668CC37437A8886926FE6F6EA1A69D7132E3BB5D26BB281B2C102658FFAAB9"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_26.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2436350,
+      "sha256": "4B3E5FC68BF62FF2008AC43E8122498C30CEBC2C6BABD5963C687D8127526F1D"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_27.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2420791,
+      "sha256": "816258B5A99A00EB18DFD4E777A5E55F4C612A1334563F14DE825DA98FE1B272"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_28.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2830212,
+      "sha256": "1850FB697CFB5F052654B9E6D1702D2D9CCDCF8663EE0A262275B31A44D8DDD2"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_29.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2433914,
+      "sha256": "76D68CE120521D0EF1D92D5B2A46EE850C5F53AC6A57FA6FDA2A3B23E13832F6"
+    },
+    {
+      "path": "01_fuentes/graficos/escena_30.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 2403575,
+      "sha256": "9D7FDF0CF00A460F9C95ABED503AB172E7FA14A0E421ADDEE936619A62078F03"
+    },
+    {
+      "path": "01_fuentes/graficos/logo_yawarmayu.png",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 12360,
+      "sha256": "6DDCEE0E05A5881BEA3A15244EB236CEF9A783A2F97D1DE0C231619B08EBC538"
+    },
+    {
+      "path": "01_fuentes/graficos/overlay_debate_full_20m.mov",
+      "origin": "project",
+      "license": null,
+      "size_bytes": 3461390332,
+      "sha256": "44C949E58E5F94F7ECCC468B017F912FA6DA33A25B64C802E9D1995ED3698DF4"
+    }
+  ],
+  "source_policy": "01_fuentes o RECURSOS_COMPARTIDOS con licencia",
+  "validation": {
+    "plan_validated": true,
+    "sources_validated": true,
+    "timeline_verified": true,
+    "master_verified": true,
+    "quality_gate": "passed"
+  }
+}

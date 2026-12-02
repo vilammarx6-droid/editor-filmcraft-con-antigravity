@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_11",
+  "title": "Fuego Cruzado en el Corral",
+  "version": "v01",
+  "timestamp": "2026-11-25T20:02:00.996369",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Suspenso -> Drama), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 93,
+  "google_flow_points_remaining": 1001,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap11_v01_master.mp4",
+      "sha256": "E2413682BA63B69D7204DFEFF3A3B7E2EFC51E422430215C5B407F58921FEC9E",
+      "bytes": 133813243
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap11_v01.fcproj",
+      "sha256": "F604A876F53C6B2408D491E67D90E141809F68EAFE64C438CF9F194465C2ACDB",
+      "bytes": 30804
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap11.jpg",
+      "sha256": "83F9F290AFF75CEE984BB7418F4890B5C2A4080F95DED718165CD4228C2D70EE",
+      "bytes": 306330
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap11.png",
+      "sha256": "E372D277EC9D9E6E837DB60FA276A27E167BA73A8E21AB4B913C38E321A64765",
+      "bytes": 740454
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap11.json",
+      "sha256": "900EEC811DBF1CE5678941BBEE60C67D2BD9487D561CE5C8ED4D143C15513996",
+      "bytes": 5761
+    }
+  }
+}

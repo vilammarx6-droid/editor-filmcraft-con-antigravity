@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 11 v02 — Fórmula Viral v2 (Cold-Open 3.3s + Titular Gancho Superior 3.65s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_11_Fuego_Cruzado_en_el_Corral_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 68.4,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 0.0,
+        "in": 5.85,
+        "out": 9.15,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip01_fuego_cruzado.mp4",
+        "start": 3.3,
+        "in": 0.45,
+        "out": 9.05,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip02_prueba_saco.mp4",
+        "start": 11.9,
+        "in": 0.05,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip03_negacion_ramiro.mp4",
+        "start": 23.6,
+        "in": 0.55,
+        "out": 9.85,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip04_comedia_viento.mp4",
+        "start": 32.9,
+        "in": 0.7,
+        "out": 9.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip05_cara_a_cara.mp4",
+        "start": 41.8,
+        "in": 0.55,
+        "out": 9.45,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 50.7,
+        "in": 0.05,
+        "out": 9.35,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip07_cliffhanger.mp4",
+        "start": 60.0,
+        "in": 0.6,
+        "out": 9.0,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 68.4,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap11",
+        "start": 0.0,
+        "duration": 3.65,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "LA BOTÓ DE SU ESTANCIA...",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "SIN SABER QUE ELLA TENÍA LA CURA",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 0.0,
+        "in": 5.85,
+        "out": 9.15,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip01_fuego_cruzado.mp4",
+        "start": 3.3,
+        "in": 0.45,
+        "out": 9.05,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip02_prueba_saco.mp4",
+        "start": 11.9,
+        "in": 0.05,
+        "out": 11.75,
+        "gain_db": 0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip03_negacion_ramiro.mp4",
+        "start": 23.6,
+        "in": 0.55,
+        "out": 9.85,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip04_comedia_viento.mp4",
+        "start": 32.9,
+        "in": 0.7,
+        "out": 9.6,
+        "gain_db": 0.1
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip05_cara_a_cara.mp4",
+        "start": 41.8,
+        "in": 0.55,
+        "out": 9.45,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip06_expulsion_receta.mp4",
+        "start": 50.7,
+        "in": 0.05,
+        "out": 9.35,
+        "gain_db": 0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_11/cap11_clip07_cliffhanger.mp4",
+        "start": 60.0,
+        "in": 0.6,
+        "out": 9.0,
+        "gain_db": 2.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 15.3,
+        "gain_db": -6.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 3.3,
+        "in": 24.0,
+        "out": 62.5,
+        "gain_db": -7.8
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 41.8,
+        "in": 22.0,
+        "out": 48.6,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_11/cap11_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (3.3s) + Titular Superior (3.65s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 3.3,
+      "name": "FuegoCruzado",
+      "comment": "Mateo frena a Don Aurelio defendiendo el suero",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 11.9,
+      "name": "PruebaSaco",
+      "comment": "Valeria exhibe el saco con el sello del socio de Ramiro",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 23.6,
+      "name": "NegacionRamiro",
+      "comment": "Ramiro niega todo con sangre fría",
+      "color": "#A855F7"
+    },
+    {
+      "seconds": 32.9,
+      "name": "VientoLucas",
+      "comment": "Comedia de Lucas y el saco volador",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 41.8,
+      "name": "CaraACara",
+      "comment": "Valeria encara a Ramiro + Drama Mixkit",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 50.7,
+      "name": "ExpulsionReceta",
+      "comment": "Don Aurelio echa a Valeria y ella deja la receta",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 60.0,
+      "name": "BajaALaFonda",
+      "comment": "Acusación de Ramiro y orden fría de Don Aurelio",
+      "color": "#EAB308"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap11",
+    "version": 2
+  }
+}

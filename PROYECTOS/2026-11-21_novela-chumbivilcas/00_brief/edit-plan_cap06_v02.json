@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 06 v02 — Fórmula Viral v2 (Cold-Open 2.6s + Titular Gancho Superior 2.95s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_06_Carrera_Contra_las_Cinco_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 71.5,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 4.55,
+        "out": 7.15,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip01_recuperacion.mp4",
+        "start": 2.6,
+        "in": 0.25,
+        "out": 8.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip02_provocacion.mp4",
+        "start": 11.1,
+        "in": 0.25,
+        "out": 11.95,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip03_rosaura.mp4",
+        "start": 22.8,
+        "in": 0.5,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip04_carmen.mp4",
+        "start": 32.2,
+        "in": 0.9,
+        "out": 11.5,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip05_reloj.mp4",
+        "start": 42.8,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 103.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip06_orden_materna.mp4",
+        "start": 51.8,
+        "in": 1.1,
+        "out": 11.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 62.5,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 71.5,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap06",
+        "start": 0.0,
+        "duration": 2.95,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "SU ABUELO FIRMA A LAS CINCO...",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "Y SU PRIMO SE LE ADELANTÓ EN CAMIONETA",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 4.55,
+        "out": 7.15,
+        "gain_db": 0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip01_recuperacion.mp4",
+        "start": 2.6,
+        "in": 0.25,
+        "out": 8.75,
+        "gain_db": 0.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip02_provocacion.mp4",
+        "start": 11.1,
+        "in": 0.25,
+        "out": 11.95,
+        "gain_db": -0.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip03_rosaura.mp4",
+        "start": 22.8,
+        "in": 0.5,
+        "out": 9.9,
+        "gain_db": 1.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip04_carmen.mp4",
+        "start": 32.2,
+        "in": 0.9,
+        "out": 11.5,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip05_reloj.mp4",
+        "start": 42.8,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 2.9
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip06_orden_materna.mp4",
+        "start": 51.8,
+        "in": 1.1,
+        "out": 11.8,
+        "gain_db": 1.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_06/cap06_clip07_cliffhanger.mp4",
+        "start": 62.5,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": 0.6
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 12.0,
+        "out": 14.6,
+        "gain_db": -4.2
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 2.6,
+        "in": 8.0,
+        "out": 48.2,
+        "gain_db": -7.0
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 42.8,
+        "in": 16.0,
+        "out": 44.7,
+        "gain_db": -4.2
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_06/cap06_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (2.6s) + Titular Superior (2.95s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 2.6,
+      "name": "Recuperacion",
+      "comment": "Mateo recupera el celular rojo para Lucas",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 11.1,
+      "name": "Provocacion",
+      "comment": "Ramiro provoca a Mateo en la plaza",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 22.8,
+      "name": "Rosaura",
+      "comment": "Doña Rosaura arma revuelo con su canasta",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 32.2,
+      "name": "Carmen",
+      "comment": "Doña Carmen impone respeto entre los primos",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 42.8,
+      "name": "Reloj430",
+      "comment": "Ramiro muestra las 4:30 p.m. + Climax Mixkit",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 51.8,
+      "name": "OrdenMaterna",
+      "comment": "Doña Carmen manda a Mateo y Lucas a correr",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 62.5,
+      "name": "Carrera",
+      "comment": "Camioneta negra vs carrera cuesta arriba (corte seco)",
+      "color": "#EF4444"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap06",
+    "version": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "cap16_v03_mix.wav",
+  "output_file": "cap16_v03_BSO_IA_Presencia_sc.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\01_fuentes\\audio\\cap_16\\cap16_v03_BSO_IA_Presencia_sc.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 74.6,
+  "sample_format": "Int24",
+  "size_bytes": 21484904,
+  "sha256": "BAF064D7399BE7088914D434D9794CA3E56043A3285E8D38BB229ED91344F446",
+  "peak_normalized": false
+}

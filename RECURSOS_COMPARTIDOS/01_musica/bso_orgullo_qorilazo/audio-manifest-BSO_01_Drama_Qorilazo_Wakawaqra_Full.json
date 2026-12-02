@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "engine": "SoundCraft CLI x86_64)",
+  "input_file": "BSO_01_Drama_Qorilazo_Wakawaqra_Full_e.wav",
+  "output_file": "BSO_01_Drama_Qorilazo_Wakawaqra_Full.wav",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\RECURSOS_COMPARTIDOS\\01_musica\\bso_orgullo_qorilazo\\BSO_01_Drama_Qorilazo_Wakawaqra_Full.wav",
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 168.511,
+  "sample_format": "Int24",
+  "size_bytes": 48531272,
+  "sha256": "8C7CAF60DDDDE1580BA6673D9053DAEFC0F1AE7B9ED0DFA1BB0CB2A76FF62359",
+  "peak_normalized": false
+}

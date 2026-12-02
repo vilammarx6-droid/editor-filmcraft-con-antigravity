@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 08 v02 — Fórmula Viral v2 (Cold-Open 3.15s + Titular Gancho Superior 3.5s + 0 SFX artificiales + 0 moraleja)",
+  "sequence": {
+    "name": "CAP_08_El_Toro_que_Nadie_Quiere_v02_Viral",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 3,
+    "audio_tracks": 2
+  },
+  "duration": 70.55,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 3.35,
+        "out": 6.5,
+        "motion": {
+          "scale": 106.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 3.15,
+        "in": 0.3,
+        "out": 8.8,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 11.65,
+        "in": 0.8,
+        "out": 11.6,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 22.45,
+        "in": 1.0,
+        "out": 10.0,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 31.45,
+        "in": 0.55,
+        "out": 11.75,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 42.65,
+        "in": 0.7,
+        "out": 9.9,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 51.85,
+        "in": 0.7,
+        "out": 11.2,
+        "motion": {
+          "scale": 102.0
+        }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 62.35,
+        "in": 0.7,
+        "out": 8.9,
+        "motion": {
+          "scale": 103.0
+        }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 70.55,
+        "motion": {
+          "position": [
+            540.0,
+            960.0
+          ],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "V3": [
+      {
+        "type": "essential_graphics",
+        "name": "Hook_Superior_Cap08",
+        "start": 0.0,
+        "duration": 3.5,
+        "shapes": [
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              175
+            ],
+            "size": [
+              920,
+              120
+            ],
+            "props": {
+              "fill_color": "#100A0AE0"
+            }
+          },
+          {
+            "shape": "rectangle",
+            "position": [
+              540,
+              115
+            ],
+            "size": [
+              920,
+              6
+            ],
+            "props": {
+              "fill_color": "#FACC15"
+            }
+          }
+        ],
+        "texts": [
+          {
+            "text": "SU GANADO AMANECIÓ ENFERMO...",
+            "position": [
+              540,
+              165
+            ],
+            "size": 42,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FACC15",
+              "align": "center"
+            }
+          },
+          {
+            "text": "Y SOLO SU PEOR RIVAL PUEDE SALVARLO",
+            "position": [
+              540,
+              212
+            ],
+            "size": 29,
+            "font": "Montserrat",
+            "fontStyle": "Bold",
+            "props": {
+              "fill_color": "#FFFFFF",
+              "align": "center"
+            }
+          }
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 0.0,
+        "in": 3.35,
+        "out": 6.5,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip01_inspeccion.mp4",
+        "start": 3.15,
+        "in": 0.3,
+        "out": 8.8,
+        "gain_db": 1.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip02_forraje.mp4",
+        "start": 11.65,
+        "in": 0.8,
+        "out": 11.6,
+        "gain_db": 0.2
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip03_comedia_vaca.mp4",
+        "start": 22.45,
+        "in": 1.0,
+        "out": 10.0,
+        "gain_db": -0.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip04_urgencia.mp4",
+        "start": 31.45,
+        "in": 0.55,
+        "out": 11.75,
+        "gain_db": 2.0
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip05_buzon.mp4",
+        "start": 42.65,
+        "in": 0.7,
+        "out": 9.9,
+        "gain_db": 1.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip06_dilema.mp4",
+        "start": 51.85,
+        "in": 0.7,
+        "out": 11.2,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_08/cap08_clip07_cliffhanger.mp4",
+        "start": 62.35,
+        "in": 0.7,
+        "out": 8.9,
+        "gain_db": 2.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 14.0,
+        "out": 17.15,
+        "gain_db": -7.5
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Acustica_Forever_In_My_Heart_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 3.15,
+        "in": 18.0,
+        "out": 46.3,
+        "gain_db": -6.2
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Drama_Silent_Descent_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 31.45,
+        "in": 18.0,
+        "out": 57.1,
+        "gain_db": -7.0
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_08/cap08_subs_v02.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    {
+      "seconds": 0.0,
+      "name": "ColdOpenViralV2",
+      "comment": "Cold-Open (3.15s) + Titular Superior (3.5s)",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 3.15,
+      "name": "Inspeccion",
+      "comment": "Mateo detecta fiebre en los terneros",
+      "color": "#F59E0B"
+    },
+    {
+      "seconds": 11.65,
+      "name": "Forraje",
+      "comment": "Forraje húmedo y malogrado por Ramiro",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 22.45,
+      "name": "ComediaVaca",
+      "comment": "La vaca estornuda encima de Lucas",
+      "color": "#22C55E"
+    },
+    {
+      "seconds": 31.45,
+      "name": "Urgencia",
+      "comment": "Peligra la venta del domingo + Drama Mixkit",
+      "color": "#EF4444"
+    },
+    {
+      "seconds": 42.65,
+      "name": "Buzon",
+      "comment": "El veterinario municipal viajó a Cusco",
+      "color": "#A855F7"
+    },
+    {
+      "seconds": 51.85,
+      "name": "Dilema",
+      "comment": "Solo una agrónoma puede curar el brote",
+      "color": "#38BDF8"
+    },
+    {
+      "seconds": 62.35,
+      "name": "ValeriaMendoza",
+      "comment": "Mateo decide ir a la plaza a buscar a Valeria",
+      "color": "#EAB308"
+    }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap08",
+    "version": 2
+  }
+}

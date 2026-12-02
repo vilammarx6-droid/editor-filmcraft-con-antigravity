@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 9 — Orgullo en la Puerta Rival (Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Emotiva->Suspenso y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_09_Orgullo_en_la_Puerta_Rival",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 67.7,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip01_choque.mp4",
+        "start": 0.0,
+        "in": 0.6,
+        "out": 9.9,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip02_humildad.mp4",
+        "start": 9.3,
+        "in": 0.45,
+        "out": 11.85,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip03_comedia_jacinto.mp4",
+        "start": 20.7,
+        "in": 0.7,
+        "out": 10.0,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip04_alerta.mp4",
+        "start": 30.0,
+        "in": 0.25,
+        "out": 11.45,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip05_sabotaje.mp4",
+        "start": 41.2,
+        "in": 0.4,
+        "out": 9.6,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip06_reglas.mp4",
+        "start": 50.4,
+        "in": 0.9,
+        "out": 9.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip07_cliffhanger.mp4",
+        "start": 59.2,
+        "in": 0.4,
+        "out": 8.9,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 67.7,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip01_choque.mp4",
+        "start": 0.0,
+        "in": 0.6,
+        "out": 9.9,
+        "gain_db": 2.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip02_humildad.mp4",
+        "start": 9.3,
+        "in": 0.45,
+        "out": 11.85,
+        "gain_db": 4.8
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip03_comedia_jacinto.mp4",
+        "start": 20.7,
+        "in": 0.7,
+        "out": 10.0,
+        "gain_db": 2.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip04_alerta.mp4",
+        "start": 30.0,
+        "in": 0.25,
+        "out": 11.45,
+        "gain_db": 1.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip05_sabotaje.mp4",
+        "start": 41.2,
+        "in": 0.4,
+        "out": 9.6,
+        "gain_db": 4.4
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip06_reglas.mp4",
+        "start": 50.4,
+        "in": 0.9,
+        "out": 9.7,
+        "gain_db": 2.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_09/cap09_clip07_cliffhanger.mp4",
+        "start": 59.2,
+        "in": 0.4,
+        "out": 8.9,
+        "gain_db": 5.5
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 24.0,
+        "out": 54.0,
+        "gain_db": -9.7
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Suspenso_Tapis_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 30.0,
+        "in": 20.0,
+        "out": 57.7,
+        "gain_db": -7.8
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_09/cap09_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "ChoquePlaza", "comment": "Mateo alcanza a Valeria bajo los portales", "color": "#38BDF8" },
+    { "seconds": 9.3, "name": "Humildad", "comment": "Mateo pide disculpas sinceras", "color": "#22C55E" },
+    { "seconds": 20.7, "name": "DonJacinto", "comment": "Lucas se esconde atándose el pasador + debut Don Jacinto", "color": "#F59E0B" },
+    { "seconds": 30.0, "name": "Alerta", "comment": "Don Jacinto llama a Valeria + Suspenso Mixkit", "color": "#EF4444" },
+    { "seconds": 41.2, "name": "Sabotaje", "comment": "Mateo revela el forraje en mal estado", "color": "#A855F7" },
+    { "seconds": 50.4, "name": "Reglas", "comment": "Valeria acepta bajo sus condiciones", "color": "#38BDF8" },
+    { "seconds": 59.2, "name": "PactoCincoAM", "comment": "Si nos ven, yo no te conozco (corte seco)", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap09",
+    "version": 1
+  }
+}

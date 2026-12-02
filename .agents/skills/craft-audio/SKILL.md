@@ -57,3 +57,16 @@ Test-Path "PROYECTOS\<slug>\01_fuentes\audio\locucion.wav"
 Test-Path "PROYECTOS\<slug>\01_fuentes\audio\locucion.srt"
 ```
 Si los archivos existen físicamente, el audio está listo para ser colocado en las pistas `A1` (Locución), `A2` (Música) y `A3` (SFX) en FilmCraft.
+
+---
+
+### 5. Diseño de Sonido Pro con Música IA Moderna (`Google Flow Music Lyria 3.5` + `SoundCraft`)
+Cuando el proyecto exija música de fondo moderna que acompañe con presencia **sin opacar las voces (prohibido solo bajar volumen)**:
+1. **Música moderna y rítmica (`105–120 BPM`):** usar pistas instrumentales modernas (`RECURSOS_COMPARTIDOS/01_musica/bso_moderna_qorilazo/` o generadas con `Lyria 3.5` en `flowmusic.app`, modo `Instrumental = ON`), arrancando directamente en el *beat drop* y estandarizadas con `sc_process.py --rate 48000 --bit-depth 24`.
+2. **Esculpido espectral (*Vocal Pocket*) + *Mid/Side* sobre la música (`A2`):**
+   - `highpass=f=40,equalizer=f=85:t=q:w=1.2:g=2.0,equalizer=f=2100:t=q:w=1.2:g=-3.2,treble=g=1.8:f=8500,extrastereo=m=1.28,loudnorm=I=-14.0:TP=-1.5:LRA=7`.
+3. **Pulido de diálogos (`A1`, objetivo `-15.2 LUFS`):**
+   - `highpass=f=85,equalizer=f=280:t=q:w=1.2:g=-1.5,equalizer=f=3000:t=q:w=1.1:g=2.6,acompressor=threshold=-22dB:ratio=2.6:attack=8:release=100:makeup=1.5`.
+4. **Sidechain Ducking real con compuerta de ruido (`agate`):**
+   - Filtrar el detector vocal (`highpass=f=250,lowpass=f=3200,agate=threshold=0.06:range=0.01:attack=5:release=90`) antes de `sidechaincompress=threshold=0.08:ratio=2.3:attack=12:release=180` para que el viento ambiental **nunca** dispare el compresor.
+   - Balance objetivo verificado: `A1 ~ -15.2 LUFS`, `A2` sin ducking `~ -17.8 LUFS`, `A2` con ducking `~ -20.4 LUFS`, master final EBU R128 `-14.0 LUFS` / `<= -1.0 dBTP`.

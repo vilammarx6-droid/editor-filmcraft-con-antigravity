@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.2.0",
+  "project": "2026-11-21_novela-chumbivilcas",
+  "description": "Capítulo 10 — Trampa al Amanecer (Final Semana 1 | Estilo limpio de novela/WhatsApp: 0 SFX artificiales de transición, 0 placas PowerPoint, 0 moraleja, 2 pistas continuas Mixkit Emotiva->Clímax y subtítulos C1 blancos con contorno negro sin caja)",
+  "sequence": {
+    "name": "CAP_10_Trampa_al_Amanecer",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "sample_rate": 48000,
+    "video_tracks": 2,
+    "audio_tracks": 2
+  },
+  "duration": 70.0,
+  "allow_gaps": false,
+  "tracks": {
+    "V1": [
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip01_diagnostico.mp4",
+        "start": 0.0,
+        "in": 1.0,
+        "out": 9.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip02_saco.mp4",
+        "start": 8.7,
+        "in": 1.0,
+        "out": 11.8,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip03_complicidad.mp4",
+        "start": 19.5,
+        "in": 0.55,
+        "out": 9.25,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip04_comedia_vigia.mp4",
+        "start": 28.2,
+        "in": 0.1,
+        "out": 11.7,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip05_cerrojo.mp4",
+        "start": 39.8,
+        "in": 0.45,
+        "out": 9.75,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip06_irrupcion_aurelio.mp4",
+        "start": 49.1,
+        "in": 0.15,
+        "out": 11.65,
+        "motion": { "scale": 102.0 }
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip07_cliffhanger_s1.mp4",
+        "start": 60.6,
+        "in": 0.45,
+        "out": 9.85,
+        "motion": { "scale": 103.0 }
+      }
+    ],
+    "V2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "03_animaciones_y_graficos/vineta_cinematica_vertical_720.png",
+        "license": "MIT",
+        "start": 0.0,
+        "duration": 70.0,
+        "motion": {
+          "position": [540.0, 960.0],
+          "scale": 150.0,
+          "opacity": 22.0
+        }
+      }
+    ],
+    "A1": [
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip01_diagnostico.mp4",
+        "start": 0.0,
+        "in": 1.0,
+        "out": 9.7,
+        "gain_db": 2.5
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip02_saco.mp4",
+        "start": 8.7,
+        "in": 1.0,
+        "out": 11.8,
+        "gain_db": 2.7
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip03_complicidad.mp4",
+        "start": 19.5,
+        "in": 0.55,
+        "out": 9.25,
+        "gain_db": 3.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip04_comedia_vigia.mp4",
+        "start": 28.2,
+        "in": 0.1,
+        "out": 11.7,
+        "gain_db": -0.3
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip05_cerrojo.mp4",
+        "start": 39.8,
+        "in": 0.45,
+        "out": 9.75,
+        "gain_db": 0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip06_irrupcion_aurelio.mp4",
+        "start": 49.1,
+        "in": 0.15,
+        "out": 11.65,
+        "gain_db": -0.6
+      },
+      {
+        "type": "media",
+        "source": "video/cap_10/cap10_clip07_cliffhanger_s1.mp4",
+        "start": 60.6,
+        "in": 0.45,
+        "out": 9.85,
+        "gain_db": 1.4
+      }
+    ],
+    "A2": [
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Emotiva_Piano_Reflections_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 0.0,
+        "in": 30.0,
+        "out": 69.8,
+        "gain_db": -9.7
+      },
+      {
+        "type": "media",
+        "source_root": "shared",
+        "source": "01_musica/novela_mixkit/Climax_Epical_Drums_05_Mixkit.mp3",
+        "license": "Mixkit-Free",
+        "start": 39.8,
+        "in": 18.0,
+        "out": 48.2,
+        "gain_db": -4.2
+      }
+    ]
+  },
+  "captions": {
+    "source": "audio/cap_10/cap10_subs.srt",
+    "name": "C1",
+    "language": "es",
+    "style": {
+      "font": "Montserrat",
+      "fontStyle": "Bold",
+      "size": 40,
+      "color": "#FFFFFFFF",
+      "background": false,
+      "outline": 4.5,
+      "outlineColor": "#000000FF",
+      "align": "center",
+      "anchor": "bottom",
+      "margin": 0.16,
+      "lineSpacing": 1.2
+    }
+  },
+  "markers": [
+    { "seconds": 0.0, "name": "Diagnostico", "comment": "Valeria confirma moho en el forraje al alba", "color": "#38BDF8" },
+    { "seconds": 8.7, "name": "SacoPrueba", "comment": "Hallazgo del saco con el sello del socio de Ramiro", "color": "#F59E0B" },
+    { "seconds": 19.5, "name": "Complicidad", "comment": "Mirada cálida Mateo y Valeria con el suero", "color": "#22C55E" },
+    { "seconds": 28.2, "name": "LucasQueso", "comment": "Comedia de Lucas comiendo queso de vigía", "color": "#22C55E" },
+    { "seconds": 39.8, "name": "Cerrojo", "comment": "Cierran la tranquera + Climax Mixkit", "color": "#EF4444" },
+    { "seconds": 49.1, "name": "Irrupcion", "comment": "Don Aurelio descubre a Valeria en el corral", "color": "#EF4444" },
+    { "seconds": 60.6, "name": "GranFinalS1", "comment": "Ramiro graba y Don Aurelio dice ¿Cómo pudiste?", "color": "#EAB308" }
+  ],
+  "output": {
+    "slug": "novela-chumbivilcas-cap10",
+    "version": 1
+  }
+}

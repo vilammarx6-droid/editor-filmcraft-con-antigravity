@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "DeckCraft CLI 0.18.1",
+  "created_utc": "2026-11-18T00:31:39Z",
+  "input_file": null,
+  "output_file": "card_exceso_30.png",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\card_exceso_30.png",
+  "size_bytes": 46485,
+  "sha256": "BE9EFE9AFC1F51FC4EAEAEE238E521836B2511B9EE353732715DF18537D446D1",
+  "width": 880,
+  "height": 240,
+  "has_alpha": true,
+  "transparent_requested": true
+}

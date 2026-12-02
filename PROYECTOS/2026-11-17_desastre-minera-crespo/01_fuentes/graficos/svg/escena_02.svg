@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="36" y="108" width="1008" height="614" rx="22" />
+    </clipPath>
+    <linearGradient id="skyDawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E0403" />
+      <stop offset="55%" stop-color="#6A0B04" />
+      <stop offset="100%" stop-color="#C96A12" />
+    </linearGradient>
+    <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140303" />
+      <stop offset="65%" stop-color="#420704" />
+      <stop offset="100%" stop-color="#7C0A02" />
+    </linearGradient>
+    <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0305" />
+      <stop offset="100%" stop-color="#28090B" />
+    </linearGradient>
+    <linearGradient id="skyHope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F0708" />
+      <stop offset="55%" stop-color="#6B140C" />
+      <stop offset="100%" stop-color="#D99B16" />
+    </linearGradient>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1080" fill="#120303" />
+
+  <rect x="36" y="30" width="14" height="52" rx="4" fill="#F7E017" />
+  <rect x="60" y="30" width="690" height="52" rx="10" fill="#1E0B0A" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="82" y="65" font-family="Impact, 'Arial Narrow', sans-serif" font-size="27" letter-spacing="1.2" fill="#F7E017">02 / 12</text>
+  <line x1="172" y1="40" x2="172" y2="72" stroke="#7C0A02" stroke-width="2.5" />
+  <text x="190" y="63" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.6" fill="#FFFDF5">FAMILIAS SIN SUSTENTO · EVIDENCIA FISCAL</text>
+
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="#120303" />
+  <g clip-path="url(#stageClip)">
+    
+    <rect x="36" y="108" width="520" height="614" fill="url(#skyDusk)"/>
+    <rect x="556" y="108" width="488" height="614" fill="#FFFDF5"/>
+    
+    <path d="M 20,485 L 140,350 L 245,420 L 385,300 L 520,400 L 675,315 L 810,415 L 945,330 L 1060,485 Z" fill="#4E0B06" />
+    <path d="M 20,495 L 110,410 L 220,465 L 340,380 L 470,455 L 610,370 L 760,450 L 910,390 L 1060,495 Z" fill="#260504" />
+    
+    <rect x="36" y="485" width="520" height="237" fill="#1D0B08"/>
+    
+    <g transform="translate(158,636) scale(1.08,1.08)">
+      <rect x="-18" y="-28" width="11" height="28" rx="4" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+      <rect x="7" y="-28" width="11" height="28" rx="4" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+      <ellipse cx="-13" cy="2" rx="11" ry="5" fill="#120303"/>
+      <ellipse cx="13" cy="2" rx="11" ry="5" fill="#120303"/>
+
+      <path d="M -32,-78 L 32,-78 L 54,-22 L -54,-22 Z" fill="#7C0A02" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -49,-36 L 49,-36" stroke="#F7E017" stroke-width="5"/>
+      <path d="M -45,-45 L 45,-45" stroke="#FFFDF5" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+      
+        <path d="M -28,-118 Q -48,-95 -36,-72" fill="none" stroke="#FFFDF5" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="-35" cy="-70" r="7.5" fill="#E6B89C" stroke="#120303" stroke-width="3"/>
+        <path d="M 28,-118 Q 52,-100 58,-82" fill="none" stroke="#FFFDF5" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="59" cy="-80" r="7.5" fill="#E6B89C" stroke="#120303" stroke-width="3"/>
+        
+
+      <path d="M -34,-128 L 34,-128 L 42,-74 L -42,-74 Z" fill="#FFFDF5" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -34,-128 L 34,-128 L 28,-88 L 0,-74 L -28,-88 Z" fill="#7C0A02" stroke="#120303" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M -26,-116 L -12,-104 L 0,-116 L 12,-104 L 26,-116" fill="none" stroke="#F7E017" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <path d="M -22,-158 Q -30,-130 -24,-104" fill="none" stroke="#120303" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 22,-158 Q 30,-130 24,-104" fill="none" stroke="#120303" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="-24" cy="-102" r="4" fill="#F7E017"/>
+      <circle cx="24" cy="-102" r="4" fill="#F7E017"/>
+
+      <circle cx="0" cy="-165" r="27" fill="#E6B89C" stroke="#120303" stroke-width="4"/>
+      <circle cx="-10" cy="-167" r="4.5" fill="#FFFDF5"/>
+      <circle cx="10" cy="-167" r="4.5" fill="#FFFDF5"/>
+      <circle cx="-10" cy="-167" r="2.6" fill="#120303"/>
+      <circle cx="10" cy="-167" r="2.6" fill="#120303"/>
+      <path d="M -18,-175 L -4,-181 M 4,-181 L 18,-175" fill="none" stroke="#120303" stroke-width="3" stroke-linecap="round"/>
+      <path d="M -9,-143 Q 0,-152 9,-143" fill="none" stroke="#120303" stroke-width="3.5" stroke-linecap="round" />
+
+      <ellipse cx="0" cy="-191" rx="44" ry="8" fill="#120303" stroke="#F7E017" stroke-width="2"/>
+      <path d="M -24,-191 L -19,-219 Q 0,-225 19,-219 L 24,-191 Z" fill="#120303" stroke="#120303" stroke-width="3"/>
+      <rect x="-22" y="-199" width="44" height="7" rx="2" fill="#F7E017"/>
+    </g>
+    
+    
+    <g transform="translate(292,640) scale(1.08,1.08)">
+      
+        <rect x="-20" y="-56" width="14" height="54" rx="5" fill="#2A1D1B" stroke="#120303" stroke-width="3.5"/>
+        <rect x="6" y="-56" width="14" height="54" rx="5" fill="#2A1D1B" stroke="#120303" stroke-width="3.5"/>
+        <ellipse cx="-13" cy="2" rx="12" ry="5.5" fill="#120303"/>
+        <ellipse cx="13" cy="2" rx="12" ry="5.5" fill="#120303"/>
+        
+      
+        <path d="M -32,-120 L -46,-70" fill="none" stroke="#D49B78" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="-47" cy="-66" r="8" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+        <path d="M 32,-120 L 52,-82" fill="none" stroke="#D49B78" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="54" cy="-78" r="8" fill="#D49B78" stroke="#120303" stroke-width="3"/>
+        
+
+      <path d="M -32,-136 L 32,-136 L 52,-58 L 0,-42 L -52,-58 Z" fill="#1E0B0A" stroke="#120303" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M -42,-78 L 0,-64 L 42,-78" fill="none" stroke="#7C0A02" stroke-width="9"/>
+      <path d="M -45,-66 L 0,-52 L 45,-66" fill="none" stroke="#F7E017" stroke-width="5"/>
+
+      <circle cx="0" cy="-167" r="27" fill="#D49B78" stroke="#120303" stroke-width="4"/>
+      <circle cx="-10" cy="-169" r="4.5" fill="#FFFDF5"/>
+      <circle cx="10" cy="-169" r="4.5" fill="#FFFDF5"/>
+      <circle cx="-10" cy="-169" r="2.6" fill="#120303"/>
+      <circle cx="10" cy="-169" r="2.6" fill="#120303"/>
+      <path d="M -18,-178 Q -10,-184 -3,-178 M 3,-178 Q 10,-184 18,-178" fill="none" stroke="#120303" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-151" rx="7" ry="9" fill="#120303"/>
+      
+
+      <path d="M -27,-184 Q -26,-216 0,-222 Q 26,-216 27,-184 Z" fill="#7C0A02" stroke="#120303" stroke-width="3.5"/>
+      <path d="M -27,-184 L -30,-155 L -21,-158 L -20,-182 Z" fill="#7C0A02" stroke="#120303" stroke-width="2.5"/>
+      <path d="M 27,-184 L 30,-155 L 21,-158 L 20,-182 Z" fill="#7C0A02" stroke="#120303" stroke-width="2.5"/>
+      <rect x="-26" y="-190" width="52" height="7" fill="#F7E017"/>
+      <circle cx="0" cy="-224" r="6.5" fill="#F7E017" stroke="#120303" stroke-width="2.5"/>
+    </g>
+    
+    
+    <g transform="translate(438,662) scale(-0.92,0.92)">
+      <rect x="-26" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <rect x="-8" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <rect x="14" y="-34" width="10" height="34" rx="4" fill="#120303"/>
+      <ellipse cx="0" cy="-46" rx="34" ry="22" fill="#FFFDF5" stroke="#120303" stroke-width="3.5"/>
+      <path d="M 18,-52 Q 26,-86 24,-104" fill="none" stroke="#FFFDF5" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 18,-52 Q 26,-86 24,-104" fill="none" stroke="#120303" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="28" cy="-108" rx="16" ry="13" fill="#FFFDF5" stroke="#120303" stroke-width="3.5"/>
+      <polygon points="18,-118 14,-138 25,-122" fill="#FFFDF5" stroke="#120303" stroke-width="3"/>
+      <polygon points="28,-119 32,-139 37,-120" fill="#FFFDF5" stroke="#120303" stroke-width="3"/>
+      <circle cx="33" cy="-110" r="3" fill="#120303"/>
+      <ellipse cx="40" cy="-104" rx="6" ry="4.5" fill="#D49B78"/>
+      <circle cx="19" cy="-120" r="4" fill="#7C0A02"/>
+    </g>
+    
+    <rect x="62" y="134" width="350" height="46" rx="10" fill="#120303" stroke="#F7E017" stroke-width="2.5"/>
+    <text x="237" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="900" fill="#F7E017">FAMILIAS SIN SUSTENTO</text>
+
+    <rect x="596" y="150" width="404" height="528" rx="14" fill="#FFFFFF" stroke="#120303" stroke-width="5"/>
+    <rect x="596" y="150" width="404" height="68" rx="12" fill="#7C0A02"/>
+    <text x="798" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#F7E017">EXPEDIENTE FISCAL 100%</text>
+    <rect x="628" y="242" width="340" height="194" rx="10" fill="#F8FAFC" stroke="#120303" stroke-width="3"/>
+    <path d="M 650,390 Q 740,335 820,350 T 946,282" fill="none" stroke="#7C0A02" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="892" cy="304" r="18" fill="#F7E017" stroke="#7C0A02" stroke-width="4"/>
+    <text x="892" y="311" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#7C0A02">!</text>
+    <text x="798" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#120303">CUENCA YURAC CANCHA · FALLA ESTATAL</text>
+    <rect x="632" y="468" width="235" height="12" rx="4" fill="#120303"/>
+    <rect x="632" y="498" width="320" height="10" rx="4" fill="#64748B"/>
+    <rect x="632" y="524" width="285" height="10" rx="4" fill="#64748B"/>
+    <rect x="632" y="550" width="305" height="10" rx="4" fill="#64748B"/>
+    <g transform="translate(862,612) rotate(-12)">
+      <rect x="-102" y="-26" width="204" height="52" rx="8" fill="none" stroke="#7C0A02" stroke-width="5"/>
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" fill="#7C0A02">EVIDENCIA REAL</text>
+    </g>
+    
+  </g>
+  <rect x="36" y="108" width="1008" height="614" rx="22" fill="none" stroke="#7C0A02" stroke-width="4" />
+
+  <line x1="36" y1="734" x2="1044" y2="734" stroke="#7C0A02" stroke-width="3" />
+  <rect x="36" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+  <rect x="954" y="731" width="90" height="6" rx="3" fill="#F7E017" />
+</svg>

@@ -1,11 +1,12 @@
 # 🎬 EditorVideo: Sistema de Producción de Video Automatizado con Suite Craft + Google Antigravity
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Engine: FilmCraft 0.9.0](https://img.shields.io/badge/NLE-FilmCraft%200.9.0-6C5CE7.svg)](https://filmcraft.app)
-[![Motion: EffectCraft 0.11.1](https://img.shields.io/badge/Motion-EffectCraft%200.11.1-FFA502.svg)](https://filmcraft.app)
+[![Engine: FilmCraft 0.20.1](https://img.shields.io/badge/NLE-FilmCraft%200.20.1-6C5CE7.svg)](https://github.com/storytold/filmcraft)
+[![Motion: EffectCraft 0.24.1](https://img.shields.io/badge/Motion-EffectCraft%200.24.1-FFA502.svg)](https://github.com/storytold/effectcraft)
 [![Web Motion: Remotion 4.0](https://img.shields.io/badge/Web%20Motion-Remotion%204.0-00E5FF.svg)](https://remotion.dev)
-[![Photo: PhotoCraft 0.16.0](https://img.shields.io/badge/Photo-PhotoCraft%200.16.0-0984E3.svg)](https://github.com/storytold/photocraft)
-[![DAW: SoundCraft 0.13.1](https://img.shields.io/badge/DAW-SoundCraft%200.13.1-00CEC9.svg)](https://github.com/storytold/soundcraft)
+[![Photo: PhotoCraft 0.23.1](https://img.shields.io/badge/Photo-PhotoCraft%200.23.1-0984E3.svg)](https://github.com/storytold/photocraft)
+[![DAW: SoundCraft 0.20.1](https://img.shields.io/badge/DAW-SoundCraft%200.20.1-00CEC9.svg)](https://github.com/storytold/soundcraft)
+[![Suite: ArtCraft 11 Apps](https://img.shields.io/badge/Suite-11%20Craft%20Apps-E8573F.svg)](https://github.com/storytold)
 [![Architecture: Hybrid Verified Engine](https://img.shields.io/badge/Architecture-Hybrid%20Engine%20(CLI%20%2B%20Agents)-00B894.svg)](#arquitectura-híbrida-verificable-3-capas)
 [![Quality Gate: EBU R128 Strict](https://img.shields.io/badge/Quality%20Gate-EBU%20R128%20Strict-2ED573.svg)](#quality-gate-estricto-ebu-r128)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%20x64-blue.svg)](#requisitos-y-configuración)
@@ -21,10 +22,10 @@ Todo se ejecuta **localmente en una sola PC**, sin costos recurrentes por API, c
 ## 🚀 Características Principales
 
 - ⚡ **Arquitectura Híbrida Verificable:** Orquestación cognitiva con contratos formales (`diseno.json`, `render-manifest.json`, `thumbnail-manifest.json`, `run.json`) y ejecución determinista por CLI.
-- 🎨 **Integración Nativa con EffectCraft CLI 0.11.1:** Renderizado de plantillas de movimiento (`.ectemplate`) en **Apple ProRes 4444 RGBA** con canal alfa verificado (`yuva444p12le`) y fotogramas transparentes PNG.
+- 🎨 **Integración Nativa con EffectCraft CLI y Suite ArtCraft Extendida:** Renderizado de plantillas (`.ectemplate`) en **Apple ProRes 4444 RGBA** con canal alfa verificado, además de soporte MCP/CLI para **VectorCraft**, **AniCraft**, **DesignCraft**, **DeckCraft**, **FigCraft**, **LightCraft** y **PdfCraft**.
 - ⚛️ **Gráficos Dinámicos y Subtítulos Cinéticos con Remotion 4.x:** Generación de subtítulos animados palabra por palabra a partir de archivos `.srt` y tarjetas infográficas en **Apple ProRes 4444 RGBA** con canal alfa real, previsualización interactiva con Remotion Studio y manifiestos SHA-256.
-- 🖼️ **Diseño de Miniaturas con PhotoCraft CLI 0.16.0:** Generación automatizada de portadas y miniaturas de alto CTR para YouTube/Shorts/TikTok con tipografías de cine y manifiesto SHA-256.
-- 🎚️ **Masterización de Audio con SoundCraft CLI 0.13.1:** Análisis espectral, remuestreo determinista a 48000 Hz estéreo y normalización profesional de stems.
+- 🖼️ **Diseño de Miniaturas con PhotoCraft CLI:** Generación automatizada de portadas y miniaturas de alto CTR para YouTube/Shorts/TikTok con tipografías de cine y manifiesto SHA-256.
+- 🎚️ **Masterización de Audio con SoundCraft CLI:** Análisis espectral, remuestreo determinista a 48000 Hz estéreo y normalización profesional de stems.
 - 🎛️ **Montaje Determinista desde `edit-plan.json`:** `montar-proyecto.py` valida el contrato, importa las fuentes, coloca clips con `sourceIn`/duración en pistas `V1..V3` y `A1..A3`, verifica la timeline contra el plan y exporta el master desde FilmCraft. Los comandos de lote/MCP quedan para ajustes interactivos, no para el pipeline.
 - 🛡️ **Quality Gate Estricto EBU R128 + Integridad de Video:** Exige sonoridad `[-16.0, -13.0] LUFS`, pico verdadero $\le -1.0$ dBTP, audio estéreo 48 kHz y duración alineada con el plan; cualquier desviación aborta con `exit 1`.
 - 🔐 **Auditoría Criptográfica Inmutable (`run.json`):** Cada ejecución registra SHA-256, tamaños y fechas de todos los artefactos reales (brief, `edit-plan.json`, cada clip de video, música, locución/SRT, manifiestos EffectCraft/SoundCraft/PhotoCraft, `edit-manifest.json`, timeline `.fcproj`, collage QA y master), con rutas relativas al proyecto y sin Auto-Save.
@@ -53,7 +54,7 @@ flowchart TD
 
     subgraph Capa3["Capa 3: Motores de Ejecución Determinista y Quality Gate"]
         TTS["Edge-TTS + FFmpeg<br/>WAV 48kHz Estéreo + SRT"]
-        EC["EffectCraft CLI 0.11.1 (ec_render.py)<br/>ProRes 4444 RGBA + render-manifest.json"]
+        EC["EffectCraft CLI (ec_render.py)<br/>ProRes 4444 RGBA + render-manifest.json"]
         FC["FilmCraft CLI / MCP<br/>Línea de tiempo nativa .fcproj (V1..V3, A1..A3)"]
         QC["Quality Gate (auditar-calidad.py)<br/>EBU R128 [-16, -13] LUFS, TP <= -1.0 dBTP"]
         RUN["Libro Mayor run.json<br/>Hashes SHA-256 de los 8 artefactos"]
@@ -81,7 +82,7 @@ flowchart TD
 
 ---
 
-## 🧪 Suite de Pruebas de Integridad (9 Pruebas Automatizadas)
+## 🧪 Suite de Pruebas de Integridad (11 Pruebas Automatizadas)
 
 Para comprobar de forma inmediata e indiscutible que el sistema no depende de rutas locales y que los Quality Gates funcionan de verdad, el repositorio incluye un banco de pruebas automatizado:
 
@@ -134,7 +135,7 @@ editor-filmcraft-con-antigravity/
 │   ├── ejecutar-pipeline.ps1          # Pipeline: edit-plan -> FilmCraft -> Quality Gate -> run.json
 │   ├── montar-proyecto.py             # Montador genérico: valida plan, monta, exporta y normaliza
 │   ├── auditar-calidad.py             # Quality Gate EBU R128 + estéreo + duración
-│   ├── test-pipeline-suite.ps1        # Suite hermética de 9 pruebas
+│   ├── test-pipeline-suite.ps1        # Suite hermética de 11 pruebas
 │   ├── esquema-edit-plan.schema.json  # Esquema de referencia del contrato de montaje
 │   ├── crear-collage-qa.py            # Ensambla cuadrícula 2x2 en 0.02s para el Auditor
 │   └── resumir-timeline.ps1           # Resume FilmCraft; -Fcproj y -ForzarDisco para auditoría
@@ -162,8 +163,8 @@ Todos los scripts se encuentran en la carpeta [`HERRAMIENTAS/`](HERRAMIENTAS/):
 
 | Script | Lenguaje | Descripción | Ejemplo de Uso |
 | :--- | :--- | :--- | :--- |
-| `setup-entorno.ps1` | PowerShell | Resuelve rutas dinámicas, autodescubre FilmCraft y EffectCraft 0.11.1, genera `mcp_config.json`. | `.\HERRAMIENTAS\setup-entorno.ps1` |
-| `test-pipeline-suite.ps1` | PowerShell | Suite hermética de 9 pruebas: happy path, negativas, contrato PhotoCraft y montador real desde `edit-plan.json`. | `.\HERRAMIENTAS\test-pipeline-suite.ps1` |
+| `setup-entorno.ps1` | PowerShell | Resuelve rutas dinámicas de las 11 apps ArtCraft, genera `.agents/mcp_config.json` y sincroniza el plugin/agentes globales con `-SincronizarGlobal`. | `.\HERRAMIENTAS\setup-entorno.ps1 -SincronizarGlobal` |
+| `test-pipeline-suite.ps1` | PowerShell | Suite hermética de 11 pruebas: happy path, negativas, PhotoCraft, montador real, Remotion y Multi-Craft v1.2. | `.\HERRAMIENTAS\test-pipeline-suite.ps1` |
 | `ejecutar-pipeline.ps1` | PowerShell | Orquestador determinista: exige `edit-plan.json`, monta/exporta con FilmCraft, audita y firma `run.json`. `-PermitirTimelineExistente` es solo auditoría. | `.\HERRAMIENTAS\ejecutar-pipeline.ps1 -Proyecto "PROYECTOS\2026-10-26_accesibilidad-rural"` |
 | `montar-proyecto.py` | Python (FilmCraft CLI) | Montador genérico: valida el plan y fuentes, crea `.fcproj`, coloca clips, verifica timeline, exporta y normaliza audio. | `python .\HERRAMIENTAS\montar-proyecto.py --project "PROYECTOS\mi-proyecto"` |
 | `effectcraft/ec_render.py` | Python (CLI) | Motor EffectCraft: valida `diseno.json`, renderiza ProRes 4444 RGBA / PNG y emite `render-manifest.json`. | `python .\HERRAMIENTAS\effectcraft\ec_render.py "diseno.json"` |
@@ -220,8 +221,9 @@ La carpeta [`RECURSOS_COMPARTIDOS/`](RECURSOS_COMPARTIDOS/) contiene activos lib
 - **Sistema Operativo:** Windows 10/11 x64.
 - **Python:** 3.10+ con librerías: `pip install edge-tts auto-editor Pillow numpy yt-dlp faster-whisper`
 - **FFmpeg:** Instalado en el `PATH` del sistema.
-- **FilmCraft:** Versión 0.9.0 o superior (binario `filmcraft-cli.exe`).
-- **EffectCraft:** Versión 0.11.1 o superior (binario `effectcraft-cli.exe` para Motion Graphics y ProRes RGBA).
+- **FilmCraft:** Versión 0.9.0 o superior (probado en `0.20.1`, binario `filmcraft-cli.exe`).
+- **EffectCraft:** Versión 0.11.1 o superior (probado en `0.24.1`, binario `effectcraft-cli.exe` para Motion Graphics y ProRes RGBA).
+- **Suite Extendida ArtCraft:** `VectorCraft`, `AniCraft`, `DesignCraft`, `DeckCraft`, `FigCraft`, `LightCraft`, `PdfCraft`, `PhotoCraft`, `SoundCraft` y `ArtCraft Launcher`.
 - **Google Antigravity:** IDE o Antigravity 2.0 Desktop.
 
 ### 2. Clonar el Repositorio y Configurar Entorno

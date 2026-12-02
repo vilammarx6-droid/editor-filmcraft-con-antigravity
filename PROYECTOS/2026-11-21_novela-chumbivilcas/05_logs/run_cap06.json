@@ -1,0 +1,37 @@
+{
+  "chapter": "CAP_06",
+  "title": "Carrera Contra las Cinco",
+  "version": "v01",
+  "timestamp": "2026-11-22T18:39:18.224546",
+  "style": "Clean short-drama (WhatsApp reference): 0 transition SFX, 0 moraleja freeze, 2 continuous Mixkit tracks (Drama -> Climax), burned C1 white outlined captions",
+  "google_flow_clips": 7,
+  "google_flow_points_used": 81,
+  "google_flow_points_remaining": 346,
+  "artifacts_sha256": {
+    "master_mp4": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\novela-chumbivilcas-cap06_v01_master.mp4",
+      "sha256": "CF980831E56DBE8DA399E687967624F89EBD442A75B61A2DA12810722071C046",
+      "bytes": 153408987
+    },
+    "filmcraft_fcproj": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\02_filmcraft\\novela-chumbivilcas-cap06_v01.fcproj",
+      "sha256": "B2B77A13FF7F1E0035CB89C382963A248C1CCE22F4DD50EA5F70E4AEC734AAF8",
+      "bytes": 30890
+    },
+    "thumbnail_jpg": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\03_exports\\thumbnail_cap06.jpg",
+      "sha256": "967CD8B14EE6E0F9FB847B80DCE8C29FAADDD646833A3F17D04FA4D03E8F313D",
+      "bytes": 334384
+    },
+    "qa_collage_png": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\04_previews\\collage_qc_cap06.png",
+      "sha256": "2F5BBD2F95EB7C9721FF5D713F361885C7389629E654F706F9D2B21A8D67BD2F",
+      "bytes": 725299
+    },
+    "edit_plan_json": {
+      "path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-21_novela-chumbivilcas\\00_brief\\edit-plan_cap06.json",
+      "sha256": "6FF0DB9A84276F1D3AFFB7F64DE7BFD57E1E01697066347630F3EFD1BE1A805D",
+      "bytes": 5683
+    }
+  }
+}

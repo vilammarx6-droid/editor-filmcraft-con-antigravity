@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "engine": "AniCraft CLI 0.2.1",
+  "created_utc": "2026-11-18T00:30:56Z",
+  "format": "gif",
+  "source_project": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\anim_alerta\\animacion.anicraft",
+  "output_file": "alerta_latido.gif",
+  "output_path": "C:\\Users\\marx_\\OneDrive\\Documentos\\Proyecto predeterminado\\EditorVideo\\PROYECTOS\\2026-11-17_desastre-minera-crespo\\01_fuentes\\graficos\\alerta_latido.gif",
+  "size_bytes": 245869,
+  "sha256": "7E73A39F1731B3616BCE2D843C1DACF6DB96C49860D10976CE262CEA36802902",
+  "width": 360,
+  "height": 360,
+  "has_alpha": false,
+  "frames_count": 30,
+  "frames": []
+}
