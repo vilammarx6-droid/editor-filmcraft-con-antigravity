@@ -66,6 +66,16 @@ PROYECTOS/2026-11-18_glaciares-chumbivilcas/01_fuentes/
 RECURSOS_COMPARTIDOS/01_musica/bso_*/**/*.wav
 RECURSOS_COMPARTIDOS/01_musica/bso_*/*.wav
 RECURSOS_COMPARTIDOS/01_musica/bso_*/raw/
+# Estudio de 3 Carpetas (ignorar binarios de video/audio/renders; conservar README, .gitkeep y guias de estilo)
+ESTUDIO_3_CARPETAS/01_VIDEOS_ENTRADA/*
+!ESTUDIO_3_CARPETAS/01_VIDEOS_ENTRADA/.gitkeep
+ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA/*
+!ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA/.gitkeep
+ESTUDIO_3_CARPETAS/03_VIDEOS_GENERADOS/*
+!ESTUDIO_3_CARPETAS/03_VIDEOS_GENERADOS/.gitkeep
+PROYECTOS/**/01_fuentes/referencias/*
+!PROYECTOS/**/01_fuentes/referencias/.gitkeep
+
 INGESTA/
 
 # FilmCraft temporales / autosave / locks

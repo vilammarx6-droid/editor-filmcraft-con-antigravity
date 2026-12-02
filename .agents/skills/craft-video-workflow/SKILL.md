@@ -124,3 +124,20 @@ Para micro-novelas, Reels, TikTok y Shorts dirigidos a tráfico frío:
 - **Subtítulos `C1`:** `Montserrat Bold 40`, `#FFFFFFFF`, sin caja, `outline: 4.5` negro, `margin: 0.16`, sincronizados a RMS vocal.
 - **Versión Película / Maratón:** al unir varios capítulos, incluir 1 solo Cold-Open al segundo `0.0` de cada parte y omitir los Cold-Opens internos para flujo cinematográfico continuo.
 - **Publicación:** entregar copy con pregunta polémica real + primer comentario fijado + texto para grupos locales (evitar `"Comenta CAP X"`).
+
+---
+
+## Fase 7 — Estudio de 3 Carpetas y Aprendizaje por Videos de Referencia (`ESTUDIO_3_CARPETAS/`)
+Cuando el usuario trabaje con el modo simple de 3 carpetas o entregue videos de ejemplo para imitar su estilo:
+1. **Estructura de las 3 carpetas:**
+   - `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Clips crudos o generados por IA a editar (opcional).
+   - `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — Videos de referencia cuyo estilo de edición, ritmo, colores, subtítulos o estética se desea aprender.
+   - `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta final donde se entrega copia lista del `.mp4`, `.fcproj` editable y portada `.jpg`.
+2. **Ingesta y análisis automático antes de editar:**
+   ```powershell
+   .\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato vertical_1080 -UsarBandeja
+   # O directamente sobre una carpeta/video de referencia:
+   python .\HERRAMIENTAS\analizar-referencia.py --input "ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" --out-dir "PROYECTOS\AAAA-MM-DD_<slug>\00_brief\referencia" --transcribir
+   ```
+3. **Inspección obligatoria:** leer `guia_estilo_referencia.md` y abrir `collage_referencia_*.png` con `read_file` para replicar el **ritmo de cortes (ASL)**, **paleta HEX**, **encuadre**, **estilo/posición de subtítulos** y **gancho inicial** en FilmCraft/ArtCraft (sin copiar contenido ajeno).
+4. **Entrega:** tras aprobar el Quality Gate, copiar el `.mp4` master, el `.fcproj` y la portada a `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\`.

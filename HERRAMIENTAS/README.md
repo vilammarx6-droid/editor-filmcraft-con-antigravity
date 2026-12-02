@@ -5,7 +5,8 @@ Todas las utilidades de producción están organizadas en 4 categorías:
 ## 1. Core del Pipeline (Raíz de `HERRAMIENTAS/`)
 Scripts principales invocados por agentes, skills y pruebas automatizadas:
 - `setup-entorno.ps1` — Detecta las 11 apps ArtCraft + IA local (`VoiceStudio / OmniVoice`), genera `config.local.json`, `mcp_config.json` y sincroniza el plugin/agentes globales (`-SincronizarGlobal`).
-- `nuevo-proyecto.ps1` — Crea la estructura estándar en `PROYECTOS\AAAA-MM-DD_<slug>\`.
+- `nuevo-proyecto.ps1` — Crea la estructura estándar en `PROYECTOS\AAAA-MM-DD_<slug>\` (con `-UsarBandeja` ingesta `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` + `02_VIDEOS_REFERENCIA\` y analiza el estilo automáticamente).
+- `analizar-referencia.py` — Estudia videos de referencia (`ffprobe` + detección real de cortes `scdet` + `ebur128` + paleta HEX + hoja de contacto 3x3 + transcripción opcional `--transcribir`) y genera `perfil_referencia.json` y `guia_estilo_referencia.md` para los agentes.
 - `generar-voz.ps1` — Locución neural + `.srt` con **`-Motor OmniVoice`** (IA local en GPU, ej. `-PerfilVoz "marx 1"`) o **`-Motor EdgeTTS`** (rápido en CPU).
 - `importar-recurso.ps1` — Importa recursos con licencia desde `RECURSOS_COMPARTIDOS\`.
 - `recortar-silencios.ps1` — Recorte automático de silencios (`auto-editor`).

@@ -4,6 +4,20 @@ Esta guía te muestra cómo encargar un video al equipo de agentes con un solo m
 
 ---
 
+## Opción 0: Modo Rápido de 3 Carpetas con Aprendizaje por Referencia (`ESTUDIO_3_CARPETAS/`)
+
+Si quieres trabajar arrastrando archivos sin entrar en carpetas técnicas, usa `ESTUDIO_3_CARPETAS\`:
+1. **`01_VIDEOS_ENTRADA\`** — Deja aquí tus clips crudos o videos generados (opcional si quieres crear desde cero).
+2. **`02_VIDEOS_REFERENCIA\`** — Deja aquí 1 o más videos de ejemplo de **cómo quieres que se edite y se vea el video final** (ritmo, colores, subtítulos, gancho, estilo).
+3. **`03_VIDEOS_GENERADOS\`** — Aquí recibirás el video final terminado (`.mp4` + `.fcproj` editable + portada).
+
+Luego escribe en el chat:
+```text
+Director, usa ESTUDIO_3_CARPETAS: analiza el estilo de 02_VIDEOS_REFERENCIA, edita los clips de 01_VIDEOS_ENTRADA (o genera un video sobre [tu tema]) imitando ese ritmo y estética en FilmCraft, y entrega el resultado en 03_VIDEOS_GENERADOS.
+```
+
+---
+
 ## Opción 1: Pedido Rápido con 1 Solo Prompt (Recomendado)
 
 Pega un mensaje similar a este en el chat de Antigravity:

@@ -3,7 +3,9 @@
   [string]$Nombre,
 
   [ValidateSet("vertical_1080","horizontal_1080","cuadrado_1080","cine_1080_24","vertical_720","horizontal_720","vertical_480","horizontal_480","vertical_420","horizontal_420")]
-  [string]$Formato = "vertical_720"
+  [string]$Formato = "vertical_720",
+
+  [switch]$UsarBandeja
 )
 
 $ErrorActionPreference = "Stop"
@@ -62,10 +64,12 @@ if (Test-Path $Proyecto) { throw "Ya existe: $Proyecto" }
 
 $Subcarpetas = @(
   "00_brief",
+  "00_brief\referencia",
   "01_fuentes\video",
   "01_fuentes\audio",
   "01_fuentes\musica",
   "01_fuentes\graficos",
+  "01_fuentes\referencias",
   "02_filmcraft",
   "03_exports",
   "04_previews",
@@ -74,6 +78,38 @@ $Subcarpetas = @(
 
 foreach ($sub in $Subcarpetas) {
   New-Item -ItemType Directory -Path (Join-Path $Proyecto $sub) -Force | Out-Null
+}
+
+# Ingesta opcional desde ESTUDIO_3_CARPETAS (01_VIDEOS_ENTRADA + 02_VIDEOS_REFERENCIA)
+if ($UsarBandeja) {
+  $bandejaEntrada = Join-Path $Root "ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA"
+  $bandejaRef     = Join-Path $Root "ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA"
+
+  if (Test-Path -LiteralPath $bandejaEntrada) {
+    $entradaFiles = Get-ChildItem -LiteralPath $bandejaEntrada -File | Where-Object { $_.Name -ne ".gitkeep" -and $_.Extension -ne ".md" }
+    foreach ($ef in $entradaFiles) {
+      $destSub = if ($ef.Extension.ToLower() -in @(".wav",".mp3",".m4a",".aac",".ogg",".flac")) { "01_fuentes\audio" } else { "01_fuentes\video" }
+      Copy-Item -LiteralPath $ef.FullName -Destination (Join-Path $Proyecto $destSub) -Force
+    }
+    if ($entradaFiles.Count -gt 0) {
+      Write-Host "-> Ingestados $($entradaFiles.Count) archivo(s) desde ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA" -ForegroundColor Cyan
+    }
+  }
+
+  if (Test-Path -LiteralPath $bandejaRef) {
+    $refFiles = Get-ChildItem -LiteralPath $bandejaRef -File | Where-Object { $_.Extension.ToLower() -in @(".mp4",".mov",".mkv",".webm",".avi",".m4v") }
+    foreach ($rf in $refFiles) {
+      Copy-Item -LiteralPath $rf.FullName -Destination (Join-Path $Proyecto "01_fuentes\referencias") -Force
+    }
+    if ($refFiles.Count -gt 0) {
+      Write-Host "-> Ingestados $($refFiles.Count) video(s) de referencia desde ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" -ForegroundColor Cyan
+      $analizador = Join-Path $PSScriptRoot "analizar-referencia.py"
+      if (Test-Path -LiteralPath $analizador) {
+        Write-Host "-> Analizando estilo de referencia automaticamente..." -ForegroundColor Yellow
+        & python $analizador --input (Join-Path $Proyecto "01_fuentes\referencias") --out-dir (Join-Path $Proyecto "00_brief\referencia")
+      }
+    }
+  }
 }
 
 $f = $Formatos[$Formato]

@@ -25,7 +25,10 @@ Orquestar la producción integral de videos eliminando la latencia y el desperdi
 
 ## Flujo de Producción Optimizado (Suite ArtCraft Completa)
 
-0. **Regla Cross-Workspace:** Si el usuario pide un video desde otra carpeta (por ejemplo `Downloads`), crea el proyecto en `PROYECTOS\AAAA-MM-DD_slug\` e ingesta los medios fuente en `01_fuentes\` (copiando o extrayendo audio si pidió no usar la visual original). Entrega también copia del `.mp4` y `.fcproj` donde el usuario indicó si corresponde.
+0. **Regla Cross-Workspace y Estudio de 3 Carpetas (`ESTUDIO_3_CARPETAS/`):**
+   - Si el usuario trabaja desde otra carpeta (ej. `Downloads`) o deja archivos en `ESTUDIO_3_CARPETAS\` (`01_VIDEOS_ENTRADA\`, `02_VIDEOS_REFERENCIA\`), crea el proyecto con `.\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato <fmt> -UsarBandeja` para ingestar todo automáticamente en `PROYECTOS\AAAA-MM-DD_<slug>\`.
+   - **Si existen videos de referencia** (`02_VIDEOS_REFERENCIA\` o `01_fuentes\referencias\`), ejecuta **obligatoriamente** `python HERRAMIENTAS\analizar-referencia.py`, lee `guia_estilo_referencia.md` e inspecciona visualmente `collage_referencia_*.png` antes de lanzar al Guionista/Diseñador/Montajista para replicar ese ritmo de cortes, estética, paleta y estilo de subtítulos.
+   - Al cerrar y aprobar Quality Gate, entrega copia final lista (`.mp4`, `.fcproj` y portada `.jpg`) en `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` (y en `Downloads` si el usuario trabajó desde ahí).
 1. **Fase 1 (Narrativa):** Invocar a `roles/02_guionista` (apoyado en `HERRAMIENTAS\pdfcraft\pf_extract.py` o `pdfcraft` MCP si hay PDFs fuente) para redactar `00_brief/brief.md` con gancho, paleta/estilo y beats visuales.
 2. **Fase 2 (Paralela — Solo motores Craft reales + IA local con manifiesto SHA-256):**
    - **Audio:** Ejecutar `craft-audio` (`generar-voz.ps1 -Motor OmniVoice` o `EdgeTTS`, `ov_voice.py`, `sc_process.py`, `importar-recurso.ps1`), o aislar audio fuente en `SoundCraft` a 48 kHz estéreo + SRT offline.
