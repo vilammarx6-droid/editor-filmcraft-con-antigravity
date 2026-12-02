@@ -87,8 +87,13 @@ Cuando el proyecto requiera **voz propia clonada**, voces diseñadas con control
    # O diseñando una voz nueva por instrucción:
    powershell -ExecutionPolicy Bypass -File HERRAMIENTAS\generar-voz.ps1 -Proyecto "PROYECTOS\mi-proyecto" -Motor OmniVoice -Instruct "male, warm Peruvian Spanish, dramatic narrator"
    ```
-3. **Transcripción y subtítulos `.srt` offline (`Faster-Whisper` `large-v3-turbo` / `large-v3` / `small`):**
+3. **Transcripción y subtítulos `.srt` offline (`Faster-Whisper` `large-v3-turbo` / `large-v3` / `small`) y Transcriptor GUI/Web:**
    ```powershell
+   # Modo CLI automatizado (genera .srt y .txt sin interfaz):
    python HERRAMIENTAS\ia_local\ov_voice.py transcribe --input "01_fuentes\audio\audio_fuente.wav" --srt "01_fuentes\audio\subtitulos.srt" --language es
+
+   # App de escritorio o Web local (Gradio :7860) para lotes de videos/audios (.m4a + .txt + .srt):
+   python HERRAMIENTAS\ia_local\transcriptor_app\app.py
+   python HERRAMIENTAS\ia_local\transcriptor_app\web_app.py
    ```
 4. **Doblaje y traducción local:** `omnivoice-dub.exe`, `whisperx.exe` y el modelo `facebook/nllb-200-distilled-600M` (Español ↔ Quechua y 200 idiomas) están disponibles en el runtime local de VoiceStudio (`%APPDATA%\VoiceStudio\runtime\project` y `%LOCALAPPDATA%\OmniVoice\hf_cache`).
