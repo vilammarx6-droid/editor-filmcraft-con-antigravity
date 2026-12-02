@@ -2,23 +2,25 @@
 """
 Analizador Determinista de Videos de Referencia para EditorVideo (Suite ArtCraft).
 
-Estudia 1 video o una carpeta completa de videos de referencia (ej. ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA
-o PROYECTOS/<slug>/01_fuentes/referencias) y extrae un perfil tecnico y estilistico real para que
-el Guionista, Disenador Visual, Sonidista y Montajista repliquen el estilo de edicion en FilmCraft:
+Estudia las referencias dentro de un proyecto (PROYECTOS/<slug>/01_fuentes/referencias) o una
+ruta especifica (videos, textos .txt/.md/.srt, PDFs e imagenes) y extrae un perfil tecnico y
+estilistico real para que el Guionista, Disenador Visual, Sonidista y Montajista repliquen el
+estilo de edicion en FilmCraft:
 
   - Especificaciones reales (resolucion, aspecto 9:16 / 16:9 / 1:1, formato sugerido, FPS, duracion, audio).
   - Ritmo de edicion (deteccion real de cortes con ffmpeg scdet: ASL promedio, cortes/minuto, hook 0-5s).
   - Perfil de audio EBU R128 (LUFS integrado, True Peak dBTP, LRA rango dinamico).
-  - Paleta de colores dominante (top 5 HEX extraidos de fotogramas reales).
+  - Paleta de colores dominante (top 6 HEX extraidos de fotogramas o imagenes reales).
   - Hoja de contacto visual 3x3 (collage_referencia_<slug>.png) para inspeccion directa de tipografia,
     subtitulos, safe zones, encuadres y transiciones.
+  - Lectura directa de textos/guiones (.txt/.md/.srt) y extraccion de PDFs (PdfCraft).
   - Opcional (--transcribir): transcripcion offline con Faster-Whisper (ov_voice.py) para analizar
     el gancho verbal (0-5s) y velocidad de locucion (palabras por minuto).
 
 Uso:
-  python HERRAMIENTAS/analizar-referencia.py
-  python HERRAMIENTAS/analizar-referencia.py --input "ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA" --out-dir "PROYECTOS/mi-proy/00_brief/referencia"
-  python HERRAMIENTAS/analizar-referencia.py --input "mi_ref.mp4" --transcribir
+  python HERRAMIENTAS/analizar-referencia.py --project "PROYECTOS/2026-12-02_mi-novela"
+  python HERRAMIENTAS/analizar-referencia.py --project "PROYECTOS/2026-12-02_mi-novela" --transcribir
+  python HERRAMIENTAS/analizar-referencia.py --input "mi_ref.mp4" --out-dir "salida/"
 """
 
 from __future__ import annotations
@@ -39,7 +41,6 @@ from typing import Any
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_REF_DIR = REPO_ROOT / "ESTUDIO_3_CARPETAS" / "02_VIDEOS_REFERENCIA"
 OV_VOICE = REPO_ROOT / "HERRAMIENTAS" / "ia_local" / "ov_voice.py"
 PF_EXTRACT = REPO_ROOT / "HERRAMIENTAS" / "pdfcraft" / "pf_extract.py"
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".webm", ".avi", ".m4v"}
@@ -558,13 +559,19 @@ def build_style_guide_md(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Analiza referencias (videos, textos .txt/.md, PDFs e imagenes) y genera guia de estilo para los agentes."
+        description="Analiza referencias (videos, textos .txt/.md, PDFs e imagenes) dentro de un proyecto y genera guia de estilo para los agentes."
+    )
+    parser.add_argument(
+        "--project",
+        type=str,
+        default="",
+        help="Carpeta del proyecto (ej. PROYECTOS/2026-12-02_mi-novela). Lee 01_fuentes/referencias y escribe en 00_brief/referencia.",
     )
     parser.add_argument(
         "--input",
         type=str,
-        default=str(DEFAULT_REF_DIR),
-        help="Archivo o carpeta con referencias (default: ESTUDIO_3_CARPETAS/02_VIDEOS_REFERENCIA).",
+        default="",
+        help="Archivo o carpeta especifica con referencias (opcional si se pasa --project).",
     )
     parser.add_argument(
         "--out-dir",
@@ -581,16 +588,32 @@ def main() -> int:
     parser.add_argument("--scene-threshold", type=float, default=10.0, help="Umbral scdet para deteccion de cortes (default: 10.0).")
     args = parser.parse_args()
 
-    inp = Path(args.input).resolve()
+    default_out: Path
+    if args.project:
+        proj = Path(args.project)
+        if not proj.is_absolute():
+            cand = (REPO_ROOT / proj).resolve()
+            if cand.exists():
+                proj = cand
+            elif (REPO_ROOT / "PROYECTOS" / proj).exists():
+                proj = (REPO_ROOT / "PROYECTOS" / proj).resolve()
+            else:
+                proj = proj.resolve()
+        inp = Path(args.input).resolve() if args.input else (proj / "01_fuentes" / "referencias")
+        default_out = proj / "00_brief" / "referencia"
+    elif args.input:
+        inp = Path(args.input).resolve()
+        default_out = (inp.parent if inp.is_file() else inp) / "_analisis_referencia"
+    else:
+        raise ValueError("Debes indicar --project <PROYECTOS/...> o --input <archivo_o_carpeta>.")
+
     if not inp.exists():
         raise FileNotFoundError(f"No existe la ruta de referencia: {inp}")
 
     if inp.is_file():
         candidates = [inp]
-        default_out = inp.parent / "_analisis_referencia"
     else:
         candidates = sorted([p for p in inp.iterdir() if p.is_file() and p.name != ".gitkeep" and p.name.lower() != "readme.md"])
-        default_out = inp / "_analisis_referencia"
 
     videos = [p for p in candidates if p.suffix.lower() in VIDEO_EXTS]
     texts = [p for p in candidates if p.suffix.lower() in TEXT_EXTS]

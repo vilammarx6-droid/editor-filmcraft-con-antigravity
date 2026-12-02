@@ -5,7 +5,7 @@
   [ValidateSet("vertical_1080","horizontal_1080","cuadrado_1080","cine_1080_24","vertical_720","horizontal_720","vertical_480","horizontal_480","vertical_420","horizontal_420")]
   [string]$Formato = "vertical_720",
 
-  [switch]$UsarBandeja
+  [string]$Referencia = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -80,35 +80,24 @@ foreach ($sub in $Subcarpetas) {
   New-Item -ItemType Directory -Path (Join-Path $Proyecto $sub) -Force | Out-Null
 }
 
-# Ingesta opcional desde ESTUDIO_3_CARPETAS (01_VIDEOS_ENTRADA + 02_VIDEOS_REFERENCIA)
-if ($UsarBandeja) {
-  $bandejaEntrada = Join-Path $Root "ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA"
-  $bandejaRef     = Join-Path $Root "ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA"
-
-  if (Test-Path -LiteralPath $bandejaEntrada) {
-    $entradaFiles = Get-ChildItem -LiteralPath $bandejaEntrada -File | Where-Object { $_.Name -ne ".gitkeep" -and $_.Extension -ne ".md" }
-    foreach ($ef in $entradaFiles) {
-      $destSub = if ($ef.Extension.ToLower() -in @(".wav",".mp3",".m4a",".aac",".ogg",".flac")) { "01_fuentes\audio" } else { "01_fuentes\video" }
-      Copy-Item -LiteralPath $ef.FullName -Destination (Join-Path $Proyecto $destSub) -Force
-    }
-    if ($entradaFiles.Count -gt 0) {
-      Write-Host "-> Ingestados $($entradaFiles.Count) archivo(s) desde ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA" -ForegroundColor Cyan
-    }
+# Ingesta opcional de archivo o carpeta de referencia directamente dentro de ESTE proyecto
+if ($Referencia -and (Test-Path -LiteralPath $Referencia)) {
+  $refExts = @(".mp4",".mov",".mkv",".webm",".avi",".m4v",".txt",".md",".srt",".vtt",".json",".csv",".pdf",".png",".jpg",".jpeg",".webp")
+  $refDest = Join-Path $Proyecto "01_fuentes\referencias"
+  $refItem = Get-Item -LiteralPath $Referencia
+  if ($refItem.PSIsContainer) {
+    $refFiles = Get-ChildItem -LiteralPath $Referencia -File | Where-Object { $_.Name -ne ".gitkeep" -and $_.Name.ToLower() -ne "readme.md" -and ($_.Extension.ToLower() -in $refExts) }
+    foreach ($rf in $refFiles) { Copy-Item -LiteralPath $rf.FullName -Destination $refDest -Force }
+  } else {
+    Copy-Item -LiteralPath $refItem.FullName -Destination $refDest -Force
+    $refFiles = @($refItem)
   }
-
-  if (Test-Path -LiteralPath $bandejaRef) {
-    $refExts = @(".mp4",".mov",".mkv",".webm",".avi",".m4v",".txt",".md",".srt",".vtt",".json",".csv",".pdf",".png",".jpg",".jpeg",".webp")
-    $refFiles = Get-ChildItem -LiteralPath $bandejaRef -File | Where-Object { $_.Name -ne ".gitkeep" -and $_.Name.ToLower() -ne "readme.md" -and ($_.Extension.ToLower() -in $refExts) }
-    foreach ($rf in $refFiles) {
-      Copy-Item -LiteralPath $rf.FullName -Destination (Join-Path $Proyecto "01_fuentes\referencias") -Force
-    }
-    if ($refFiles.Count -gt 0) {
-      Write-Host "-> Ingestados $($refFiles.Count) archivo(s) de referencia (videos/textos/PDF/imagenes) desde ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" -ForegroundColor Cyan
-      $analizador = Join-Path $PSScriptRoot "analizar-referencia.py"
-      if (Test-Path -LiteralPath $analizador) {
-        Write-Host "-> Analizando referencias automaticamente..." -ForegroundColor Yellow
-        & python $analizador --input (Join-Path $Proyecto "01_fuentes\referencias") --out-dir (Join-Path $Proyecto "00_brief\referencia")
-      }
+  if ($refFiles.Count -gt 0) {
+    Write-Host "-> Ingestados $($refFiles.Count) archivo(s) de referencia en 01_fuentes\referencias" -ForegroundColor Cyan
+    $analizador = Join-Path $PSScriptRoot "analizar-referencia.py"
+    if (Test-Path -LiteralPath $analizador) {
+      Write-Host "-> Analizando referencias del proyecto automaticamente..." -ForegroundColor Yellow
+      & python $analizador --project $Proyecto
     }
   }
 }
@@ -144,9 +133,11 @@ if ($Cli -and (Test-Path $Cli)) {
 }
 
 Write-Host ""
-Write-Host "Proyecto creado exitosamente:" -ForegroundColor Green
+Write-Host "Proyecto creado exitosamente (100% aislado):" -ForegroundColor Green
 Write-Host "  $Proyecto"
 Write-Host ""
-Write-Host "Brief:      $Proyecto\00_brief\brief.md"
-Write-Host "FilmCraft:  $Fcproj"
-Write-Host "Exportar a: $Proyecto\03_exports"
+Write-Host "1. Entrada (crudos / fragmentos IA):  $Proyecto\01_fuentes\video"
+Write-Host "2. Referencias (video/texto/PDF/img): $Proyecto\01_fuentes\referencias"
+Write-Host "3. Salida final (videos terminados):  $Proyecto\03_exports"
+Write-Host "Brief:                                $Proyecto\00_brief\brief.md"
+Write-Host "FilmCraft (.fcproj editable):         $Fcproj"

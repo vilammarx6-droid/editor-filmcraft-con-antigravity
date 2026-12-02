@@ -127,17 +127,15 @@ Para micro-novelas, Reels, TikTok y Shorts dirigidos a tráfico frío:
 
 ---
 
-## Fase 7 — Estudio de 3 Carpetas y Aprendizaje por Referencias (`ESTUDIO_3_CARPETAS/`)
-Cuando el usuario trabaje con el modo simple de 3 carpetas o entregue referencias (videos, textos, PDFs o imágenes):
-1. **Estructura de las 3 carpetas:**
-   - `ESTUDIO_3_CARPETAS\01_VIDEOS_ENTRADA\` — Clips crudos del usuario **y** carpeta donde se guarda copia de todos los fragmentos generados por IA (**Google Flow**, **Google Flow Music**, **OmniVoice**) dentro de `01_VIDEOS_ENTRADA\<slug>\`.
-   - `ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA\` — Referencias mixtas: videos de ejemplo (`.mp4`/`.mov`), textos/guiones/notas (`.txt`/`.md`/`.srt`), documentos `.pdf` (extraídos con `PdfCraft`) e imágenes de estilo/personajes (`.png`/`.jpg`).
-   - `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\` — Carpeta final donde se entrega copia lista del `.mp4`, `.fcproj` editable, portada `.jpg` y copy de publicación.
-2. **Ingesta y análisis automático antes de guionar o editar:**
+## Fase 7 — Aprendizaje por Referencias Dentro de Cada Proyecto
+Cada video o novela vive aislado en su propia carpeta `PROYECTOS\AAAA-MM-DD_<slug>\` (sin carpetas globales duplicadas):
+1. **Las 3 zonas clave dentro de cada proyecto:**
+   - `01_fuentes\video\` *(y `audio\`, `musica\`, `graficos\`)* — Clips crudos del usuario y todos los fragmentos generados por IA (**Google Flow**, **Google Flow Music**, **OmniVoice**) de ese proyecto.
+   - `01_fuentes\referencias\` — Referencias propias del proyecto: videos de ejemplo (`.mp4`/`.mov`), textos/guiones/notas (`.txt`/`.md`/`.srt`), documentos `.pdf` (extraídos con `PdfCraft`) e imágenes de estilo/personajes (`.png`/`.jpg`).
+   - `03_exports\` *(+ `02_filmcraft\*.fcproj`)* — Video final terminado, proyecto editable, portada `.jpg` y copy de publicación.
+2. **Creación y análisis automático antes de guionar o editar:**
    ```powershell
-   .\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato vertical_1080 -UsarBandeja
-   # O directamente sobre la carpeta de referencias:
-   python .\HERRAMIENTAS\analizar-referencia.py --input "ESTUDIO_3_CARPETAS\02_VIDEOS_REFERENCIA" --out-dir "PROYECTOS\AAAA-MM-DD_<slug>\00_brief\referencia" --transcribir
+   .\HERRAMIENTAS\nuevo-proyecto.ps1 -Nombre "<slug>" -Formato vertical_1080 -Referencia "<ruta_opcional>"
+   python .\HERRAMIENTAS\analizar-referencia.py --project "PROYECTOS\AAAA-MM-DD_<slug>" --transcribir
    ```
-3. **Inspección obligatoria:** leer `guia_estilo_referencia.md` (incluye textos, extractos PDF, paleta HEX y métricas de cortes) y abrir `collage_referencia_*.png` / imágenes de referencia con `read_file` para replicar el estilo, historia, ritmo y estética en FilmCraft/ArtCraft.
-4. **Entrega:** guardar los fragmentos IA en `01_VIDEOS_ENTRADA\<slug>\` (respaldados en `01_fuentes\`) y, tras aprobar el Quality Gate, copiar el `.mp4` master, el `.fcproj` y la portada a `ESTUDIO_3_CARPETAS\03_VIDEOS_GENERADOS\`.
+3. **Inspección obligatoria:** leer `00_brief\referencia\guia_estilo_referencia.md` y abrir `collage_referencia_*.png` / imágenes de referencia con `read_file` para replicar el estilo, historia, ritmo y estética en FilmCraft/ArtCraft.

@@ -4,16 +4,16 @@ Esta guía te muestra cómo encargar un video al equipo de agentes con un solo m
 
 ---
 
-## Opción 0: Modo Rápido de 3 Carpetas con Aprendizaje por Referencia (`ESTUDIO_3_CARPETAS/`)
+## Opción 0: Trabajar con Referencias (Video, Texto, PDF o Imágenes) Dentro de Cada Proyecto
 
-Si quieres trabajar arrastrando archivos sin entrar en carpetas técnicas, usa `ESTUDIO_3_CARPETAS\`:
-1. **`01_VIDEOS_ENTRADA\`** — Deja aquí tus clips crudos o videos generados (opcional si quieres crear desde cero).
-2. **`02_VIDEOS_REFERENCIA\`** — Deja aquí 1 o más videos de ejemplo de **cómo quieres que se edite y se vea el video final** (ritmo, colores, subtítulos, gancho, estilo).
-3. **`03_VIDEOS_GENERADOS\`** — Aquí recibirás el video final terminado (`.mp4` + `.fcproj` editable + portada).
+Cada proyecto vive aislado en su propia carpeta `PROYECTOS\AAAA-MM-DD_<nombre>\` (nunca se mezclan proyectos) con sus 3 zonas claras:
+1. **`01_fuentes\video\`** *(y `audio\`, `musica\`)* — Clips crudos tuyos o fragmentos generados por IA (**Google Flow**, **Flow Music**, **OmniVoice**).
+2. **`01_fuentes\referencias\`** — Pon aquí tus referencias de **ese** proyecto: videos ejemplo (`.mp4`), textos/guiones (`.txt`/`.md`), documentos `.pdf` o imágenes de estilo (`.png`/`.jpg`).
+3. **`03_exports\`** *(+ `.fcproj` editable en `02_filmcraft\`)* — Aquí queda tu video final terminado, portada `.jpg` y copy.
 
-Luego escribe en el chat:
+Solo pásame la ruta de tus referencias (o déjalas en `01_fuentes\referencias\`) y dime:
 ```text
-Director, usa ESTUDIO_3_CARPETAS: analiza el estilo de 02_VIDEOS_REFERENCIA, edita los clips de 01_VIDEOS_ENTRADA (o genera un video sobre [tu tema]) imitando ese ritmo y estética en FilmCraft, y entrega el resultado en 03_VIDEOS_GENERADOS.
+Director, crea el proyecto "Mi Novela" tomando esta referencia [ruta de video/texto/PDF], aprende su estilo con analizar-referencia.py, genera/edita el video en FilmCraft y déjalo en 03_exports.
 ```
 
 ---
